@@ -485,10 +485,11 @@
             ]
           ],
           "fm": [
-            "LLLLD",
-            "DWWLD"
+            "LLLDL",
+            "WWLDW"
           ],
-          "fnote": "Erzurumspor FK 14 maçta 4G 3B 7M (15 puan, 13. sıra). Kasımpaşa 14 maçta 6G 6B 2M (24 puan, 7. sıra)."
+          "fnote": "Erzurumspor FK 14 maçta 4G 3B 7M (15 puan, 13. sıra). Kasımpaşa 14 maçta 6G 6B 2M (24 puan, 7. sıra).",
+          "fin": "0–1"
         },
         {
           "id": "s3",
@@ -523,10 +524,17 @@
           ],
           "v": "İki takım da alt sıralarda: Alanyaspor 15., Samsunspor 16. Samsunspor 14 maçta 35 gol yedi.",
           "fm": [
-            "LLLLD",
-            "LWLWL"
+            "LLLDL",
+            "WLWLW"
           ],
-          "fnote": "Alanyaspor 14 maçta 3G 4B 7M (13 puan, 15. sıra). Samsunspor 14 maçta 3G 1B 10M (10 puan, 16. sıra)."
+          "fnote": "Alanyaspor 14 maçta 3G 4B 7M (13 puan, 15. sıra). Samsunspor 14 maçta 3G 1B 10M (10 puan, 16. sıra).",
+          "fin": "1–2",
+          "bf": [
+            [
+              "Karşılıklı gol var",
+              "Düşük"
+            ]
+          ]
         },
         {
           "id": "s4",
@@ -656,8 +664,8 @@
             }
           ],
           "pr": [
-            34,
-            22,
+            35,
+            21,
             44
           ],
           "v": "Dengeli maç. Başakşehir 7 galibiyetle 6. sırada ama 22 gol yedi. Rizespor 9. sırada, averajı −1.",
@@ -961,7 +969,8 @@
               "18 puan",
               "Augsburg"
             ]
-          ]
+          ],
+          "fin": "4–2"
         },
         {
           "id": "a1",
@@ -970,8 +979,8 @@
           "h": "Málaga",
           "a": "Barcelona",
           "pr": [
-            5,
-            8,
+            4,
+            9,
             87
           ],
           "fnote": "Barcelona Celta’yı 4-1 yendi. Málaga Sevilla deplasmanında 6-1 kaybetti.",
@@ -1441,9 +1450,9 @@
           "h": "Ipswich Town",
           "a": "Newcastle United",
           "pr": [
-            28,
+            27,
             25,
-            47
+            48
           ],
           "v": "Dengeli eşleşme, önde görünen taraf: Newcastle United (%47).",
           "c": 2,
@@ -1796,7 +1805,8 @@
               "2.5 üst",
               "Düşük"
             ]
-          ]
+          ],
+          "fin": "3–3"
         },
         {
           "id": "espn-laliga-401882767",
@@ -2120,7 +2130,8 @@
               "Karşılıklı gol var",
               "Orta"
             ]
-          ]
+          ],
+          "fin": "4–1"
         },
         {
           "id": "espn-buli-401884701",
@@ -2165,7 +2176,8 @@
               "2.5 üst",
               "Orta"
             ]
-          ]
+          ],
+          "fin": "1–4"
         },
         {
           "id": "espn-buli-401884708",
@@ -2214,7 +2226,8 @@
               "2.5 üst",
               "Orta"
             ]
-          ]
+          ],
+          "fin": "2–1"
         },
         {
           "id": "espn-buli-401884705",
@@ -2733,7 +2746,8 @@
           "fnote": "Celtics yarı finalde Atlanta’yı 111-97, Spurs Memphis’i 109-91 yendi. Spurs’ta Wembanyama ve Dylan Harper sakatlık raporunda, Celtics sağlık avantajıyla maça çıkıyor.",
           "seri": "Handikap çizgisi Spurs −2.5, toplam 213.5 (DraftKings).",
           "v": "Çok çekişmeli final. Spurs hafif favori ama sakat, Celtics +2.5 handikapla daha güvenli.",
-          "c": 1
+          "c": 1,
+          "fin": "94–84"
         },
         {
           "id": "espn-nba-401937107",
@@ -3170,9 +3184,9 @@
           "h": "Phoenix Suns",
           "a": "Minnesota Timberwolves",
           "pr": [
-            32,
+            33,
             0,
-            68
+            67
           ],
           "bn": [
             [
@@ -3201,9 +3215,9 @@
           "h": "Utah Jazz",
           "a": "Denver Nuggets",
           "pr": [
-            45,
+            44,
             0,
-            55
+            56
           ],
           "bn": [
             [
@@ -3227,9 +3241,9 @@
           "h": "Portland Trail Blazers",
           "a": "Atlanta Hawks",
           "pr": [
-            58,
+            57,
             0,
-            42
+            43
           ],
           "bn": [
             [
@@ -4185,9 +4199,9 @@
       "Erzurumspor FK",
       "Kasımpaşa",
       15,
-      24,
-      29,
-      43,
+      27,
+      27,
+      47,
       [
         21,
         25,
@@ -4200,9 +4214,9 @@
       "Alanyaspor",
       "Samsunspor",
       13,
-      10,
-      21,
-      21,
+      13,
+      20,
+      27,
       [
         42,
         25,
@@ -4249,8 +4263,8 @@
       43,
       50,
       [
-        34,
-        22,
+        35,
+        21,
         44
       ],
       "Dengeli maç. Başakşehir 7 galibiyetle 6. sırada ama 22 gol yedi. Rizespor 9. sırada, averajı −1."
@@ -4335,6 +4349,14 @@
       29
     ],
     [
+      "Kasımpaşa",
+      7,
+      6,
+      2,
+      7,
+      27
+    ],
+    [
       "Fenerbahçe",
       7,
       3,
@@ -4348,14 +4370,6 @@
       3,
       4,
       8,
-      24
-    ],
-    [
-      "Kasımpaşa",
-      6,
-      6,
-      2,
-      6,
       24
     ],
     [
@@ -4402,8 +4416,8 @@
       "Erzurumspor FK",
       4,
       3,
-      7,
-      -11,
+      8,
+      -12,
       15
     ],
     [
@@ -4418,17 +4432,17 @@
       "Alanyaspor",
       3,
       4,
-      7,
-      -11,
+      8,
+      -12,
       13
     ],
     [
       "Samsunspor",
-      3,
+      4,
       1,
       10,
-      -18,
-      10
+      -17,
+      13
     ],
     [
       "Gaziantep FK",
@@ -4481,8 +4495,8 @@
           "Sakat (diz)"
         ]
       ],
-      "n": "Teknik direktör Emre Belözoğlu sarı kart cezasıyla Trabzonspor maçında kulübede olamayacak. Nathan Aké baldır kası sakatlığı yaşıyor, ancak haber 25 gün öncesine ait, güncel durumu doğrulayamadım. | Süper Lig: 14 maçta 7G 3B 4M, averaj +22, 24 puan (5. sıra).",
-      "s": "Sporkolik, Doğayıdınle (14. hafta), Mackolik, beIN SPORTS, ESPN, ESPN, ESPN, ESPN"
+      "n": "Teknik direktör Emre Belözoğlu sarı kart cezasıyla Trabzonspor maçında kulübede olamayacak. Nathan Aké baldır kası sakatlığı yaşıyor, ancak haber 25 gün öncesine ait, güncel durumu doğrulayamadım. | Süper Lig: 14 maçta 7G 3B 4M, averaj +22, 24 puan (6. sıra).",
+      "s": "Sporkolik, Doğayıdınle (14. hafta), Mackolik, beIN SPORTS, ESPN, ESPN, ESPN, ESPN, ESPN"
     },
     "Trabzonspor": {
       "p": [
@@ -4500,7 +4514,7 @@
         ]
       ],
       "n": "Ligin en iyi savunması: 14 maçta 8 gol yedi. Salah’ın gol sayısı kaynaklarda 9 ve 10 diye farklı görünüyor. Sarı kart cezası riski olan oyuncular var, isimlerini doğrulayamadım. | Süper Lig: 14 maçta 11G 1B 2M, averaj +23, 34 puan (2. sıra).",
-      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN"
+      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN, ESPN"
     },
     "Galatasaray": {
       "p": [
@@ -4518,7 +4532,7 @@
         ]
       ],
       "n": "Kart ve sakatlık bilgisi doğrulanamadı. | Süper Lig: 14 maçta 11G 2B 1M, averaj +14, 35 puan (1. sıra).",
-      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN"
+      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN, ESPN"
     },
     "Beşiktaş": {
       "p": [
@@ -4542,7 +4556,7 @@
         ]
       ],
       "n": "Vlahović’in gol sayısı kaynaklarda 12 ve 13 diye farklı. Avrupa Ligi’nde Rashica da kadroda yok. | Süper Lig: 14 maçta 9G 2B 3M, averaj +17, 29 puan (4. sıra).",
-      "s": "Mackolik, Ajansspor, Sporkolik, Doğayıdınle, ESPN, ESPN, ESPN, ESPN"
+      "s": "Mackolik, Ajansspor, Sporkolik, Doğayıdınle, ESPN, ESPN, ESPN, ESPN, ESPN"
     },
     "Manchester City": {
       "p": [
@@ -4647,12 +4661,12 @@
     },
     "Başakşehir": {
       "p": [],
-      "n": "Süper Lig güncel durum: 14 maçta 7G 3B 4M, averaj +8, 24 puan (6. sıra). 30 gol attı, 22 gol yedi. Son 5 maç: G-G-G-G-B.",
+      "n": "Süper Lig güncel durum: 14 maçta 7G 3B 4M, averaj +8, 24 puan (7. sıra). 30 gol attı, 22 gol yedi. Son 5 maç: G-G-G-G-B.",
       "s": "ESPN Public JSON (Süper Lig)"
     },
     "Kasımpaşa": {
       "p": [],
-      "n": "Süper Lig güncel durum: 14 maçta 6G 6B 2M, averaj +6, 24 puan (7. sıra). 22 gol attı, 16 gol yedi. Son 5 maç: B-G-G-M-B.",
+      "n": "Süper Lig güncel durum: 15 maçta 7G 6B 2M, averaj +7, 27 puan (5. sıra). 23 gol attı, 16 gol yedi. Son 5 maç: B-G-G-M-B.",
       "s": "ESPN Public JSON (Süper Lig)"
     },
     "Kocaelispor": {
@@ -4682,7 +4696,7 @@
     },
     "Erzurumspor FK": {
       "p": [],
-      "n": "Süper Lig güncel durum: 14 maçta 4G 3B 7M, averaj -11, 15 puan (13. sıra). 12 gol attı, 23 gol yedi. Son 5 maç: M-M-M-M-B.",
+      "n": "Süper Lig güncel durum: 15 maçta 4G 3B 8M, averaj -12, 15 puan (13. sıra). 12 gol attı, 24 gol yedi. Son 5 maç: M-M-M-M-B.",
       "s": "ESPN Public JSON (Süper Lig)"
     },
     "Konyaspor": {
@@ -4692,12 +4706,12 @@
     },
     "Alanyaspor": {
       "p": [],
-      "n": "Süper Lig güncel durum: 14 maçta 3G 4B 7M, averaj -11, 13 puan (15. sıra). 12 gol attı, 23 gol yedi. Son 5 maç: M-M-M-M-B.",
+      "n": "Süper Lig güncel durum: 15 maçta 3G 4B 8M, averaj -12, 13 puan (15. sıra). 13 gol attı, 25 gol yedi. Son 5 maç: M-M-M-M-B.",
       "s": "ESPN Public JSON (Süper Lig)"
     },
     "Samsunspor": {
       "p": [],
-      "n": "Süper Lig güncel durum: 14 maçta 3G 1B 10M, averaj -18, 10 puan (16. sıra). 17 gol attı, 35 gol yedi. Son 5 maç: M-G-M-G-M.",
+      "n": "Süper Lig güncel durum: 15 maçta 4G 1B 10M, averaj -17, 13 puan (16. sıra). 19 gol attı, 36 gol yedi. Son 5 maç: M-G-M-G-M.",
       "s": "ESPN Public JSON (Süper Lig)"
     },
     "Gaziantep FK": {
@@ -5126,7 +5140,10 @@
     "k1": "m",
     "k2": "t",
     "k3": "m",
-    "k4": "m"
+    "k4": "m",
+    "s2": "t",
+    "d1": "t",
+    "k5": "t"
   },
   "PR": {
     "f1": [
@@ -5190,8 +5207,8 @@
       15
     ],
     "s6": [
-      34,
-      22,
+      35,
+      21,
       44
     ],
     "s7": [
@@ -5255,9 +5272,9 @@
       53
     ],
     "espn-epl-401878744": [
-      28,
+      27,
       25,
-      47
+      48
     ],
     "espn-epl-401878743": [
       38,
@@ -5315,8 +5332,8 @@
       15
     ],
     "a1": [
-      5,
-      8,
+      4,
+      9,
       87
     ],
     "a2": [
@@ -5490,19 +5507,19 @@
       46
     ],
     "espn-nba-401910095": [
-      32,
+      33,
       0,
-      68
+      67
     ],
     "espn-nba-401910096": [
-      45,
+      44,
       0,
-      55
+      56
     ],
     "espn-nba-401910097": [
-      58,
+      57,
       0,
-      42
+      43
     ],
     "espn-nba-401910098": [
       19,
@@ -5623,10 +5640,10 @@
   "FMT": {
     "Çorum FK": "LLLLL",
     "Amed SK": "LLWDW",
-    "Erzurumspor FK": "LLLLD",
-    "Kasımpaşa": "DWWLD",
-    "Alanyaspor": "LLLLD",
-    "Samsunspor": "LWLWL",
+    "Erzurumspor FK": "LLLDL",
+    "Kasımpaşa": "WWLDW",
+    "Alanyaspor": "LLLDL",
+    "Samsunspor": "WLWLW",
     "Eyüpspor": "LLLLD",
     "Galatasaray": "WWDWD",
     "Kocaelispor": "DWDWD",
@@ -5666,7 +5683,7 @@
       22
     ],
     "Kasımpaşa": [
-      22,
+      23,
       16
     ],
     "Kocaelispor": [
@@ -5691,19 +5708,19 @@
     ],
     "Erzurumspor FK": [
       12,
-      23
+      24
     ],
     "Konyaspor": [
       12,
       19
     ],
     "Alanyaspor": [
-      12,
-      23
+      13,
+      25
     ],
     "Samsunspor": [
-      17,
-      35
+      19,
+      36
     ],
     "Gaziantep FK": [
       10,
@@ -5792,7 +5809,7 @@
     "k4": "Lakers evinde favoriydi ama 1 sayı farkla kaybetti (119–120). Bir sonraki kuponda NBA bahsi sayısını azaltacağım."
   },
   "meta": {
-    "updatedAt": "2026-12-12T02:07:10.985Z",
+    "updatedAt": "2026-12-12T16:29:20.563Z",
     "source": "ESPN Public JSON"
   }
 }
