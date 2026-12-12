@@ -1,0 +1,11 @@
+{
+  "name": "spor-analiz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Spor Analiz PWA - Maç analizleri, kupon hesaplayıcı, puan durumu ve bütçe takibi.",
+  "scripts": {
+    "start": "npx --yes serve -l 3000 .",
+    "dev": "npx --yes http-server -p 3000 -c-1 .",
+    "sync": "node update-data.js"
+  }
+}

@@ -1,0 +1,5798 @@
+{
+  "D": {
+    "f": {
+      "n": "Futbol",
+      "ic": "⚽",
+      "c": "#18b765",
+      "c2": "#0b6e3e",
+      "ct": "Futbol kuponu",
+      "pk": [
+        {
+          "id": "f1",
+          "p": "MS 2 · Fenerbahçe",
+          "why": "Form ve sıralama farkı",
+          "c": 2,
+          "old": true
+        },
+        {
+          "id": "f2",
+          "p": "Karşılıklı gol var",
+          "why": "İki takımda da gol yolları açık",
+          "c": 1,
+          "old": true
+        },
+        {
+          "id": "n1",
+          "p": "Çifte şans 1-X",
+          "why": "Beşiktaş Vlahović ve iki stoper olmadan deplasmanda",
+          "c": 2
+        },
+        {
+          "id": "s4",
+          "p": "Galatasaray MS 2",
+          "why": "Eyüpspor 14 maçta 1 galibiyet aldı, son 5 maçta 4 yenilgi",
+          "c": 3
+        },
+        {
+          "id": "s1",
+          "p": "Çifte şans X-2",
+          "why": "Amed 4. sırada, Çorum 8 yenilgi aldı",
+          "c": 2
+        },
+        {
+          "id": "s9",
+          "p": "Beşiktaş MS 2",
+          "why": "Gaziantep 14 maçta 2 galibiyet, son 5 maçta 5 yenilgi",
+          "c": 2
+        },
+        {
+          "id": "s8",
+          "p": "3.5 alt",
+          "why": "Trabzonspor ligin en iyi savunması, Fenerbahçe’de Asensio yok",
+          "c": 1
+        },
+        {
+          "id": "h1",
+          "p": "Çifte şans 1-X",
+          "why": "HSV evinde, SportRadar %41 + beraberlik %27",
+          "c": 1
+        },
+        {
+          "id": "l1",
+          "p": "Çifte şans X-2",
+          "why": "Sevilla son maçı 6-1 kazandı, Elche son maçı kaybetti",
+          "c": 2
+        },
+        {
+          "id": "s2",
+          "p": "Çifte şans X-2",
+          "why": "Kasımpaşa 14 maçın 6’sını berabere bitirdi, Erzurumspor son 5 maçta 4 yenilgi aldı",
+          "c": 1
+        },
+        {
+          "id": "d1",
+          "p": "Çifte şans 1-X",
+          "why": "Dortmund evinde, SportRadar %62.5",
+          "c": 2
+        },
+        {
+          "id": "p1",
+          "p": "Çifte şans 1-X",
+          "why": "City evinde, Chelsea’de João Pedro ve Reece James yok",
+          "c": 2
+        },
+        {
+          "id": "a1",
+          "p": "Barcelona MS 2",
+          "why": "Málaga son maçta 6-1 kaybetti, SportRadar %86.9",
+          "c": 3
+        },
+        {
+          "id": "a2",
+          "p": "Çifte şans 1-X",
+          "why": "Betis evinde, SportRadar %65.3",
+          "c": 2
+        },
+        {
+          "id": "rm1",
+          "p": "Real Madrid MS 1",
+          "why": "SportRadar %86.3, Osasuna son maçta Elche’ye karşı 2-0 kazanmıştı",
+          "c": 3
+        },
+        {
+          "id": "ars1",
+          "p": "Çifte şans 1-X",
+          "why": "SportRadar %59.7, Arsenal evinde",
+          "c": 2
+        },
+        {
+          "id": "s5",
+          "p": "Çifte şans 1-X",
+          "why": "Kocaelispor iç saha avantajı, yenilmeme ihtimali %85",
+          "c": 3
+        },
+        {
+          "id": "s7",
+          "p": "Çifte şans 1-X",
+          "why": "Göztepe iç saha avantajı, yenilmeme ihtimali %83",
+          "c": 3
+        },
+        {
+          "id": "s6",
+          "p": "Karşılıklı gol var",
+          "why": "İki takımın beklenen golü yüksek (1.8 – 2.3)",
+          "c": 1
+        },
+        {
+          "id": "espn-epl-401879205",
+          "p": "3.5 alt",
+          "why": "Düşük tempolu maç beklentisi (%90)",
+          "c": 1
+        },
+        {
+          "id": "espn-laliga-401882772",
+          "p": "Çifte şans 1-X",
+          "why": "Espanyol iç saha avantajı, yenilmeme ihtimali %76",
+          "c": 2
+        }
+      ],
+      "ms": [
+        {
+          "id": "n1",
+          "lig": "Avrupa Ligi · 6. hafta",
+          "d": "2026-12-10T23:00:00+03:00",
+          "h": "Bayer Leverkusen",
+          "a": "Beşiktaş",
+          "bn": [
+            [
+              "12 puan",
+              "Leverkusen"
+            ],
+            [
+              "10 puan",
+              "Beşiktaş"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Leverkusen UEL galibiyet",
+              "p": 80
+            },
+            {
+              "l": "Beşiktaş UEL galibiyet",
+              "p": 60
+            }
+          ],
+          "pr": [
+            58,
+            22,
+            20
+          ],
+          "fnote": "Leverkusen 5 maçta 4 galibiyet 1 yenilgi, 12 puanla 4. Beşiktaş 3G 1B 1M, 10 puanla 7.",
+          "hi": [
+            "Andrich",
+            "Terrier"
+          ],
+          "ai": [
+            "Murillo",
+            "Vlahović",
+            "Agbadou"
+          ],
+          "seri": "Beşiktaş ligin gol lideri Vlahović’i kalça/uyluk sakatlığı yüzünden kullanamıyor.",
+          "v": "Leverkusen evinde önde. Beşiktaş kilit golcü ve iki savunmacıdan yoksun.",
+          "c": 2,
+          "bf": [
+            [
+              "1X (Leverkusen kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "Leverkusen MS 1",
+              "Düşük"
+            ]
+          ],
+          "fin": "4–0"
+        },
+        {
+          "id": "f1",
+          "lig": "Şampiyonlar Ligi · 6. hafta",
+          "d": "2026-12-09T23:00:00+03:00",
+          "h": "LASK",
+          "a": "Fenerbahçe",
+          "hw": 2,
+          "hl": 3,
+          "fnote": "LASK 5 maçta 2G 3M, 21. sırada. Fenerbahçe son iki UCL maçını kazandı.",
+          "hi": [
+            "Andrade",
+            "Flecker",
+            "Bello",
+            "Smakaj"
+          ],
+          "ai": [
+            "Asensio"
+          ],
+          "seri": "Fenerbahçe Avusturya takımlarına karşı yenilmedi. LASK ilk maçta Arsenal’e 4-1 kaybetti.",
+          "v": "Fenerbahçe önde, tek büyük eksik Asensio.",
+          "c": 2,
+          "rg": [
+            {
+              "l": "LASK UCL galibiyet",
+              "p": 40
+            },
+            {
+              "l": "Fenerbahçe lig galibiyet",
+              "p": 50
+            }
+          ],
+          "sc": [
+            {
+              "l": "Fenerbahçe · Süper Lig gol/maç",
+              "v": 2.57,
+              "m": 4,
+              "t": "36 gol / 14 maç"
+            },
+            {
+              "l": "Fenerbahçe · yenilen gol/maç",
+              "v": 1,
+              "m": 4,
+              "t": "14 gol / 14 maç"
+            }
+          ],
+          "bf": [
+            [
+              "MS 2 (Fenerbahçe)",
+              "Orta"
+            ],
+            [
+              "Fenerbahçe kazanır + 1.5 üst",
+              "Orta"
+            ]
+          ],
+          "fin": "2–2",
+          "pr": [
+            15,
+            20,
+            65
+          ]
+        },
+        {
+          "id": "f2",
+          "lig": "Şampiyonlar Ligi · 6. hafta",
+          "d": "2026-12-09T23:00:00+03:00",
+          "h": "Arsenal",
+          "a": "Real Madrid",
+          "fnote": "Madrid UCL’de son 5 maçı kazandı. Mbappé 39 golün 14’ünü attı.",
+          "hi": [
+            "Saka",
+            "Zubimendi"
+          ],
+          "ai": [
+            "Rodrygo",
+            "Asencio"
+          ],
+          "seri": "Madrid son iki Premier Lig maçını kazandı. Mbappé üst üste 8. UCL maçında gol arıyor.",
+          "v": "Dengeli. Saka’sız Arsenal, formda Madrid.",
+          "c": 1,
+          "rg": [
+            {
+              "l": "Madrid UCL son 5 maç galibiyet",
+              "p": 100
+            }
+          ],
+          "sc": [
+            {
+              "l": "Mbappé · Madrid gollerindeki payı",
+              "v": 36,
+              "m": 100,
+              "u": "%",
+              "t": "14 / 39 gol"
+            }
+          ],
+          "bf": [
+            [
+              "Karşılıklı gol var",
+              "Düşük"
+            ],
+            [
+              "2.5 üst",
+              "Düşük"
+            ]
+          ],
+          "fin": "2–4",
+          "pr": [
+            33,
+            24,
+            43
+          ],
+          "bn": [
+            [
+              "11 puan",
+              "Arsenal"
+            ],
+            [
+              "18 puan",
+              "Real Madrid"
+            ]
+          ]
+        },
+        {
+          "id": "f3",
+          "lig": "Şampiyonlar Ligi",
+          "d": "2026-12-09T20:45:00+03:00",
+          "h": "Real Betis",
+          "a": "Como",
+          "v": "Dengeli eşleşme, önde görünen taraf: Como (%54).",
+          "fin": "0–0",
+          "pr": [
+            25,
+            21,
+            54
+          ],
+          "bn": [
+            [
+              "13 puan",
+              "Real Betis"
+            ],
+            [
+              "13 puan",
+              "Como"
+            ]
+          ],
+          "fnote": "Real Betis 6 maçta 4G 1B 1M (13 puan, 5. sıra). Como 6 maçta 4G 1B 1M (13 puan, 4. sıra).",
+          "c": 2,
+          "bf": [
+            [
+              "X-2 (Como kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "Karşılıklı gol var",
+              "Düşük"
+            ],
+            [
+              "2.5 üst",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "f4",
+          "lig": "Şampiyonlar Ligi",
+          "d": "2026-12-09T23:00:00+03:00",
+          "h": "Dortmund",
+          "a": "Inter",
+          "v": "Dengeli eşleşme, önde görünen taraf: Borussia Dortmund (%43).",
+          "fin": "2–1",
+          "pr": [
+            43,
+            24,
+            33
+          ],
+          "bn": [
+            [
+              "13 puan",
+              "Dortmund"
+            ],
+            [
+              "9 puan",
+              "Inter"
+            ]
+          ],
+          "fnote": "Borussia Dortmund 6 maçta 4G 1B 1M (13 puan, 6. sıra). Inter 6 maçta 3G 0B 3M (9 puan, 13. sıra).",
+          "c": 1,
+          "bf": [
+            [
+              "Karşılıklı gol var",
+              "Düşük"
+            ],
+            [
+              "2.5 üst",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "s1",
+          "lig": "Süper Lig · 15. hafta",
+          "d": "2026-12-11T20:00:00+03:00",
+          "h": "Çorum FK",
+          "a": "Amed SK",
+          "bn": [
+            [
+              "16 puan",
+              "Çorum FK"
+            ],
+            [
+              "27 puan",
+              "Amed SK"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Çorum FK galibiyet",
+              "p": 36
+            },
+            {
+              "l": "Amed SK galibiyet",
+              "p": 57
+            }
+          ],
+          "pr": [
+            28,
+            26,
+            46
+          ],
+          "v": "Amed 14 maçta 8 galibiyet aldı (averaj +12). Çorum 8 yenilgi aldı, averajı −6. Amed deplasmanda önde.",
+          "c": 2,
+          "fin": "0–4",
+          "fm": [
+            "LLLLL",
+            "LLWDW"
+          ],
+          "fnote": "Çorum FK 15 maçta 5G 1B 9M (16 puan, 11. sıra). Amed SK 15 maçta 9G 3B 3M (30 puan, 3. sıra).",
+          "bf": [
+            [
+              "Amed SK MS 2",
+              "Yüksek"
+            ],
+            [
+              "X-2 (Amed SK kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "Karşılıklı gol var",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "s2",
+          "lig": "Süper Lig · 15. hafta",
+          "d": "2026-12-12T13:30:00+03:00",
+          "h": "Erzurumspor FK",
+          "a": "Kasımpaşa",
+          "bn": [
+            [
+              "15 puan",
+              "Erzurumspor FK"
+            ],
+            [
+              "24 puan",
+              "Kasımpaşa"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Erzurumspor FK galibiyet",
+              "p": 29
+            },
+            {
+              "l": "Kasımpaşa galibiyet",
+              "p": 43
+            }
+          ],
+          "pr": [
+            21,
+            25,
+            54
+          ],
+          "v": "Kasımpaşa 14 maçın altısını berabere bitirdi, beraberlik ihtimali yüksek. Erzurumspor 4 galibiyetle 13. sırada.",
+          "c": 1,
+          "bf": [
+            [
+              "X-2 (Kasımpaşa kazanır ya da berabere)",
+              "Düşük"
+            ]
+          ],
+          "fm": [
+            "LLLLD",
+            "DWWLD"
+          ],
+          "fnote": "Erzurumspor FK 14 maçta 4G 3B 7M (15 puan, 13. sıra). Kasımpaşa 14 maçta 6G 6B 2M (24 puan, 7. sıra)."
+        },
+        {
+          "id": "s3",
+          "lig": "Süper Lig · 15. hafta",
+          "d": "2026-12-12T16:00:00+03:00",
+          "h": "Alanyaspor",
+          "a": "Samsunspor",
+          "bn": [
+            [
+              "13 puan",
+              "Alanyaspor"
+            ],
+            [
+              "10 puan",
+              "Samsunspor"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Alanyaspor galibiyet",
+              "p": 21
+            },
+            {
+              "l": "Samsunspor galibiyet",
+              "p": 21
+            }
+          ],
+          "pr": [
+            42,
+            25,
+            33
+          ],
+          "v": "İki takım da alt sıralarda: Alanyaspor 15., Samsunspor 16. Samsunspor 14 maçta 35 gol yedi.",
+          "fm": [
+            "LLLLD",
+            "LWLWL"
+          ],
+          "fnote": "Alanyaspor 14 maçta 3G 4B 7M (13 puan, 15. sıra). Samsunspor 14 maçta 3G 1B 10M (10 puan, 16. sıra)."
+        },
+        {
+          "id": "s4",
+          "lig": "Süper Lig · 15. hafta",
+          "d": "2026-12-12T19:00:00+03:00",
+          "h": "Eyüpspor",
+          "a": "Galatasaray",
+          "bn": [
+            [
+              "4 puan",
+              "Eyüpspor"
+            ],
+            [
+              "35 puan",
+              "Galatasaray"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Eyüpspor galibiyet",
+              "p": 7
+            },
+            {
+              "l": "Galatasaray galibiyet",
+              "p": 79
+            }
+          ],
+          "pr": [
+            4,
+            8,
+            88
+          ],
+          "v": "Galatasaray lider, 14 maçta 11 galibiyet. Eyüpspor 1 galibiyet aldı ve 36 gol yedi.",
+          "c": 3,
+          "bf": [
+            [
+              "Galatasaray MS 2",
+              "Yüksek"
+            ],
+            [
+              "Galatasaray kazanır + 1.5 üst",
+              "Orta"
+            ]
+          ],
+          "fm": [
+            "LLLLD",
+            "WWDWD"
+          ],
+          "fnote": "Eyüpspor 14 maçta 1G 1B 12M (4 puan, 18. sıra). Galatasaray 14 maçta 11G 2B 1M (35 puan, 1. sıra)."
+        },
+        {
+          "id": "s5",
+          "lig": "Süper Lig · 15. hafta",
+          "d": "2026-12-13T13:30:00+03:00",
+          "h": "Kocaelispor",
+          "a": "Gençlerbirliği",
+          "bn": [
+            [
+              "24 puan",
+              "Kocaelispor"
+            ],
+            [
+              "15 puan",
+              "Gençlerbirliği"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Kocaelispor galibiyet",
+              "p": 50
+            },
+            {
+              "l": "Gençlerbirliği galibiyet",
+              "p": 29
+            }
+          ],
+          "pr": [
+            61,
+            24,
+            15
+          ],
+          "v": "Kocaelispor 8. sırada, sadece 13 gol yedi. Gençlerbirliği 15 puanda, averajı −10.",
+          "fm": [
+            "DWDWD",
+            "WLWLD"
+          ],
+          "fnote": "Kocaelispor 14 maçta 7G 3B 4M (24 puan, 8. sıra). Gençlerbirliği 14 maçta 4G 3B 7M (15 puan, 12. sıra).",
+          "bf": [
+            [
+              "Kocaelispor MS 1",
+              "Orta"
+            ],
+            [
+              "1X (Kocaelispor kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "3.5 alt",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "s6",
+          "lig": "Süper Lig · 15. hafta",
+          "d": "2026-12-13T16:00:00+03:00",
+          "h": "Çaykur Rizespor",
+          "a": "Başakşehir",
+          "bn": [
+            [
+              "20 puan",
+              "Çaykur Rizespor"
+            ],
+            [
+              "24 puan",
+              "Başakşehir"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Çaykur Rizespor galibiyet",
+              "p": 43
+            },
+            {
+              "l": "Başakşehir galibiyet",
+              "p": 50
+            }
+          ],
+          "pr": [
+            34,
+            22,
+            44
+          ],
+          "v": "Dengeli maç. Başakşehir 7 galibiyetle 6. sırada ama 22 gol yedi. Rizespor 9. sırada, averajı −1.",
+          "fm": [
+            "DWWWL",
+            "WWWWD"
+          ],
+          "fnote": "Çaykur Rizespor 14 maçta 6G 2B 6M (20 puan, 9. sıra). Başakşehir 14 maçta 7G 3B 4M (24 puan, 6. sıra).",
+          "bf": [
+            [
+              "Karşılıklı gol var",
+              "Orta"
+            ],
+            [
+              "2.5 üst",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "s7",
+          "lig": "Süper Lig · 15. hafta",
+          "d": "2026-12-13T16:00:00+03:00",
+          "h": "Göztepe",
+          "a": "Konyaspor",
+          "bn": [
+            [
+              "19 puan",
+              "Göztepe"
+            ],
+            [
+              "14 puan",
+              "Konyaspor"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Göztepe galibiyet",
+              "p": 36
+            },
+            {
+              "l": "Konyaspor galibiyet",
+              "p": 29
+            }
+          ],
+          "pr": [
+            60,
+            23,
+            17
+          ],
+          "v": "Göztepe 24 gol attı. Konyaspor 14. sırada, sadece 12 gol attı.",
+          "fm": [
+            "WLWLD",
+            "LLLWW"
+          ],
+          "fnote": "Göztepe 14 maçta 5G 4B 5M (19 puan, 10. sıra). Konyaspor 14 maçta 4G 2B 8M (14 puan, 14. sıra).",
+          "bf": [
+            [
+              "Göztepe MS 1",
+              "Orta"
+            ],
+            [
+              "1X (Göztepe kazanır ya da berabere)",
+              "Yüksek"
+            ]
+          ]
+        },
+        {
+          "id": "s8",
+          "lig": "Süper Lig · 15. hafta",
+          "d": "2026-12-13T19:00:00+03:00",
+          "h": "Fenerbahçe",
+          "a": "Trabzonspor",
+          "bn": [
+            [
+              "24 puan",
+              "Fenerbahçe"
+            ],
+            [
+              "34 puan",
+              "Trabzonspor"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Fenerbahçe galibiyet",
+              "p": 50
+            },
+            {
+              "l": "Trabzonspor galibiyet",
+              "p": 79
+            }
+          ],
+          "pr": [
+            37,
+            24,
+            39
+          ],
+          "v": "Dengeli maç. Fenerbahçe’de Asensio sakat ve teknik direktör Belözoğlu cezalı. Trabzonspor ligin en iyi savunması (8 gol yedi) ve son 5 maçını kazandı.",
+          "c": 1,
+          "bf": [
+            [
+              "3.5 alt",
+              "Düşük"
+            ],
+            [
+              "Berabere",
+              "Düşük"
+            ]
+          ],
+          "fm": [
+            "DWWDD",
+            "WWWWW"
+          ],
+          "fnote": "Fenerbahçe 14 maçta 7G 3B 4M (24 puan, 5. sıra). Trabzonspor 14 maçta 11G 1B 2M (34 puan, 2. sıra)."
+        },
+        {
+          "id": "s9",
+          "lig": "Süper Lig · 15. hafta",
+          "d": "2026-12-14T20:00:00+03:00",
+          "h": "Gaziantep FK",
+          "a": "Beşiktaş",
+          "bn": [
+            [
+              "8 puan",
+              "Gaziantep FK"
+            ],
+            [
+              "29 puan",
+              "Beşiktaş"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Gaziantep FK galibiyet",
+              "p": 14
+            },
+            {
+              "l": "Beşiktaş galibiyet",
+              "p": 64
+            }
+          ],
+          "pr": [
+            9,
+            14,
+            77
+          ],
+          "v": "Beşiktaş 3. sırada ve ilk 14 haftada 34 gol attı. Vlahović’in sakatlığının bu maçı etkileyip etkilemeyeceği belli değil. Gaziantep 17. sırada.",
+          "c": 2,
+          "fm": [
+            "LLLLL",
+            "WWDWL"
+          ],
+          "fnote": "Gaziantep FK 14 maçta 2G 2B 10M (8 puan, 17. sıra). Beşiktaş 14 maçta 9G 2B 3M (29 puan, 4. sıra).",
+          "bf": [
+            [
+              "Beşiktaş MS 2",
+              "Yüksek"
+            ],
+            [
+              "X-2 (Beşiktaş kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "2.5 üst",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "h1",
+          "lig": "Bundesliga",
+          "d": "2026-12-11T22:30:00+03:00",
+          "h": "Hamburger SV",
+          "a": "Schalke 04",
+          "pr": [
+            41,
+            27,
+            32
+          ],
+          "fnote": "HSV Union Berlin’i deplasmanda 2-1 yendi. Schalke Dortmund’a 0-1 kaybetti.",
+          "seri": "SportRadar olasılığı: HSV %41.2, beraberlik %27.2, Schalke %31.6.",
+          "v": "Dengeli maç, hafif HSV. Kupona sadece 1X ile giriyor.",
+          "c": 1,
+          "bf": [
+            [
+              "1X (HSV kazanır ya da berabere)",
+              "Düşük"
+            ]
+          ],
+          "fin": "1–3"
+        },
+        {
+          "id": "l1",
+          "lig": "La Liga",
+          "d": "2026-12-11T23:00:00+03:00",
+          "h": "Elche",
+          "a": "Sevilla",
+          "pr": [
+            24,
+            27,
+            49
+          ],
+          "fnote": "Sevilla son maçta Malaga’yı 6-1 yendi. Elche Osasuna deplasmanında 0-2 kaybetti.",
+          "seri": "SportRadar olasılığı: Elche %24.3, beraberlik %26.6, Sevilla %49.1.",
+          "v": "Sevilla deplasmanda favori.",
+          "c": 2,
+          "bf": [
+            [
+              "X-2 (Sevilla kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "Sevilla MS 2",
+              "Düşük"
+            ]
+          ],
+          "fin": "0–0",
+          "bn": [
+            [
+              "12 puan",
+              "Elche"
+            ],
+            [
+              "26 puan",
+              "Sevilla"
+            ]
+          ]
+        },
+        {
+          "id": "p1",
+          "lig": "Premier Lig · 15. hafta",
+          "d": "2026-12-12T20:30:00+03:00",
+          "h": "Manchester City",
+          "a": "Chelsea",
+          "pr": [
+            58,
+            20,
+            22
+          ],
+          "fnote": "Haaland 14 maçta 12 gol atarak ligin gol lideri. Chelsea son maçta Liverpool’u 3-0 yendi. City son deplasman maçlarında (Brentford, Barcelona) puan kaybetti.",
+          "hi": [
+            "Kovačić (şüpheli)"
+          ],
+          "ai": [
+            "João Pedro",
+            "Reece James",
+            "Hato (şüpheli)"
+          ],
+          "seri": "İki takım da 14 maçta 27 gol attı. SportRadar olasılığı: City %59.2, beraberlik %21.1, Chelsea %19.7.",
+          "v": "City evinde favori. Chelsea’nin savunmasında üç eksik var ama formu yükselişte.",
+          "c": 2,
+          "bf": [
+            [
+              "1X (City kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "Karşılıklı gol var",
+              "Orta"
+            ]
+          ],
+          "bn": [
+            [
+              "27 puan",
+              "Manchester City"
+            ],
+            [
+              "22 puan",
+              "Chelsea"
+            ]
+          ]
+        },
+        {
+          "id": "d1",
+          "lig": "Bundesliga",
+          "d": "2026-12-12T17:30:00+03:00",
+          "h": "Borussia Dortmund",
+          "a": "Augsburg",
+          "pr": [
+            58,
+            21,
+            21
+          ],
+          "fnote": "Dortmund son maçta Schalke’yi deplasmanda 1-0 yendi. Augsburg Köln’ü 2-0 yendi.",
+          "seri": "SportRadar olasılığı: Dortmund %62.5, beraberlik %19.4, Augsburg %18.1.",
+          "v": "Dortmund evinde favori.",
+          "c": 2,
+          "bf": [
+            [
+              "1X (Dortmund kazanır ya da berabere)",
+              "Orta"
+            ]
+          ],
+          "bn": [
+            [
+              "27 puan",
+              "Borussia Dortmund"
+            ],
+            [
+              "18 puan",
+              "Augsburg"
+            ]
+          ]
+        },
+        {
+          "id": "a1",
+          "lig": "La Liga",
+          "d": "2026-12-12T20:30:00+03:00",
+          "h": "Málaga",
+          "a": "Barcelona",
+          "pr": [
+            5,
+            8,
+            87
+          ],
+          "fnote": "Barcelona Celta’yı 4-1 yendi. Málaga Sevilla deplasmanında 6-1 kaybetti.",
+          "seri": "SportRadar olasılığı: Barcelona %86.9, beraberlik %8.4, Málaga %4.7.",
+          "v": "Barcelona deplasmanda net favori.",
+          "c": 3,
+          "bf": [
+            [
+              "Barcelona MS 2",
+              "Yüksek"
+            ]
+          ],
+          "bn": [
+            [
+              "5 puan",
+              "Málaga"
+            ],
+            [
+              "45 puan",
+              "Barcelona"
+            ]
+          ]
+        },
+        {
+          "id": "a2",
+          "lig": "La Liga",
+          "d": "2026-12-12T23:00:00+03:00",
+          "h": "Real Betis",
+          "a": "Racing Santander",
+          "pr": [
+            69,
+            15,
+            16
+          ],
+          "fnote": "Betis Atlético’yu deplasmanda 6-5 yendi. Racing Santander Deportivo’ya 1-2 kaybetti.",
+          "seri": "SportRadar olasılığı: Betis %65.3, beraberlik %17.7, Racing %17.",
+          "v": "Betis evinde favori ama savunması gol yiyor (son maçta 5 gol yedi).",
+          "c": 2,
+          "bf": [
+            [
+              "1X (Betis kazanır ya da berabere)",
+              "Orta"
+            ]
+          ],
+          "bn": [
+            [
+              "30 puan",
+              "Real Betis"
+            ],
+            [
+              "20 puan",
+              "Racing Santander"
+            ]
+          ]
+        },
+        {
+          "id": "rm1",
+          "lig": "La Liga",
+          "d": "2026-12-13T23:00:00+03:00",
+          "h": "Real Madrid",
+          "a": "Osasuna",
+          "pr": [
+            85,
+            10,
+            5
+          ],
+          "v": "SportRadar olasılığı: Real Madrid %86.3.",
+          "c": 3,
+          "bn": [
+            [
+              "37 puan",
+              "Real Madrid"
+            ],
+            [
+              "19 puan",
+              "Osasuna"
+            ]
+          ],
+          "fnote": "Real Madrid 16 maçta 12G 1B 3M (37 puan, 2. sıra). Osasuna 15 maçta 5G 4B 6M (19 puan, 11. sıra).",
+          "bf": [
+            [
+              "Real Madrid MS 1",
+              "Yüksek"
+            ],
+            [
+              "1X (Real Madrid kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "2.5 üst",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "ars1",
+          "lig": "Premier Lig · 15. hafta",
+          "d": "2026-12-13T17:00:00+03:00",
+          "h": "Arsenal",
+          "a": "Bournemouth",
+          "pr": [
+            53,
+            27,
+            20
+          ],
+          "v": "SportRadar olasılığı: Arsenal %59.7. Arsenal Spurs deplasmanında 1-1 berabere kalmıştı.",
+          "c": 2,
+          "bn": [
+            [
+              "31 puan",
+              "Arsenal"
+            ],
+            [
+              "22 puan",
+              "Bournemouth"
+            ]
+          ],
+          "fnote": "Arsenal 14 maçta 9G 4B 1M (31 puan, 1. sıra). AFC Bournemouth 14 maçta 6G 4B 4M (22 puan, 8. sıra).",
+          "bf": [
+            [
+              "1X (Arsenal kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "3.5 alt",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-ucl-401915282",
+          "lig": "Şampiyonlar Ligi",
+          "d": "2026-12-09T20:45:00+03:00",
+          "h": "Slovan Bratislava",
+          "a": "Shakhtar Donetsk",
+          "pr": [
+            4,
+            14,
+            82
+          ],
+          "v": "Shakhtar Donetsk deplasmanda favori. Beklenen gol: 0.36 – 2.32.",
+          "c": 3,
+          "fin": "0–3",
+          "bn": [
+            [
+              "0 puan",
+              "Slovan Bratislava"
+            ],
+            [
+              "7 puan",
+              "Shakhtar Donetsk"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Slovan Bratislava galibiyet",
+              "p": 0
+            },
+            {
+              "l": "Shakhtar Donetsk galibiyet",
+              "p": 33
+            }
+          ],
+          "fnote": "Slovan Bratislava 6 maçta 0G 0B 6M (0 puan, 36. sıra). Shakhtar Donetsk 6 maçta 2G 1B 3M (7 puan, 21. sıra).",
+          "bf": [
+            [
+              "Shakhtar Donetsk MS 2",
+              "Yüksek"
+            ],
+            [
+              "X-2 (Shakhtar Donetsk kazanır ya da berabere)",
+              "Yüksek"
+            ]
+          ]
+        },
+        {
+          "id": "espn-ucl-401915281",
+          "lig": "Şampiyonlar Ligi",
+          "d": "2026-12-09T23:00:00+03:00",
+          "h": "LASK Linz",
+          "a": "Fenerbahçe",
+          "pr": [
+            63,
+            16,
+            21
+          ],
+          "v": "LASK Linz evinde favori. Beklenen gol: 3.32 – 2.00.",
+          "c": 2,
+          "fin": "2–2",
+          "bn": [
+            [
+              "7 puan",
+              "LASK Linz"
+            ],
+            [
+              "9 puan",
+              "Fenerbahçe"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "LASK Linz galibiyet",
+              "p": 33
+            },
+            {
+              "l": "Fenerbahçe galibiyet",
+              "p": 33
+            }
+          ],
+          "fnote": "LASK Linz 6 maçta 2G 1B 3M (7 puan, 22. sıra). Fenerbahçe 6 maçta 2G 3B 1M (9 puan, 17. sıra).",
+          "bf": [
+            [
+              "LASK Linz MS 1",
+              "Orta"
+            ],
+            [
+              "1X (LASK Linz kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "Karşılıklı gol var",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-ucl-401915370",
+          "lig": "Şampiyonlar Ligi",
+          "d": "2026-12-09T23:00:00+03:00",
+          "h": "Lens",
+          "a": "Bodo/Glimt",
+          "pr": [
+            52,
+            19,
+            29
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Lens (%52).",
+          "c": 1,
+          "fin": "4–0",
+          "bn": [
+            [
+              "6 puan",
+              "Lens"
+            ],
+            [
+              "7 puan",
+              "Bodo/Glimt"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Lens galibiyet",
+              "p": 33
+            },
+            {
+              "l": "Bodo/Glimt galibiyet",
+              "p": 33
+            }
+          ],
+          "fnote": "Lens 6 maçta 2G 0B 4M (6 puan, 30. sıra). Bodo/Glimt 6 maçta 2G 1B 3M (7 puan, 28. sıra).",
+          "bf": [
+            [
+              "1X (Lens kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "Karşılıklı gol var",
+              "Orta"
+            ],
+            [
+              "2.5 üst",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-ucl-401915369",
+          "lig": "Şampiyonlar Ligi",
+          "d": "2026-12-09T23:00:00+03:00",
+          "h": "Liverpool",
+          "a": "Porto",
+          "pr": [
+            56,
+            17,
+            27
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Liverpool (%56).",
+          "c": 2,
+          "fin": "1–2",
+          "bn": [
+            [
+              "12 puan",
+              "Liverpool"
+            ],
+            [
+              "9 puan",
+              "Porto"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Liverpool galibiyet",
+              "p": 67
+            },
+            {
+              "l": "Porto galibiyet",
+              "p": 50
+            }
+          ],
+          "fnote": "Liverpool 6 maçta 4G 0B 2M (12 puan, 7. sıra). Porto 6 maçta 3G 0B 3M (9 puan, 14. sıra).",
+          "bf": [
+            [
+              "1X (Liverpool kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "Karşılıklı gol var",
+              "Orta"
+            ],
+            [
+              "2.5 üst",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-ucl-401915366",
+          "lig": "Şampiyonlar Ligi",
+          "d": "2026-12-09T23:00:00+03:00",
+          "h": "PSV Eindhoven",
+          "a": "Atlético Madrid",
+          "pr": [
+            19,
+            30,
+            51
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Atlético Madrid (%51).",
+          "c": 3,
+          "fin": "1–1",
+          "bn": [
+            [
+              "5 puan",
+              "PSV Eindhoven"
+            ],
+            [
+              "8 puan",
+              "Atlético Madrid"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "PSV Eindhoven galibiyet",
+              "p": 17
+            },
+            {
+              "l": "Atlético Madrid galibiyet",
+              "p": 33
+            }
+          ],
+          "fnote": "PSV Eindhoven 6 maçta 1G 2B 3M (5 puan, 31. sıra). Atlético Madrid 6 maçta 2G 2B 2M (8 puan, 19. sıra).",
+          "bf": [
+            [
+              "X-2 (Atlético Madrid kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "3.5 alt",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-ucl-401915365",
+          "lig": "Şampiyonlar Ligi",
+          "d": "2026-12-09T23:00:00+03:00",
+          "h": "VfB Stuttgart",
+          "a": "Lille",
+          "pr": [
+            53,
+            26,
+            21
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: VfB Stuttgart (%53).",
+          "c": 2,
+          "fin": "0–1",
+          "bn": [
+            [
+              "7 puan",
+              "VfB Stuttgart"
+            ],
+            [
+              "7 puan",
+              "Lille"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "VfB Stuttgart galibiyet",
+              "p": 33
+            },
+            {
+              "l": "Lille galibiyet",
+              "p": 33
+            }
+          ],
+          "fnote": "VfB Stuttgart 6 maçta 2G 1B 3M (7 puan, 23. sıra). Lille 6 maçta 2G 1B 3M (7 puan, 27. sıra).",
+          "bf": [
+            [
+              "1X (VfB Stuttgart kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "3.5 alt",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-epl-401879206",
+          "lig": "Premier Lig",
+          "d": "2026-12-12T18:00:00+03:00",
+          "h": "Fulham",
+          "a": "Brentford",
+          "pr": [
+            21,
+            26,
+            53
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Brentford (%53).",
+          "c": 2,
+          "bn": [
+            [
+              "13 puan",
+              "Fulham"
+            ],
+            [
+              "22 puan",
+              "Brentford"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Fulham galibiyet",
+              "p": 14
+            },
+            {
+              "l": "Brentford galibiyet",
+              "p": 36
+            }
+          ],
+          "fnote": "Fulham 14 maçta 2G 7B 5M (13 puan, 16. sıra). Brentford 14 maçta 5G 7B 2M (22 puan, 6. sıra).",
+          "bf": [
+            [
+              "X-2 (Brentford kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "3.5 alt",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-epl-401878744",
+          "lig": "Premier Lig",
+          "d": "2026-12-12T18:00:00+03:00",
+          "h": "Ipswich Town",
+          "a": "Newcastle United",
+          "pr": [
+            28,
+            25,
+            47
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Newcastle United (%47).",
+          "c": 2,
+          "bn": [
+            [
+              "12 puan",
+              "Ipswich Town"
+            ],
+            [
+              "19 puan",
+              "Newcastle United"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Ipswich Town galibiyet",
+              "p": 21
+            },
+            {
+              "l": "Newcastle United galibiyet",
+              "p": 36
+            }
+          ],
+          "fnote": "Ipswich Town 14 maçta 3G 3B 8M (12 puan, 17. sıra). Newcastle United 14 maçta 5G 4B 5M (19 puan, 12. sıra).",
+          "bf": [
+            [
+              "X-2 (Newcastle United kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "Karşılıklı gol var",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-epl-401878743",
+          "lig": "Premier Lig",
+          "d": "2026-12-12T18:00:00+03:00",
+          "h": "Liverpool",
+          "a": "Leeds United",
+          "pr": [
+            38,
+            29,
+            33
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Liverpool (%38).",
+          "c": 1,
+          "bn": [
+            [
+              "25 puan",
+              "Liverpool"
+            ],
+            [
+              "23 puan",
+              "Leeds United"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Liverpool galibiyet",
+              "p": 50
+            },
+            {
+              "l": "Leeds United galibiyet",
+              "p": 43
+            }
+          ],
+          "fnote": "Liverpool 14 maçta 7G 4B 3M (25 puan, 3. sıra). Leeds United 14 maçta 6G 5B 3M (23 puan, 5. sıra).",
+          "bf": [
+            [
+              "3.5 alt",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-epl-401878745",
+          "lig": "Premier Lig",
+          "d": "2026-12-13T17:00:00+03:00",
+          "h": "Brighton & Hove Albion",
+          "a": "Everton",
+          "pr": [
+            66,
+            21,
+            13
+          ],
+          "v": "Brighton & Hove Albion evinde favori. Beklenen gol: 1.87 – 0.51.",
+          "c": 2,
+          "bn": [
+            [
+              "24 puan",
+              "Brighton & Hove Albion"
+            ],
+            [
+              "18 puan",
+              "Everton"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Brighton & Hove Albion galibiyet",
+              "p": 50
+            },
+            {
+              "l": "Everton galibiyet",
+              "p": 29
+            }
+          ],
+          "fnote": "Brighton & Hove Albion 14 maçta 7G 3B 4M (24 puan, 4. sıra). Everton 14 maçta 4G 6B 4M (18 puan, 13. sıra).",
+          "bf": [
+            [
+              "Brighton & Hove Albion MS 1",
+              "Orta"
+            ],
+            [
+              "1X (Brighton & Hove Albion kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "3.5 alt",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-epl-401878741",
+          "lig": "Premier Lig",
+          "d": "2026-12-13T17:00:00+03:00",
+          "h": "Sunderland",
+          "a": "Nottingham Forest",
+          "pr": [
+            25,
+            34,
+            41
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Nottingham Forest (%41).",
+          "c": 2,
+          "bn": [
+            [
+              "12 puan",
+              "Sunderland"
+            ],
+            [
+              "14 puan",
+              "Nottingham Forest"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Sunderland galibiyet",
+              "p": 21
+            },
+            {
+              "l": "Nottingham Forest galibiyet",
+              "p": 21
+            }
+          ],
+          "fnote": "Sunderland 14 maçta 3G 3B 8M (12 puan, 18. sıra). Nottingham Forest 14 maçta 3G 5B 6M (14 puan, 15. sıra).",
+          "bf": [
+            [
+              "X-2 (Nottingham Forest kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "3.5 alt",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-epl-401879208",
+          "lig": "Premier Lig",
+          "d": "2026-12-13T19:30:00+03:00",
+          "h": "Coventry City",
+          "a": "Aston Villa",
+          "pr": [
+            28,
+            24,
+            48
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Aston Villa (%48).",
+          "c": 2,
+          "bn": [
+            [
+              "15 puan",
+              "Coventry City"
+            ],
+            [
+              "19 puan",
+              "Aston Villa"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Coventry City galibiyet",
+              "p": 36
+            },
+            {
+              "l": "Aston Villa galibiyet",
+              "p": 29
+            }
+          ],
+          "fnote": "Coventry City 14 maçta 5G 0B 9M (15 puan, 14. sıra). Aston Villa 14 maçta 4G 7B 3M (19 puan, 11. sıra).",
+          "bf": [
+            [
+              "X-2 (Aston Villa kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "Karşılıklı gol var",
+              "Düşük"
+            ],
+            [
+              "2.5 üst",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-epl-401879207",
+          "lig": "Premier Lig",
+          "d": "2026-12-13T22:00:00+03:00",
+          "h": "Crystal Palace",
+          "a": "Manchester United",
+          "pr": [
+            37,
+            22,
+            41
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Manchester United (%41).",
+          "c": 1,
+          "bn": [
+            [
+              "8 puan",
+              "Crystal Palace"
+            ],
+            [
+              "11 puan",
+              "Manchester United"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Crystal Palace galibiyet",
+              "p": 14
+            },
+            {
+              "l": "Manchester United galibiyet",
+              "p": 14
+            }
+          ],
+          "fnote": "Crystal Palace 14 maçta 2G 2B 10M (8 puan, 20. sıra). Manchester United 14 maçta 2G 5B 7M (11 puan, 19. sıra).",
+          "bf": [
+            [
+              "Karşılıklı gol var",
+              "Orta"
+            ],
+            [
+              "2.5 üst",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-epl-401879205",
+          "lig": "Premier Lig",
+          "d": "2026-12-14T23:00:00+03:00",
+          "h": "Hull City",
+          "a": "Tottenham Hotspur",
+          "pr": [
+            34,
+            31,
+            35
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Tottenham Hotspur (%35).",
+          "c": 1,
+          "bn": [
+            [
+              "21 puan",
+              "Hull City"
+            ],
+            [
+              "20 puan",
+              "Tottenham Hotspur"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Hull City galibiyet",
+              "p": 36
+            },
+            {
+              "l": "Tottenham Hotspur galibiyet",
+              "p": 36
+            }
+          ],
+          "fnote": "Hull City 14 maçta 5G 6B 3M (21 puan, 9. sıra). Tottenham Hotspur 14 maçta 5G 5B 4M (20 puan, 10. sıra).",
+          "bf": [
+            [
+              "3.5 alt",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-laliga-401882771",
+          "lig": "La Liga",
+          "d": "2026-12-12T16:00:00+03:00",
+          "h": "Levante",
+          "a": "Alavés",
+          "pr": [
+            29,
+            24,
+            47
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Alavés (%47).",
+          "c": 1,
+          "bn": [
+            [
+              "12 puan",
+              "Levante"
+            ],
+            [
+              "20 puan",
+              "Alavés"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Levante galibiyet",
+              "p": 13
+            },
+            {
+              "l": "Alavés galibiyet",
+              "p": 33
+            }
+          ],
+          "fnote": "Levante 15 maçta 2G 6B 7M (12 puan, 18. sıra). Alavés 15 maçta 5G 5B 5M (20 puan, 9. sıra).",
+          "bf": [
+            [
+              "X-2 (Alavés kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "Karşılıklı gol var",
+              "Düşük"
+            ],
+            [
+              "2.5 üst",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-laliga-401882767",
+          "lig": "La Liga",
+          "d": "2026-12-12T18:15:00+03:00",
+          "h": "Villarreal",
+          "a": "Rayo Vallecano",
+          "pr": [
+            67,
+            18,
+            15
+          ],
+          "v": "Villarreal evinde favori. Beklenen gol: 2.54 – 1.02.",
+          "c": 2,
+          "bn": [
+            [
+              "21 puan",
+              "Villarreal"
+            ],
+            [
+              "18 puan",
+              "Rayo Vallecano"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Villarreal galibiyet",
+              "p": 40
+            },
+            {
+              "l": "Rayo Vallecano galibiyet",
+              "p": 33
+            }
+          ],
+          "fnote": "Villarreal 15 maçta 6G 3B 6M (21 puan, 8. sıra). Rayo Vallecano 15 maçta 5G 3B 7M (18 puan, 13. sıra).",
+          "bf": [
+            [
+              "Villarreal MS 1",
+              "Orta"
+            ],
+            [
+              "1X (Villarreal kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "Karşılıklı gol var",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-laliga-401882776",
+          "lig": "La Liga",
+          "d": "2026-12-13T16:00:00+03:00",
+          "h": "Atlético Madrid",
+          "a": "Valencia",
+          "pr": [
+            72,
+            17,
+            11
+          ],
+          "v": "Atlético Madrid evinde favori. Beklenen gol: 2.31 – 0.77.",
+          "c": 3,
+          "bn": [
+            [
+              "34 puan",
+              "Atlético Madrid"
+            ],
+            [
+              "16 puan",
+              "Valencia"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Atlético Madrid galibiyet",
+              "p": 69
+            },
+            {
+              "l": "Valencia galibiyet",
+              "p": 27
+            }
+          ],
+          "fnote": "Atlético Madrid 16 maçta 11G 1B 4M (34 puan, 3. sıra). Valencia 15 maçta 4G 4B 7M (16 puan, 15. sıra).",
+          "bf": [
+            [
+              "Atlético Madrid MS 1",
+              "Yüksek"
+            ],
+            [
+              "1X (Atlético Madrid kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "2.5 üst",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-laliga-401882774",
+          "lig": "La Liga",
+          "d": "2026-12-13T18:15:00+03:00",
+          "h": "Deportivo",
+          "a": "Athletic Club",
+          "pr": [
+            24,
+            25,
+            51
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Athletic Club (%51).",
+          "c": 2,
+          "bn": [
+            [
+              "18 puan",
+              "Deportivo"
+            ],
+            [
+              "23 puan",
+              "Athletic Club"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Deportivo galibiyet",
+              "p": 27
+            },
+            {
+              "l": "Athletic Club galibiyet",
+              "p": 40
+            }
+          ],
+          "fnote": "Deportivo 15 maçta 4G 6B 5M (18 puan, 12. sıra). Athletic Club 15 maçta 6G 5B 4M (23 puan, 6. sıra).",
+          "bf": [
+            [
+              "X-2 (Athletic Club kazanır ya da berabere)",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-laliga-401882768",
+          "lig": "La Liga",
+          "d": "2026-12-13T20:30:00+03:00",
+          "h": "Real Sociedad",
+          "a": "Getafe",
+          "pr": [
+            61,
+            22,
+            17
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Real Sociedad (%61).",
+          "c": 3,
+          "bn": [
+            [
+              "22 puan",
+              "Real Sociedad"
+            ],
+            [
+              "13 puan",
+              "Getafe"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Real Sociedad galibiyet",
+              "p": 44
+            },
+            {
+              "l": "Getafe galibiyet",
+              "p": 20
+            }
+          ],
+          "fnote": "Real Sociedad 16 maçta 7G 1B 8M (22 puan, 7. sıra). Getafe 15 maçta 3G 4B 8M (13 puan, 17. sıra).",
+          "bf": [
+            [
+              "Real Sociedad MS 1",
+              "Orta"
+            ],
+            [
+              "1X (Real Sociedad kazanır ya da berabere)",
+              "Yüksek"
+            ]
+          ]
+        },
+        {
+          "id": "espn-laliga-401882772",
+          "lig": "La Liga",
+          "d": "2026-12-14T23:00:00+03:00",
+          "h": "Espanyol",
+          "a": "Celta Vigo",
+          "pr": [
+            43,
+            33,
+            24
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Espanyol (%43).",
+          "c": 2,
+          "bn": [
+            [
+              "17 puan",
+              "Espanyol"
+            ],
+            [
+              "13 puan",
+              "Celta Vigo"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Espanyol galibiyet",
+              "p": 27
+            },
+            {
+              "l": "Celta Vigo galibiyet",
+              "p": 13
+            }
+          ],
+          "fnote": "Espanyol 15 maçta 4G 5B 6M (17 puan, 14. sıra). Celta Vigo 15 maçta 2G 7B 6M (13 puan, 16. sıra).",
+          "bf": [
+            [
+              "1X (Espanyol kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "3.5 alt",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-buli-401884704",
+          "lig": "Bundesliga",
+          "d": "2026-12-11T22:30:00+03:00",
+          "h": "Hamburg SV",
+          "a": "Schalke 04",
+          "pr": [
+            43,
+            29,
+            28
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Hamburg SV (%43).",
+          "c": 2,
+          "fin": "1–3",
+          "bn": [
+            [
+              "16 puan",
+              "Hamburg SV"
+            ],
+            [
+              "10 puan",
+              "Schalke 04"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Hamburg SV galibiyet",
+              "p": 38
+            },
+            {
+              "l": "Schalke 04 galibiyet",
+              "p": 15
+            }
+          ],
+          "fnote": "Hamburg SV 13 maçta 5G 1B 7M (16 puan, 11. sıra). Schalke 04 13 maçta 2G 4B 7M (10 puan, 16. sıra).",
+          "bf": [
+            [
+              "1X (Hamburg SV kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "3.5 alt",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-buli-401884703",
+          "lig": "Bundesliga",
+          "d": "2026-12-12T17:30:00+03:00",
+          "h": "FC Cologne",
+          "a": "RB Leipzig",
+          "pr": [
+            22,
+            19,
+            59
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: RB Leipzig (%59).",
+          "c": 2,
+          "bn": [
+            [
+              "13 puan",
+              "FC Cologne"
+            ],
+            [
+              "22 puan",
+              "RB Leipzig"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "FC Cologne galibiyet",
+              "p": 25
+            },
+            {
+              "l": "RB Leipzig galibiyet",
+              "p": 58
+            }
+          ],
+          "fnote": "FC Cologne 12 maçta 3G 4B 5M (13 puan, 13. sıra). RB Leipzig 12 maçta 7G 1B 4M (22 puan, 5. sıra).",
+          "bf": [
+            [
+              "RB Leipzig MS 2",
+              "Orta"
+            ],
+            [
+              "X-2 (RB Leipzig kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "Karşılıklı gol var",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-buli-401884701",
+          "lig": "Bundesliga",
+          "d": "2026-12-12T17:30:00+03:00",
+          "h": "SC Paderborn 07",
+          "a": "SV Elversberg",
+          "pr": [
+            46,
+            22,
+            32
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: SC Paderborn 07 (%46).",
+          "c": 1,
+          "bn": [
+            [
+              "13 puan",
+              "SC Paderborn 07"
+            ],
+            [
+              "16 puan",
+              "SV Elversberg"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "SC Paderborn 07 galibiyet",
+              "p": 25
+            },
+            {
+              "l": "SV Elversberg galibiyet",
+              "p": 42
+            }
+          ],
+          "fnote": "SC Paderborn 07 12 maçta 3G 4B 5M (13 puan, 14. sıra). SV Elversberg 12 maçta 5G 1B 6M (16 puan, 10. sıra).",
+          "bf": [
+            [
+              "Karşılıklı gol var",
+              "Orta"
+            ],
+            [
+              "2.5 üst",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-buli-401884708",
+          "lig": "Bundesliga",
+          "d": "2026-12-12T17:30:00+03:00",
+          "h": "VfB Stuttgart",
+          "a": "1. FC Union Berlin",
+          "pr": [
+            74,
+            15,
+            11
+          ],
+          "v": "VfB Stuttgart evinde favori. Beklenen gol: 2.84 – 0.89.",
+          "c": 3,
+          "bn": [
+            [
+              "14 puan",
+              "VfB Stuttgart"
+            ],
+            [
+              "7 puan",
+              "1. FC Union Berlin"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "VfB Stuttgart galibiyet",
+              "p": 33
+            },
+            {
+              "l": "1. FC Union Berlin galibiyet",
+              "p": 8
+            }
+          ],
+          "fnote": "VfB Stuttgart 12 maçta 4G 2B 6M (14 puan, 12. sıra). 1. FC Union Berlin 12 maçta 1G 4B 7M (7 puan, 17. sıra).",
+          "bf": [
+            [
+              "VfB Stuttgart MS 1",
+              "Yüksek"
+            ],
+            [
+              "1X (VfB Stuttgart kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "2.5 üst",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-buli-401884705",
+          "lig": "Bundesliga",
+          "d": "2026-12-12T20:30:00+03:00",
+          "h": "Borussia Mönchengladbach",
+          "a": "Eintracht Frankfurt",
+          "pr": [
+            24,
+            19,
+            57
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Eintracht Frankfurt (%57).",
+          "c": 2,
+          "bn": [
+            [
+              "5 puan",
+              "Borussia Mönchengladbach"
+            ],
+            [
+              "19 puan",
+              "Eintracht Frankfurt"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Borussia Mönchengladbach galibiyet",
+              "p": 8
+            },
+            {
+              "l": "Eintracht Frankfurt galibiyet",
+              "p": 42
+            }
+          ],
+          "fnote": "Borussia Mönchengladbach 12 maçta 1G 2B 9M (5 puan, 18. sıra). Eintracht Frankfurt 12 maçta 5G 4B 3M (19 puan, 7. sıra).",
+          "bf": [
+            [
+              "X-2 (Eintracht Frankfurt kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "Karşılıklı gol var",
+              "Orta"
+            ],
+            [
+              "2.5 üst",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-buli-401884706",
+          "lig": "Bundesliga",
+          "d": "2026-12-13T17:30:00+03:00",
+          "h": "Mainz",
+          "a": "SC Freiburg",
+          "pr": [
+            27,
+            20,
+            53
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: SC Freiburg (%53).",
+          "c": 2,
+          "bn": [
+            [
+              "16 puan",
+              "Mainz"
+            ],
+            [
+              "24 puan",
+              "SC Freiburg"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Mainz galibiyet",
+              "p": 42
+            },
+            {
+              "l": "SC Freiburg galibiyet",
+              "p": 58
+            }
+          ],
+          "fnote": "Mainz 12 maçta 5G 1B 6M (16 puan, 9. sıra). SC Freiburg 12 maçta 7G 3B 2M (24 puan, 4. sıra).",
+          "bf": [
+            [
+              "X-2 (SC Freiburg kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "Karşılıklı gol var",
+              "Orta"
+            ],
+            [
+              "2.5 üst",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-buli-401884707",
+          "lig": "Bundesliga",
+          "d": "2026-12-13T19:30:00+03:00",
+          "h": "TSG Hoffenheim",
+          "a": "Bayern Münih",
+          "pr": [
+            13,
+            14,
+            73
+          ],
+          "v": "Bayern Münih deplasmanda favori. Beklenen gol: 0.89 – 3.20.",
+          "c": 3,
+          "bn": [
+            [
+              "13 puan",
+              "TSG Hoffenheim"
+            ],
+            [
+              "26 puan",
+              "Bayern Münih"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "TSG Hoffenheim galibiyet",
+              "p": 33
+            },
+            {
+              "l": "Bayern Münih galibiyet",
+              "p": 58
+            }
+          ],
+          "fnote": "TSG Hoffenheim 12 maçta 4G 1B 7M (13 puan, 15. sıra). Bayern Münih 12 maçta 7G 5B 0M (26 puan, 2. sıra).",
+          "bf": [
+            [
+              "Bayern Münih MS 2",
+              "Yüksek"
+            ],
+            [
+              "X-2 (Bayern Münih kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "Karşılıklı gol var",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-buli-401884702",
+          "lig": "Bundesliga",
+          "d": "2026-12-13T21:30:00+03:00",
+          "h": "Werder Bremen",
+          "a": "Bayer Leverkusen",
+          "pr": [
+            33,
+            19,
+            48
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Bayer Leverkusen (%48).",
+          "c": 1,
+          "bn": [
+            [
+              "19 puan",
+              "Werder Bremen"
+            ],
+            [
+              "25 puan",
+              "Bayer Leverkusen"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Werder Bremen galibiyet",
+              "p": 42
+            },
+            {
+              "l": "Bayer Leverkusen galibiyet",
+              "p": 67
+            }
+          ],
+          "fnote": "Werder Bremen 12 maçta 5G 4B 3M (19 puan, 6. sıra). Bayer Leverkusen 12 maçta 8G 1B 3M (25 puan, 3. sıra).",
+          "bf": [
+            [
+              "Karşılıklı gol var",
+              "Orta"
+            ],
+            [
+              "2.5 üst",
+              "Orta"
+            ]
+          ]
+        }
+      ]
+    },
+    "b": {
+      "n": "Basket",
+      "ic": "🏀",
+      "c": "#ff8a3d",
+      "c2": "#c2410c",
+      "ct": "Basket kuponu",
+      "pk": [
+        {
+          "id": "b1",
+          "p": "MS 1 · Fenerbahçe",
+          "why": "Evinde, Efes geçen hafta evinde kaybetti",
+          "c": 2
+        },
+        {
+          "id": "k1",
+          "p": "Orlando kazanır",
+          "why": "Chicago son iki maçı da kaybetti, tool olasılığı %74.7",
+          "c": 3
+        },
+        {
+          "id": "k2",
+          "p": "Toronto kazanır",
+          "why": "Milwaukee 27 sayı farkla kaybetti, tool olasılığı %70",
+          "c": 2
+        },
+        {
+          "id": "k3",
+          "p": "Indiana kazanır",
+          "why": "Indiana son maçta Miami’yi 28 sayı farkla yendi, tool olasılığı %64.7",
+          "c": 2
+        },
+        {
+          "id": "k4",
+          "p": "Lakers kazanır",
+          "why": "Lakers son maçı deplasmanda kazandı, tool olasılığı %68.1",
+          "c": 2
+        },
+        {
+          "id": "k5",
+          "p": "Celtics +2.5 handikap",
+          "why": "Spurs sakat, maç çok çekişmeli; tek NBA bahsi",
+          "c": 1
+        },
+        {
+          "id": "espn-nba-401910102",
+          "p": "Spurs kazanır",
+          "why": "San Antonio Spurs sayı farkı ve galibiyet oranıyla önde (%92)",
+          "c": 3
+        },
+        {
+          "id": "espn-nba-401910107",
+          "p": "Celtics kazanır",
+          "why": "Boston Celtics sayı farkı ve galibiyet oranıyla önde (%89)",
+          "c": 3
+        },
+        {
+          "id": "espn-nba-401910090",
+          "p": "Grizzlies kazanır",
+          "why": "Memphis Grizzlies sayı farkı ve galibiyet oranıyla önde (%85)",
+          "c": 3
+        },
+        {
+          "id": "espn-nba-401910101",
+          "p": "Rockets kazanır",
+          "why": "Houston Rockets sayı farkı ve galibiyet oranıyla önde (%85)",
+          "c": 3
+        },
+        {
+          "id": "espn-nba-401910114",
+          "p": "Lakers kazanır",
+          "why": "Los Angeles Lakers sayı farkı ve galibiyet oranıyla önde (%85)",
+          "c": 3
+        },
+        {
+          "id": "espn-nba-401910109",
+          "p": "Mavericks kazanır",
+          "why": "Dallas Mavericks sayı farkı ve galibiyet oranıyla önde (%84)",
+          "c": 3
+        },
+        {
+          "id": "espn-nba-401910115",
+          "p": "Spurs kazanır",
+          "why": "San Antonio Spurs sayı farkı ve galibiyet oranıyla önde (%82)",
+          "c": 3
+        },
+        {
+          "id": "espn-nba-401910098",
+          "p": "Celtics kazanır",
+          "why": "Boston Celtics sayı farkı ve galibiyet oranıyla önde (%81)",
+          "c": 3
+        },
+        {
+          "id": "espn-nba-401910116",
+          "p": "Blazers kazanır",
+          "why": "Portland Trail Blazers sayı farkı ve galibiyet oranıyla önde (%70)",
+          "c": 2
+        },
+        {
+          "id": "espn-nba-401910095",
+          "p": "Timberwolves kazanır",
+          "why": "Minnesota Timberwolves sayı farkı ve galibiyet oranıyla önde (%68)",
+          "c": 2
+        },
+        {
+          "id": "espn-nba-401910100",
+          "p": "Pistons kazanır",
+          "why": "Detroit Pistons sayı farkı ve galibiyet oranıyla önde (%65)",
+          "c": 2
+        }
+      ],
+      "ms": [
+        {
+          "id": "b1",
+          "lig": "EuroLeague · 16. hafta",
+          "d": "2026-12-10T20:45:00+03:00",
+          "h": "Fenerbahçe Tarfin",
+          "a": "Anadolu Efes",
+          "fnote": "Fenerbahçe geçen hafta Kızılyıldız’ı yendi. Efes evinde Valencia’ya kaybetti.",
+          "hi": [],
+          "ai": [],
+          "seri": "Fenerbahçe galibiyetle, Efes yenilgiyle geliyor. Sakatlık listesi bulunamadı.",
+          "v": "Fenerbahçe hafif önde.",
+          "c": 2,
+          "rg": [
+            {
+              "l": "Fenerbahçe EuroLeague galibiyet",
+              "p": 67
+            },
+            {
+              "l": "Efes EuroLeague galibiyet",
+              "p": 40
+            }
+          ],
+          "sc": [
+            {
+              "l": "Fenerbahçe · iç saha galibiyet",
+              "v": 100,
+              "m": 100,
+              "u": "%",
+              "t": "8 / 8 maç"
+            }
+          ],
+          "fin": "86–79",
+          "pr": [
+            63,
+            0,
+            37
+          ]
+        },
+        {
+          "id": "b2",
+          "lig": "EuroLeague",
+          "d": "2026-12-10T22:45:00+03:00",
+          "h": "Paris",
+          "a": "Real Madrid",
+          "v": "Yeterli güncel veri yok, kupona alınmadı."
+        },
+        {
+          "id": "b3",
+          "lig": "EuroLeague",
+          "d": "2026-12-11T19:00:00+03:00",
+          "h": "Dubai",
+          "a": "Beşiktaş Fuzul",
+          "v": "Yeterli güncel veri yok, kupona alınmadı."
+        },
+        {
+          "id": "k1",
+          "lig": "NBA",
+          "d": "2026-12-11T03:00:00+03:00",
+          "h": "Orlando Magic",
+          "a": "Chicago Bulls",
+          "pr": [
+            75,
+            0,
+            25
+          ],
+          "bn": [
+            [
+              "%75.2",
+              "Orlando · SportRadar"
+            ],
+            [
+              "%24.8",
+              "Chicago"
+            ]
+          ],
+          "fnote": "Orlando son maçında Cleveland’ı 118-105 yendi. Chicago son iki maçını da kaybetti (104-116 ve 91-118).",
+          "seri": "Chicago son maçta Brooklyn’e 27 sayı farkla yenildi.",
+          "v": "Orlando evinde net favori.",
+          "c": 3,
+          "bf": [
+            [
+              "Orlando kazanır",
+              "Yüksek"
+            ]
+          ],
+          "fin": "101–106"
+        },
+        {
+          "id": "k2",
+          "lig": "NBA",
+          "d": "2026-12-11T04:00:00+03:00",
+          "h": "Milwaukee Bucks",
+          "a": "Toronto Raptors",
+          "pr": [
+            30,
+            0,
+            70
+          ],
+          "bn": [
+            [
+              "%29.6",
+              "Milwaukee · SportRadar"
+            ],
+            [
+              "%70.4",
+              "Toronto"
+            ]
+          ],
+          "fnote": "Toronto son maçta Charlotte’u 117-111 yendi. Milwaukee Utah deplasmanında 136-109 kaybetti.",
+          "seri": "Milwaukee son maçta 27 sayı farkla yenildi.",
+          "v": "Toronto deplasmanda favori.",
+          "c": 2,
+          "fin": "119–130"
+        },
+        {
+          "id": "k3",
+          "lig": "NBA",
+          "d": "2026-12-11T03:00:00+03:00",
+          "h": "Washington Wizards",
+          "a": "Indiana Pacers",
+          "pr": [
+            34,
+            0,
+            66
+          ],
+          "bn": [
+            [
+              "%34.4",
+              "Washington · SportRadar"
+            ],
+            [
+              "%65.6",
+              "Indiana"
+            ]
+          ],
+          "fnote": "Indiana son maçta Miami’yi 138-110 yendi. Washington New York’u 115-112 yendi, Miami’ye 125-121 kaybetti.",
+          "seri": "Washington’ın son maçları çekişmeli geçti.",
+          "v": "Indiana deplasmanda favori ama Washington son haftalarda dengeli oynadı.",
+          "c": 2,
+          "fin": "106–105"
+        },
+        {
+          "id": "k4",
+          "lig": "NBA",
+          "d": "2026-12-11T06:00:00+03:00",
+          "h": "Los Angeles Lakers",
+          "a": "Utah Jazz",
+          "pr": [
+            68,
+            0,
+            32
+          ],
+          "bn": [
+            [
+              "%68.1",
+              "Lakers · SportRadar"
+            ],
+            [
+              "%31.9",
+              "Utah"
+            ]
+          ],
+          "fnote": "Lakers son maçında Oklahoma City’yi deplasmanda 117-113 yendi. Utah Milwaukee’yi 136-109 yendi ama Portland’a 118-109 kaybetmişti.",
+          "seri": "Utah son iki maçının biri galibiyet biri yenilgi.",
+          "v": "Lakers evinde favori.",
+          "c": 2,
+          "fin": "119–120"
+        },
+        {
+          "id": "e1",
+          "lig": "EuroLeague · 16. hafta",
+          "d": "2026-12-11T19:00:00+03:00",
+          "h": "Dubai Basketbol",
+          "a": "Beşiktaş Fuzul",
+          "fnote": "Beşiktaş 15 maçta 6 galibiyet 9 yenilgiyle 15. sırada. Son maçta Panathinaikos’a 84-72 kaybetti, Metecan Birsen sakatlanıp sedyeyle çıktı.",
+          "seri": "Dubai için doğrulanmış form verisi bulamadım.",
+          "v": "Yeterli veri yok, kupona alınmadı."
+        },
+        {
+          "id": "e2",
+          "lig": "EuroLeague · 16. hafta",
+          "d": "2026-12-11T22:15:00+03:00",
+          "h": "Panathinaikos",
+          "a": "Olympiakos",
+          "fnote": "Panathinaikos son 3 maçını üst üste kazandı. Olympiakos 3 Aralık tablosunda 11-3 ile lider.",
+          "seri": "Yunan derbisi, iki takım da üst sıralarda.",
+          "v": "Dengeli derbi, kupona alınmadı."
+        },
+        {
+          "id": "k5",
+          "lig": "NBA Cup Final",
+          "d": "2026-12-12T04:00:00+03:00",
+          "h": "Boston Celtics",
+          "a": "San Antonio Spurs",
+          "pr": [
+            52,
+            0,
+            48
+          ],
+          "bn": [
+            [
+              "+110",
+              "Celtics · DraftKings"
+            ],
+            [
+              "−130",
+              "Spurs"
+            ]
+          ],
+          "fnote": "Celtics yarı finalde Atlanta’yı 111-97, Spurs Memphis’i 109-91 yendi. Spurs’ta Wembanyama ve Dylan Harper sakatlık raporunda, Celtics sağlık avantajıyla maça çıkıyor.",
+          "seri": "Handikap çizgisi Spurs −2.5, toplam 213.5 (DraftKings).",
+          "v": "Çok çekişmeli final. Spurs hafif favori ama sakat, Celtics +2.5 handikapla daha güvenli.",
+          "c": 1
+        },
+        {
+          "id": "espn-nba-401937107",
+          "lig": "NBA",
+          "d": "2026-12-11T03:00:00+03:00",
+          "h": "Charlotte Hornets",
+          "a": "New York Knicks",
+          "pr": [
+            22,
+            0,
+            78
+          ],
+          "bn": [
+            [
+              "%22",
+              "Hornets · ESPN/Model"
+            ],
+            [
+              "%78",
+              "Knicks"
+            ]
+          ],
+          "fnote": "Charlotte Hornets (5-17, ort. 102.7 sayı) — New York Knicks (13-11, ort. 109.7 sayı).",
+          "v": "New York Knicks belirgin favori (%78).",
+          "c": 3,
+          "bf": [
+            [
+              "Knicks kazanır",
+              "Yüksek"
+            ]
+          ],
+          "fin": "103–114"
+        },
+        {
+          "id": "espn-nba-401938680",
+          "lig": "NBA",
+          "d": "2026-12-11T03:00:00+03:00",
+          "h": "Philadelphia 76ers",
+          "a": "Detroit Pistons",
+          "pr": [
+            40,
+            0,
+            60
+          ],
+          "bn": [
+            [
+              "%40",
+              "76ers · ESPN/Model"
+            ],
+            [
+              "%60",
+              "Pistons"
+            ]
+          ],
+          "fnote": "Philadelphia 76ers (18-7, ort. 112.1 sayı) — Detroit Pistons (15-8, ort. 111.0 sayı).",
+          "v": "Çekişmeli NBA eşleşmesi, Detroit Pistons hafif önde (%60).",
+          "c": 2,
+          "bf": [
+            [
+              "Pistons kazanır",
+              "Orta"
+            ]
+          ],
+          "fin": "93–110"
+        },
+        {
+          "id": "espn-nba-401937110",
+          "lig": "NBA",
+          "d": "2026-12-11T03:30:00+03:00",
+          "h": "Brooklyn Nets",
+          "a": "New Orleans Pelicans",
+          "pr": [
+            66,
+            0,
+            34
+          ],
+          "bn": [
+            [
+              "%66",
+              "Nets · ESPN/Model"
+            ],
+            [
+              "%34",
+              "Pelicans"
+            ]
+          ],
+          "fnote": "Brooklyn Nets (8-15, ort. 111.3 sayı) — New Orleans Pelicans (7-18, ort. 114.4 sayı).",
+          "v": "Brooklyn Nets belirgin favori (%66).",
+          "c": 2,
+          "bf": [
+            [
+              "Nets kazanır",
+              "Orta"
+            ]
+          ],
+          "fin": "121–116"
+        },
+        {
+          "id": "espn-nba-401937111",
+          "lig": "NBA",
+          "d": "2026-12-11T03:30:00+03:00",
+          "h": "Miami Heat",
+          "a": "Cleveland Cavaliers",
+          "pr": [
+            73,
+            0,
+            27
+          ],
+          "bn": [
+            [
+              "%73",
+              "Heat · ESPN/Model"
+            ],
+            [
+              "%27",
+              "Cavaliers"
+            ]
+          ],
+          "fnote": "Miami Heat (15-8, ort. 119.4 sayı) — Cleveland Cavaliers (10-14, ort. 115.3 sayı).",
+          "v": "Miami Heat belirgin favori (%73).",
+          "c": 3,
+          "bf": [
+            [
+              "Heat kazanır",
+              "Yüksek"
+            ]
+          ],
+          "fin": "139–89"
+        },
+        {
+          "id": "espn-nba-401938765",
+          "lig": "NBA",
+          "d": "2026-12-11T04:00:00+03:00",
+          "h": "Dallas Mavericks",
+          "a": "Portland Trail Blazers",
+          "pr": [
+            51,
+            0,
+            49
+          ],
+          "bn": [
+            [
+              "%51",
+              "Mavericks · ESPN/Model"
+            ],
+            [
+              "%49",
+              "Blazers"
+            ]
+          ],
+          "fnote": "Dallas Mavericks (13-10, ort. 112.7 sayı) — Portland Trail Blazers (15-9, ort. 114.0 sayı).",
+          "v": "Çekişmeli NBA eşleşmesi, Dallas Mavericks hafif önde (%51).",
+          "c": 1,
+          "bf": [],
+          "fin": "129–95"
+        },
+        {
+          "id": "espn-nba-401937113",
+          "lig": "NBA",
+          "d": "2026-12-11T05:00:00+03:00",
+          "h": "Phoenix Suns",
+          "a": "Oklahoma City Thunder",
+          "pr": [
+            40,
+            0,
+            60
+          ],
+          "bn": [
+            [
+              "%40",
+              "Suns · ESPN/Model"
+            ],
+            [
+              "%60",
+              "Thunder"
+            ]
+          ],
+          "fnote": "Phoenix Suns (10-13, ort. 111.9 sayı) — Oklahoma City Thunder (12-12, ort. 113.1 sayı).",
+          "v": "Çekişmeli NBA eşleşmesi, Oklahoma City Thunder hafif önde (%60).",
+          "c": 2,
+          "bf": [
+            [
+              "Thunder kazanır",
+              "Orta"
+            ]
+          ],
+          "fin": "104–123"
+        },
+        {
+          "id": "espn-nba-401937114",
+          "lig": "NBA",
+          "d": "2026-12-11T06:00:00+03:00",
+          "h": "Golden State Warriors",
+          "a": "Denver Nuggets",
+          "pr": [
+            66,
+            0,
+            34
+          ],
+          "bn": [
+            [
+              "%66",
+              "Warriors · ESPN/Model"
+            ],
+            [
+              "%34",
+              "Nuggets"
+            ]
+          ],
+          "fnote": "Golden State Warriors (13-10, ort. 112.7 sayı) — Denver Nuggets (12-10, ort. 114.3 sayı).",
+          "v": "Golden State Warriors belirgin favori (%66).",
+          "c": 2,
+          "bf": [
+            [
+              "Warriors kazanır",
+              "Orta"
+            ]
+          ],
+          "fin": "142–117"
+        },
+        {
+          "id": "espn-nba-401937116",
+          "lig": "NBA",
+          "d": "2026-12-11T06:00:00+03:00",
+          "h": "Sacramento Kings",
+          "a": "Minnesota Timberwolves",
+          "pr": [
+            11,
+            0,
+            89
+          ],
+          "bn": [
+            [
+              "%11",
+              "Kings · ESPN/Model"
+            ],
+            [
+              "%89",
+              "Timberwolves"
+            ]
+          ],
+          "fnote": "Sacramento Kings (3-20, ort. 106.1 sayı) — Minnesota Timberwolves (18-7, ort. 115.2 sayı).",
+          "v": "Minnesota Timberwolves belirgin favori (%89).",
+          "c": 3,
+          "bf": [
+            [
+              "Timberwolves kazanır",
+              "Yüksek"
+            ]
+          ],
+          "fin": "109–106"
+        },
+        {
+          "id": "espn-nba-401937117",
+          "lig": "NBA",
+          "d": "2026-12-11T06:30:00+03:00",
+          "h": "LA Clippers",
+          "a": "Houston Rockets",
+          "pr": [
+            13,
+            0,
+            87
+          ],
+          "bn": [
+            [
+              "%13",
+              "Clippers · ESPN/Model"
+            ],
+            [
+              "%87",
+              "Rockets"
+            ]
+          ],
+          "fnote": "LA Clippers (5-18, ort. 109.5 sayı) — Houston Rockets (19-5, ort. 118.8 sayı).",
+          "v": "Houston Rockets belirgin favori (%87).",
+          "c": 3,
+          "bf": [
+            [
+              "Rockets kazanır",
+              "Yüksek"
+            ]
+          ],
+          "fin": "113–127"
+        },
+        {
+          "id": "espn-nba-401910090",
+          "lig": "NBA",
+          "d": "2026-12-13T01:00:00+03:00",
+          "h": "Memphis Grizzlies",
+          "a": "Milwaukee Bucks",
+          "pr": [
+            85,
+            0,
+            15
+          ],
+          "bn": [
+            [
+              "%85",
+              "Grizzlies · ESPN/Model"
+            ],
+            [
+              "%15",
+              "Bucks"
+            ]
+          ],
+          "fnote": "Memphis Grizzlies (16-9, ort. 114.8 sayı) — Milwaukee Bucks (5-20, ort. 110.5 sayı).",
+          "v": "Memphis Grizzlies belirgin favori (%85).",
+          "c": 3,
+          "bf": [
+            [
+              "Grizzlies kazanır",
+              "Yüksek"
+            ]
+          ]
+        },
+        {
+          "id": "espn-nba-401910091",
+          "lig": "NBA",
+          "d": "2026-12-13T03:00:00+03:00",
+          "h": "Washington Wizards",
+          "a": "Charlotte Hornets",
+          "pr": [
+            62,
+            0,
+            38
+          ],
+          "bn": [
+            [
+              "%62",
+              "Wizards · ESPN/Model"
+            ],
+            [
+              "%38",
+              "Hornets"
+            ]
+          ],
+          "fnote": "Washington Wizards (9-15, ort. 109.9 sayı) — Charlotte Hornets (5-17, ort. 102.7 sayı).",
+          "v": "Çekişmeli NBA eşleşmesi, Washington Wizards hafif önde (%62).",
+          "c": 2,
+          "bf": [
+            [
+              "Wizards kazanır",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-nba-401910092",
+          "lig": "NBA",
+          "d": "2026-12-15T03:00:00+03:00",
+          "h": "Philadelphia 76ers",
+          "a": "Orlando Magic",
+          "pr": [
+            51,
+            0,
+            49
+          ],
+          "bn": [
+            [
+              "%61",
+              "76ers · ESPN/Model"
+            ],
+            [
+              "%39",
+              "Magic"
+            ]
+          ],
+          "fnote": "Philadelphia 76ers (18-7, ort. 112.1 sayı) — Orlando Magic (11-11, ort. 107.9 sayı).",
+          "v": "Çekişmeli NBA eşleşmesi, Philadelphia 76ers hafif önde (%61).",
+          "c": 2,
+          "bf": [
+            [
+              "76ers kazanır",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-nba-401910093",
+          "lig": "NBA",
+          "d": "2026-12-13T04:00:00+03:00",
+          "h": "Cleveland Cavaliers",
+          "a": "Golden State Warriors",
+          "pr": [
+            48,
+            0,
+            52
+          ],
+          "bn": [
+            [
+              "%48",
+              "Cavaliers · ESPN/Model"
+            ],
+            [
+              "%52",
+              "Warriors"
+            ]
+          ],
+          "fnote": "Cleveland Cavaliers (10-14, ort. 115.3 sayı) — Golden State Warriors (13-10, ort. 112.7 sayı).",
+          "v": "Çekişmeli NBA eşleşmesi, Golden State Warriors hafif önde (%52).",
+          "c": 1,
+          "bf": []
+        },
+        {
+          "id": "espn-nba-401910094",
+          "lig": "NBA",
+          "d": "2026-12-13T04:30:00+03:00",
+          "h": "Miami Heat",
+          "a": "New York Knicks",
+          "pr": [
+            54,
+            0,
+            46
+          ],
+          "bn": [
+            [
+              "%54",
+              "Heat · ESPN/Model"
+            ],
+            [
+              "%46",
+              "Knicks"
+            ]
+          ],
+          "fnote": "Miami Heat (15-8, ort. 119.4 sayı) — New York Knicks (13-11, ort. 109.7 sayı).",
+          "v": "Çekişmeli NBA eşleşmesi, Miami Heat hafif önde (%54).",
+          "c": 1,
+          "bf": []
+        },
+        {
+          "id": "espn-nba-401910095",
+          "lig": "NBA",
+          "d": "2026-12-13T05:00:00+03:00",
+          "h": "Phoenix Suns",
+          "a": "Minnesota Timberwolves",
+          "pr": [
+            32,
+            0,
+            68
+          ],
+          "bn": [
+            [
+              "%32",
+              "Suns · ESPN/Model"
+            ],
+            [
+              "%68",
+              "Timberwolves"
+            ]
+          ],
+          "fnote": "Phoenix Suns (10-13, ort. 111.9 sayı) — Minnesota Timberwolves (18-7, ort. 115.2 sayı).",
+          "v": "Minnesota Timberwolves belirgin favori (%68).",
+          "c": 2,
+          "bf": [
+            [
+              "Timberwolves kazanır",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-nba-401910096",
+          "lig": "NBA",
+          "d": "2026-12-13T05:30:00+03:00",
+          "h": "Utah Jazz",
+          "a": "Denver Nuggets",
+          "pr": [
+            45,
+            0,
+            55
+          ],
+          "bn": [
+            [
+              "%45",
+              "Jazz · ESPN/Model"
+            ],
+            [
+              "%55",
+              "Nuggets"
+            ]
+          ],
+          "fnote": "Utah Jazz (7-18, ort. 109.9 sayı) — Denver Nuggets (12-10, ort. 114.3 sayı).",
+          "v": "Çekişmeli NBA eşleşmesi, Denver Nuggets hafif önde (%55).",
+          "c": 1,
+          "bf": []
+        },
+        {
+          "id": "espn-nba-401910097",
+          "lig": "NBA",
+          "d": "2026-12-13T06:00:00+03:00",
+          "h": "Portland Trail Blazers",
+          "a": "Atlanta Hawks",
+          "pr": [
+            58,
+            0,
+            42
+          ],
+          "bn": [
+            [
+              "%58",
+              "Blazers · ESPN/Model"
+            ],
+            [
+              "%42",
+              "Hawks"
+            ]
+          ],
+          "fnote": "Portland Trail Blazers (15-9, ort. 114.0 sayı) — Atlanta Hawks (14-9, ort. 114.2 sayı).",
+          "v": "Çekişmeli NBA eşleşmesi, Portland Trail Blazers hafif önde (%58).",
+          "c": 1,
+          "bf": [
+            [
+              "Blazers kazanır",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-nba-401910098",
+          "lig": "NBA",
+          "d": "2026-12-13T23:00:00+03:00",
+          "h": "Brooklyn Nets",
+          "a": "Boston Celtics",
+          "pr": [
+            19,
+            0,
+            81
+          ],
+          "bn": [
+            [
+              "%19",
+              "Nets · ESPN/Model"
+            ],
+            [
+              "%81",
+              "Celtics"
+            ]
+          ],
+          "fnote": "Brooklyn Nets (8-15, ort. 111.3 sayı) — Boston Celtics (16-8, ort. 111.3 sayı).",
+          "v": "Boston Celtics belirgin favori (%81).",
+          "c": 3,
+          "bf": [
+            [
+              "Celtics kazanır",
+              "Yüksek"
+            ]
+          ]
+        },
+        {
+          "id": "espn-nba-401910099",
+          "lig": "NBA",
+          "d": "2026-12-13T23:30:00+03:00",
+          "h": "Oklahoma City Thunder",
+          "a": "Toronto Raptors",
+          "pr": [
+            58,
+            0,
+            42
+          ],
+          "bn": [
+            [
+              "%58",
+              "Thunder · ESPN/Model"
+            ],
+            [
+              "%42",
+              "Raptors"
+            ]
+          ],
+          "fnote": "Oklahoma City Thunder (12-12, ort. 113.1 sayı) — Toronto Raptors (10-13, ort. 113.4 sayı).",
+          "v": "Çekişmeli NBA eşleşmesi, Oklahoma City Thunder hafif önde (%58).",
+          "c": 1,
+          "bf": [
+            [
+              "Thunder kazanır",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-nba-401910100",
+          "lig": "NBA",
+          "d": "2026-12-14T01:00:00+03:00",
+          "h": "Indiana Pacers",
+          "a": "Detroit Pistons",
+          "pr": [
+            35,
+            0,
+            65
+          ],
+          "bn": [
+            [
+              "%35",
+              "Pacers · ESPN/Model"
+            ],
+            [
+              "%65",
+              "Pistons"
+            ]
+          ],
+          "fnote": "Indiana Pacers (9-15, ort. 113.0 sayı) — Detroit Pistons (15-8, ort. 111.0 sayı).",
+          "v": "Detroit Pistons belirgin favori (%65).",
+          "c": 2,
+          "bf": [
+            [
+              "Pistons kazanır",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-nba-401910101",
+          "lig": "NBA",
+          "d": "2026-12-14T02:00:00+03:00",
+          "h": "Chicago Bulls",
+          "a": "Houston Rockets",
+          "pr": [
+            15,
+            0,
+            85
+          ],
+          "bn": [
+            [
+              "%15",
+              "Bulls · ESPN/Model"
+            ],
+            [
+              "%85",
+              "Rockets"
+            ]
+          ],
+          "fnote": "Chicago Bulls (9-14, ort. 114.2 sayı) — Houston Rockets (19-5, ort. 118.8 sayı).",
+          "v": "Houston Rockets belirgin favori (%85).",
+          "c": 3,
+          "bf": [
+            [
+              "Rockets kazanır",
+              "Yüksek"
+            ]
+          ]
+        },
+        {
+          "id": "espn-nba-401910102",
+          "lig": "NBA",
+          "d": "2026-12-14T03:00:00+03:00",
+          "h": "San Antonio Spurs",
+          "a": "LA Clippers",
+          "pr": [
+            92,
+            0,
+            8
+          ],
+          "bn": [
+            [
+              "%92",
+              "Spurs · ESPN/Model"
+            ],
+            [
+              "%8",
+              "Clippers"
+            ]
+          ],
+          "fnote": "San Antonio Spurs (20-5, ort. 117.4 sayı) — LA Clippers (5-18, ort. 109.5 sayı).",
+          "v": "San Antonio Spurs belirgin favori (%92).",
+          "c": 3,
+          "bf": [
+            [
+              "Spurs kazanır",
+              "Yüksek"
+            ]
+          ]
+        },
+        {
+          "id": "espn-nba-401910103",
+          "lig": "NBA",
+          "d": "2026-12-14T05:00:00+03:00",
+          "h": "Sacramento Kings",
+          "a": "New Orleans Pelicans",
+          "pr": [
+            44,
+            0,
+            56
+          ],
+          "bn": [
+            [
+              "%44",
+              "Kings · ESPN/Model"
+            ],
+            [
+              "%56",
+              "Pelicans"
+            ]
+          ],
+          "fnote": "Sacramento Kings (3-20, ort. 106.1 sayı) — New Orleans Pelicans (7-18, ort. 114.4 sayı).",
+          "v": "Çekişmeli NBA eşleşmesi, New Orleans Pelicans hafif önde (%56).",
+          "c": 1,
+          "bf": []
+        },
+        {
+          "id": "espn-nba-401910104",
+          "lig": "NBA",
+          "d": "2026-12-15T03:00:00+03:00",
+          "h": "Charlotte Hornets",
+          "a": "Toronto Raptors",
+          "pr": [
+            25,
+            0,
+            75
+          ],
+          "bn": [
+            [
+              "%25",
+              "Hornets · ESPN/Model"
+            ],
+            [
+              "%75",
+              "Raptors"
+            ]
+          ],
+          "fnote": "Charlotte Hornets (5-17, ort. 102.7 sayı) — Toronto Raptors (10-13, ort. 113.4 sayı).",
+          "v": "Toronto Raptors belirgin favori (%75).",
+          "c": 3,
+          "bf": [
+            [
+              "Raptors kazanır",
+              "Yüksek"
+            ]
+          ]
+        },
+        {
+          "id": "espn-nba-401910105",
+          "lig": "NBA",
+          "d": "2026-12-15T03:00:00+03:00",
+          "h": "Detroit Pistons",
+          "a": "Brooklyn Nets",
+          "pr": [
+            82,
+            0,
+            18
+          ],
+          "bn": [
+            [
+              "%82",
+              "Pistons · ESPN/Model"
+            ],
+            [
+              "%18",
+              "Nets"
+            ]
+          ],
+          "fnote": "Detroit Pistons (15-8, ort. 111.0 sayı) — Brooklyn Nets (8-15, ort. 111.3 sayı).",
+          "v": "Detroit Pistons belirgin favori (%82).",
+          "c": 3,
+          "bf": [
+            [
+              "Pistons kazanır",
+              "Yüksek"
+            ]
+          ]
+        },
+        {
+          "id": "espn-nba-401910107",
+          "lig": "NBA",
+          "d": "2026-12-15T03:30:00+03:00",
+          "h": "Boston Celtics",
+          "a": "Washington Wizards",
+          "pr": [
+            89,
+            0,
+            11
+          ],
+          "bn": [
+            [
+              "%89",
+              "Celtics · ESPN/Model"
+            ],
+            [
+              "%11",
+              "Wizards"
+            ]
+          ],
+          "fnote": "Boston Celtics (16-8, ort. 111.3 sayı) — Washington Wizards (9-15, ort. 109.9 sayı).",
+          "v": "Boston Celtics belirgin favori (%89).",
+          "c": 3,
+          "bf": [
+            [
+              "Celtics kazanır",
+              "Yüksek"
+            ]
+          ]
+        },
+        {
+          "id": "espn-nba-401910108",
+          "lig": "NBA",
+          "d": "2026-12-15T04:00:00+03:00",
+          "h": "Chicago Bulls",
+          "a": "Miami Heat",
+          "pr": [
+            33,
+            0,
+            67
+          ],
+          "bn": [
+            [
+              "%33",
+              "Bulls · ESPN/Model"
+            ],
+            [
+              "%67",
+              "Heat"
+            ]
+          ],
+          "fnote": "Chicago Bulls (9-14, ort. 114.2 sayı) — Miami Heat (15-8, ort. 119.4 sayı).",
+          "v": "Miami Heat belirgin favori (%67).",
+          "c": 2,
+          "bf": [
+            [
+              "Heat kazanır",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-nba-401910109",
+          "lig": "NBA",
+          "d": "2026-12-15T04:00:00+03:00",
+          "h": "Dallas Mavericks",
+          "a": "Milwaukee Bucks",
+          "pr": [
+            84,
+            0,
+            16
+          ],
+          "bn": [
+            [
+              "%84",
+              "Mavericks · ESPN/Model"
+            ],
+            [
+              "%16",
+              "Bucks"
+            ]
+          ],
+          "fnote": "Dallas Mavericks (13-10, ort. 112.7 sayı) — Milwaukee Bucks (5-20, ort. 110.5 sayı).",
+          "v": "Dallas Mavericks belirgin favori (%84).",
+          "c": 3,
+          "bf": [
+            [
+              "Mavericks kazanır",
+              "Yüksek"
+            ]
+          ]
+        },
+        {
+          "id": "espn-nba-401910110",
+          "lig": "NBA",
+          "d": "2026-12-15T04:00:00+03:00",
+          "h": "Memphis Grizzlies",
+          "a": "Golden State Warriors",
+          "pr": [
+            70,
+            0,
+            30
+          ],
+          "bn": [
+            [
+              "%70",
+              "Grizzlies · ESPN/Model"
+            ],
+            [
+              "%30",
+              "Warriors"
+            ]
+          ],
+          "fnote": "Memphis Grizzlies (16-9, ort. 114.8 sayı) — Golden State Warriors (13-10, ort. 112.7 sayı).",
+          "v": "Memphis Grizzlies belirgin favori (%70).",
+          "c": 2,
+          "bf": [
+            [
+              "Grizzlies kazanır",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-nba-401910111",
+          "lig": "NBA",
+          "d": "2026-12-15T04:30:00+03:00",
+          "h": "Houston Rockets",
+          "a": "New York Knicks",
+          "pr": [
+            77,
+            0,
+            23
+          ],
+          "bn": [
+            [
+              "%77",
+              "Rockets · ESPN/Model"
+            ],
+            [
+              "%23",
+              "Knicks"
+            ]
+          ],
+          "fnote": "Houston Rockets (19-5, ort. 118.8 sayı) — New York Knicks (13-11, ort. 109.7 sayı).",
+          "v": "Houston Rockets belirgin favori (%77).",
+          "c": 3,
+          "bf": [
+            [
+              "Rockets kazanır",
+              "Yüksek"
+            ]
+          ]
+        },
+        {
+          "id": "espn-nba-401910112",
+          "lig": "NBA",
+          "d": "2026-12-15T05:00:00+03:00",
+          "h": "Phoenix Suns",
+          "a": "Atlanta Hawks",
+          "pr": [
+            41,
+            0,
+            59
+          ],
+          "bn": [
+            [
+              "%41",
+              "Suns · ESPN/Model"
+            ],
+            [
+              "%59",
+              "Hawks"
+            ]
+          ],
+          "fnote": "Phoenix Suns (10-13, ort. 111.9 sayı) — Atlanta Hawks (14-9, ort. 114.2 sayı).",
+          "v": "Çekişmeli NBA eşleşmesi, Atlanta Hawks hafif önde (%59).",
+          "c": 1,
+          "bf": [
+            [
+              "Hawks kazanır",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-nba-401910113",
+          "lig": "NBA",
+          "d": "2026-12-15T05:00:00+03:00",
+          "h": "Utah Jazz",
+          "a": "Minnesota Timberwolves",
+          "pr": [
+            23,
+            0,
+            77
+          ],
+          "bn": [
+            [
+              "%23",
+              "Jazz · ESPN/Model"
+            ],
+            [
+              "%77",
+              "Timberwolves"
+            ]
+          ],
+          "fnote": "Utah Jazz (7-18, ort. 109.9 sayı) — Minnesota Timberwolves (18-7, ort. 115.2 sayı).",
+          "v": "Minnesota Timberwolves belirgin favori (%77).",
+          "c": 3,
+          "bf": [
+            [
+              "Timberwolves kazanır",
+              "Yüksek"
+            ]
+          ]
+        },
+        {
+          "id": "espn-nba-401910114",
+          "lig": "NBA",
+          "d": "2026-12-15T06:00:00+03:00",
+          "h": "Los Angeles Lakers",
+          "a": "New Orleans Pelicans",
+          "pr": [
+            85,
+            0,
+            15
+          ],
+          "bn": [
+            [
+              "%85",
+              "Lakers · ESPN/Model"
+            ],
+            [
+              "%15",
+              "Pelicans"
+            ]
+          ],
+          "fnote": "Los Angeles Lakers (18-6, ort. 117.4 sayı) — New Orleans Pelicans (7-18, ort. 114.4 sayı).",
+          "v": "Los Angeles Lakers belirgin favori (%85).",
+          "c": 3,
+          "bf": [
+            [
+              "Lakers kazanır",
+              "Yüksek"
+            ]
+          ]
+        },
+        {
+          "id": "espn-nba-401910115",
+          "lig": "NBA",
+          "d": "2026-12-16T04:00:00+03:00",
+          "h": "Cleveland Cavaliers",
+          "a": "San Antonio Spurs",
+          "pr": [
+            18,
+            0,
+            82
+          ],
+          "bn": [
+            [
+              "%18",
+              "Cavaliers · ESPN/Model"
+            ],
+            [
+              "%82",
+              "Spurs"
+            ]
+          ],
+          "fnote": "Cleveland Cavaliers (10-14, ort. 115.3 sayı) — San Antonio Spurs (20-5, ort. 117.4 sayı).",
+          "v": "San Antonio Spurs belirgin favori (%82).",
+          "c": 3,
+          "bf": [
+            [
+              "Spurs kazanır",
+              "Yüksek"
+            ]
+          ]
+        },
+        {
+          "id": "espn-nba-401910116",
+          "lig": "NBA",
+          "d": "2026-12-16T07:00:00+03:00",
+          "h": "Portland Trail Blazers",
+          "a": "Denver Nuggets",
+          "pr": [
+            70,
+            0,
+            30
+          ],
+          "bn": [
+            [
+              "%70",
+              "Blazers · ESPN/Model"
+            ],
+            [
+              "%30",
+              "Nuggets"
+            ]
+          ],
+          "fnote": "Portland Trail Blazers (15-9, ort. 114.0 sayı) — Denver Nuggets (12-10, ort. 114.3 sayı).",
+          "v": "Portland Trail Blazers belirgin favori (%70).",
+          "c": 2,
+          "bf": [
+            [
+              "Blazers kazanır",
+              "Orta"
+            ]
+          ]
+        }
+      ]
+    },
+    "t": {
+      "n": "Tenis",
+      "ic": "🎾",
+      "c": "#b6d91a",
+      "c2": "#5c7a0a",
+      "ct": "Tenis kuponu",
+      "pk": [
+        {
+          "id": "t1",
+          "p": "Landaluce kazanır",
+          "why": "1. seed, sıralama farkı büyük (71 – 169)",
+          "c": 2,
+          "old": true
+        },
+        {
+          "id": "t2",
+          "p": "Kouame kazanır",
+          "why": "2. seed, rakip 453. sırada wild card",
+          "c": 2,
+          "old": true
+        },
+        {
+          "id": "t5",
+          "p": "Kumstat kazanır",
+          "why": "Sakamoto’yu 48 dakikada yendi, Kouame beş setten yorgun",
+          "c": 2
+        },
+        {
+          "id": "t6",
+          "p": "Cina kazanır",
+          "why": "Ev seyircisi, rakip 169. sırada ve servis zayıf",
+          "c": 2
+        }
+      ],
+      "info": "Next Gen ATP Finals (20 yaş altı), Reggio Calabria. Saatler yaklaşık Türkiye saatidir (İtalya saati +2). Alcaraz, Nitto ATP Finals’ı Zverev’i yenerek kazandı.",
+      "ms": [
+        {
+          "id": "t1",
+          "lig": "Next Gen ATP Finals · 1. gün",
+          "d": "2026-12-09T23:00:00+03:00",
+          "h": "Martin Landaluce",
+          "a": "Joel Schwaerzler",
+          "fnote": "Landaluce (İspanya, dünya 71.) bu sezon Miami ve Roma Masters 1000’de çeyrek finale çıktı. Schwaerzler (Avusturya, dünya 169.) iki Challenger kazandı, turnuvaya ilk katılan Avusturyalı.",
+          "hi": [],
+          "ai": [],
+          "seri": "İkisi de eski junior dünya 1 numarası. Landaluce turnuvaya ikinci kez katılıyor, Schwaerzler ilk kez.",
+          "v": "Landaluce önde, deneyim ve sıralama avantajı var.",
+          "c": 2,
+          "bn": [
+            [
+              "ATP 71",
+              "Landaluce"
+            ],
+            [
+              "ATP 169",
+              "Schwaerzler"
+            ]
+          ],
+          "fin": "3–0",
+          "pr": [
+            68,
+            0,
+            32
+          ]
+        },
+        {
+          "id": "t2",
+          "lig": "Next Gen ATP Finals · 1. gün",
+          "d": "2026-12-09T16:00:00+03:00",
+          "h": "Moise Kouame",
+          "a": "Pierluigi Basile",
+          "fnote": "Kouame (Fransa) 17 yaşında, turnuvanın en genç oyuncusu. Bu sezon Roland Garros’ta 3. tura çıktı. Basile (İtalya, 19 yaş) wild card ile girdi, dünya 453. sırada.",
+          "hi": [],
+          "ai": [],
+          "seri": "İlk karşılaşmaları. Basile ev seyircisinin desteğini alacak.",
+          "v": "Kouame önde, ama ev seyircisi riski var.",
+          "c": 2,
+          "bn": [
+            [
+              "17 yaş",
+              "Kouame"
+            ],
+            [
+              "ATP 453",
+              "Basile"
+            ]
+          ],
+          "fin": "3–2",
+          "pr": [
+            70,
+            0,
+            30
+          ]
+        },
+        {
+          "id": "t3",
+          "lig": "Next Gen ATP Finals · 1. gün",
+          "d": "2026-12-09T17:30:00+03:00",
+          "h": "Rei Sakamoto",
+          "a": "Jan Kumstat",
+          "fnote": "2024 Avustralya Açık genç finalinin rövanşı: Sakamoto 3-6, 7-6, 7-5 kazanmıştı. Kumstat son haftalarda üst üste üç Challenger turnuvası kazandı.",
+          "hi": [],
+          "ai": [],
+          "seri": "Kumstat’ın serisi güçlü, Sakamoto bu sezon ilk beş tur seviyesi galibiyetini aldı.",
+          "v": "Dengeli maç, kupona alınmadı.",
+          "fin": "0–3",
+          "pr": [
+            50,
+            0,
+            50
+          ]
+        },
+        {
+          "id": "t4",
+          "lig": "Next Gen ATP Finals · 1. gün",
+          "d": "2026-12-09T21:30:00+03:00",
+          "h": "Federico Cina",
+          "a": "Darwin Blanch",
+          "fnote": "Cina (İtalya) ev seyircisi önünde oynuyor, Roland Garros’ta Opelka’yı yendi. Blanch (ABD, 19 yaş, solak) Eylül’de Challenger şampiyonu oldu.",
+          "hi": [],
+          "ai": [],
+          "seri": "İkisinin de ilk Next Gen Finals’ı.",
+          "v": "Dengeli maç, kupona alınmadı.",
+          "fin": "1–3",
+          "pr": [
+            50,
+            0,
+            50
+          ]
+        },
+        {
+          "id": "t5",
+          "lig": "Next Gen ATP Finals · 2. gün (saat yaklaşık)",
+          "d": "2026-12-10T17:00:00+03:00",
+          "h": "Moise Kouame",
+          "a": "Jan Kumstat",
+          "pr": [
+            38,
+            0,
+            62
+          ],
+          "fnote": "Kouame ilk maçı 8 maç puanı kurtararak beş sette kazandı. Kumstat Sakamoto’yu 48 dakikada 3-0 yendi.",
+          "seri": "Kumstat 17 as attı ve ilk servis puanlarının %88’ini aldı. Kouame 43 hata yaptı.",
+          "v": "Kumstat dinlenmiş ve formda, Kouame uzun maçtan yorgun gelebilir.",
+          "c": 2
+        },
+        {
+          "id": "t6",
+          "lig": "Next Gen ATP Finals · 2. gün",
+          "d": "2026-12-10T21:30:00+03:00",
+          "h": "Federico Cina",
+          "a": "Joel Schwaerzler",
+          "pr": [
+            64,
+            0,
+            36
+          ],
+          "fnote": "Cina Blanch’a dört sette kaybetti. Schwaerzler Landaluce’ye 3-0 kaybetti ve servis puanlarının sadece %51’ini aldı.",
+          "seri": "Cina ev seyircisi önünde, grup için zorunlu maç.",
+          "v": "Cina favori.",
+          "c": 2
+        },
+        {
+          "id": "t7",
+          "lig": "Next Gen ATP Finals · 2. gün (saat yaklaşık)",
+          "d": "2026-12-10T23:00:00+03:00",
+          "h": "Darwin Blanch",
+          "a": "Martin Landaluce",
+          "pr": [
+            45,
+            0,
+            55
+          ],
+          "fnote": "İkisi de ilk maçını kazandı. Blanch 13 as ve 34 vurucu ile Cina’yı geçti. Landaluce Schwaerzler’i 3-0 yendi.",
+          "seri": "Grup lideri belirleyen maç.",
+          "v": "Dengeli maç, kupona alınmadı."
+        }
+      ]
+    },
+    "v": {
+      "n": "Voleybol",
+      "ic": "🏐",
+      "c": "#ff5fa2",
+      "c2": "#a21a5d",
+      "ct": "Voleybol kuponu",
+      "pk": [],
+      "ms": [
+        {
+          "id": "v1",
+          "lig": "Sultanlar Ligi",
+          "d": "2026-12-12T13:00:00+03:00",
+          "h": "Galatasaray Daikin",
+          "a": "Afyon Yüntaş",
+          "v": "Yeterli güncel veri yok, kupona alınmadı."
+        }
+      ],
+      "info": "Sultanlar Ligi 2026/27: ilk yarı 13 Aralık’ta bitiyor, ikinci yarı 20 Aralık’ta başlıyor. VakıfBank ve Eczacıbaşı Peron, Dünya Kulüpler Şampiyonası nedeniyle 12. haftada oynamadı. Bu hafta için güvenilir maç ve form verisi bulamadım, o yüzden kupon yok."
+    },
+    "m": {
+      "n": "MMA",
+      "ic": "🥊",
+      "c": "#ff4d4d",
+      "c2": "#9b1313",
+      "ct": "MMA kuponu",
+      "pk": [
+        {
+          "id": "m1",
+          "p": "Oliveira kazanır",
+          "why": "Piyasa %57-60, çok dengeli",
+          "c": 1
+        },
+        {
+          "id": "m2",
+          "p": "Pavlovich kazanır",
+          "why": "Piyasa %63-65, Pereira Gane’e kaybetti",
+          "c": 2
+        },
+        {
+          "id": "m3",
+          "p": "Moreno kazanır",
+          "why": "Piyasa yaklaşık %70",
+          "c": 2
+        }
+      ],
+      "ms": [
+        {
+          "id": "m1",
+          "lig": "UFC 335 · Ana maç · 12 Aralık, Las Vegas",
+          "d": "2026-12-13T05:00:00+03:00",
+          "h": "Charles Oliveira",
+          "a": "Diego Lopes",
+          "fnote": "Oliveira (37-11) BMF kemerini koruyor. Lopes 28-8 ve 15 birinci raunt bitirişi var.",
+          "hi": [],
+          "ai": [],
+          "seri": "Piyasa Oliveira’yi %57-60 favori gösteriyor.",
+          "v": "Hafif Oliveira, ama Lopes erken bitirme gücüyle tehlikeli.",
+          "rg": [
+            {
+              "l": "Oliveira galibiyet (37-11)",
+              "p": 77
+            },
+            {
+              "l": "Lopes galibiyet (28-8)",
+              "p": 78
+            }
+          ],
+          "pr": [
+            57,
+            0,
+            43
+          ],
+          "c": 1
+        },
+        {
+          "id": "m2",
+          "lig": "UFC 335 · Ana kart",
+          "d": "2026-12-13T05:00:00+03:00",
+          "h": "Alex Pereira",
+          "a": "Sergei Pavlovich",
+          "fnote": "Pereira (13-4) son ağır sklet maçında Gane’e TKO ile kaybetti. Pavlovich (21-3) son maçta Teixeira’yı nakavt etti.",
+          "hi": [],
+          "ai": [],
+          "seri": "Piyasa Pavlovich’i %63-65 favori gösteriyor.",
+          "v": "Pavlovich favori: boyut ve vuruş gücü avantajı var.",
+          "rg": [
+            {
+              "l": "Pereira galibiyet (13-4)",
+              "p": 76
+            },
+            {
+              "l": "Pavlovich galibiyet (21-3)",
+              "p": 88
+            }
+          ],
+          "pr": [
+            37,
+            0,
+            63
+          ],
+          "c": 2
+        },
+        {
+          "id": "m3",
+          "lig": "UFC 335 · Ana kart",
+          "d": "2026-12-13T05:00:00+03:00",
+          "h": "Brandon Moreno",
+          "a": "Charles Johnson",
+          "pr": [
+            70,
+            0,
+            30
+          ],
+          "v": "Piyasa Moreno’yu belirgin favori görüyor (yaklaşık %70).",
+          "c": 2,
+          "rg": [
+            {
+              "l": "Moreno galibiyet (24-10)",
+              "p": 71
+            },
+            {
+              "l": "Johnson galibiyet (20-9)",
+              "p": 69
+            }
+          ]
+        },
+        {
+          "id": "espn-ufc-401938150",
+          "lig": "UFC 335 · Ana kart",
+          "d": "2026-12-13T05:00:00+03:00",
+          "h": "Chris Ewert",
+          "a": "Damian Pinas",
+          "pr": [
+            40,
+            0,
+            60
+          ],
+          "fnote": "Chris Ewert (9-2) ile Damian Pinas (11-1) karşılaşıyor.",
+          "v": "Dengeli dövüş, Damian Pinas hafif önde (%60).",
+          "rg": [
+            {
+              "l": "Ewert galibiyet (9-2)",
+              "p": 82
+            },
+            {
+              "l": "Pinas galibiyet (11-1)",
+              "p": 92
+            }
+          ],
+          "c": 2
+        },
+        {
+          "id": "espn-ufc-401938585",
+          "lig": "UFC 335 · Ana kart",
+          "d": "2026-12-13T05:00:00+03:00",
+          "h": "King Green",
+          "a": "Jared Gordon",
+          "pr": [
+            49,
+            0,
+            51
+          ],
+          "fnote": "King Green (36-18) ile Jared Gordon (21-10) karşılaşıyor.",
+          "v": "Dengeli dövüş, Jared Gordon hafif önde (%51).",
+          "rg": [
+            {
+              "l": "Green galibiyet (36-18)",
+              "p": 67
+            },
+            {
+              "l": "Gordon galibiyet (21-10)",
+              "p": 68
+            }
+          ],
+          "c": 1
+        }
+      ]
+    }
+  },
+  "SL": [
+    [
+      "11T20:00",
+      "Çorum FK",
+      "Amed SK",
+      16,
+      30,
+      33,
+      60,
+      [
+        28,
+        26,
+        46
+      ],
+      "Amed 14 maçta 8 galibiyet aldı (averaj +12). Çorum 8 yenilgi aldı, averajı −6. Amed deplasmanda önde."
+    ],
+    [
+      "12T13:30",
+      "Erzurumspor FK",
+      "Kasımpaşa",
+      15,
+      24,
+      29,
+      43,
+      [
+        21,
+        25,
+        54
+      ],
+      "Kasımpaşa 14 maçın altısını berabere bitirdi, beraberlik ihtimali yüksek. Erzurumspor 4 galibiyetle 13. sırada."
+    ],
+    [
+      "12T16:00",
+      "Alanyaspor",
+      "Samsunspor",
+      13,
+      10,
+      21,
+      21,
+      [
+        42,
+        25,
+        33
+      ],
+      "İki takım da alt sıralarda: Alanyaspor 15., Samsunspor 16. Samsunspor 14 maçta 35 gol yedi."
+    ],
+    [
+      "12T19:00",
+      "Eyüpspor",
+      "Galatasaray",
+      4,
+      35,
+      7,
+      79,
+      [
+        4,
+        8,
+        88
+      ],
+      "Galatasaray lider, 14 maçta 11 galibiyet. Eyüpspor 1 galibiyet aldı ve 36 gol yedi."
+    ],
+    [
+      "13T13:30",
+      "Kocaelispor",
+      "Gençlerbirliği",
+      24,
+      15,
+      50,
+      29,
+      [
+        61,
+        24,
+        15
+      ],
+      "Kocaelispor 8. sırada, sadece 13 gol yedi. Gençlerbirliği 15 puanda, averajı −10."
+    ],
+    [
+      "13T16:00",
+      "Çaykur Rizespor",
+      "Başakşehir",
+      20,
+      24,
+      43,
+      50,
+      [
+        34,
+        22,
+        44
+      ],
+      "Dengeli maç. Başakşehir 7 galibiyetle 6. sırada ama 22 gol yedi. Rizespor 9. sırada, averajı −1."
+    ],
+    [
+      "13T16:00",
+      "Göztepe",
+      "Konyaspor",
+      19,
+      14,
+      36,
+      29,
+      [
+        60,
+        23,
+        17
+      ],
+      "Göztepe 24 gol attı. Konyaspor 14. sırada, sadece 12 gol attı."
+    ],
+    [
+      "13T19:00",
+      "Fenerbahçe",
+      "Trabzonspor",
+      24,
+      34,
+      50,
+      79,
+      [
+        37,
+        24,
+        39
+      ],
+      "Dengeli maç. Fenerbahçe’de Asensio sakat ve teknik direktör Belözoğlu cezalı. Trabzonspor ligin en iyi savunması (8 gol yedi) ve son 5 maçını kazandı."
+    ],
+    [
+      "14T20:00",
+      "Gaziantep FK",
+      "Beşiktaş",
+      8,
+      29,
+      14,
+      64,
+      [
+        9,
+        14,
+        77
+      ],
+      "Beşiktaş 3. sırada ve ilk 14 haftada 34 gol attı. Vlahović’in sakatlığının bu maçı etkileyip etkilemeyeceği belli değil. Gaziantep 17. sırada."
+    ]
+  ],
+  "ST": [
+    [
+      "Galatasaray",
+      11,
+      2,
+      1,
+      14,
+      35
+    ],
+    [
+      "Trabzonspor",
+      11,
+      1,
+      2,
+      23,
+      34
+    ],
+    [
+      "Amed SK",
+      9,
+      3,
+      3,
+      16,
+      30
+    ],
+    [
+      "Beşiktaş",
+      9,
+      2,
+      3,
+      17,
+      29
+    ],
+    [
+      "Fenerbahçe",
+      7,
+      3,
+      4,
+      22,
+      24
+    ],
+    [
+      "Başakşehir",
+      7,
+      3,
+      4,
+      8,
+      24
+    ],
+    [
+      "Kasımpaşa",
+      6,
+      6,
+      2,
+      6,
+      24
+    ],
+    [
+      "Kocaelispor",
+      7,
+      3,
+      4,
+      5,
+      24
+    ],
+    [
+      "Çaykur Rizespor",
+      6,
+      2,
+      6,
+      -1,
+      20
+    ],
+    [
+      "Göztepe",
+      5,
+      4,
+      5,
+      3,
+      19
+    ],
+    [
+      "Çorum FK",
+      5,
+      1,
+      9,
+      -10,
+      16
+    ],
+    [
+      "Gençlerbirliği",
+      4,
+      3,
+      7,
+      -10,
+      15
+    ],
+    [
+      "Erzurumspor FK",
+      4,
+      3,
+      7,
+      -11,
+      15
+    ],
+    [
+      "Konyaspor",
+      4,
+      2,
+      8,
+      -7,
+      14
+    ],
+    [
+      "Alanyaspor",
+      3,
+      4,
+      7,
+      -11,
+      13
+    ],
+    [
+      "Samsunspor",
+      3,
+      1,
+      10,
+      -18,
+      10
+    ],
+    [
+      "Gaziantep FK",
+      2,
+      2,
+      10,
+      -14,
+      8
+    ],
+    [
+      "Eyüpspor",
+      1,
+      1,
+      12,
+      -32,
+      4
+    ]
+  ],
+  "TEAMS": {
+    "Fenerbahçe": {
+      "p": [
+        [
+          "Mason Greenwood",
+          "9",
+          "—",
+          ""
+        ],
+        [
+          "Vedat Muriqi",
+          "7",
+          "—",
+          ""
+        ],
+        [
+          "İrfan Can Kahveci",
+          "5",
+          "—",
+          ""
+        ],
+        [
+          "Oğuz Aydın",
+          "—",
+          "6",
+          ""
+        ],
+        [
+          "Marco Asensio",
+          "—",
+          "—",
+          "Sakat (diz)"
+        ]
+      ],
+      "n": "Teknik direktör Emre Belözoğlu sarı kart cezasıyla Trabzonspor maçında kulübede olamayacak. Nathan Aké baldır kası sakatlığı yaşıyor, ancak haber 25 gün öncesine ait, güncel durumu doğrulayamadım. | Süper Lig: 14 maçta 7G 3B 4M, averaj +22, 24 puan (5. sıra).",
+      "s": "Sporkolik, Doğayıdınle (14. hafta), Mackolik, beIN SPORTS, ESPN, ESPN, ESPN, ESPN"
+    },
+    "Trabzonspor": {
+      "p": [
+        [
+          "Mohamed Salah",
+          "9–10",
+          "—",
+          ""
+        ],
+        [
+          "Ernest Muçi",
+          "—",
+          "6",
+          ""
+        ]
+      ],
+      "n": "Ligin en iyi savunması: 14 maçta 8 gol yedi. Salah’ın gol sayısı kaynaklarda 9 ve 10 diye farklı görünüyor. Sarı kart cezası riski olan oyuncular var, isimlerini doğrulayamadım. | Süper Lig: 14 maçta 11G 1B 2M, averaj +23, 34 puan (2. sıra).",
+      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN"
+    },
+    "Galatasaray": {
+      "p": [
+        [
+          "Victor Osimhen",
+          "9",
+          "—",
+          ""
+        ],
+        [
+          "Gabriel Sara",
+          "—",
+          "6",
+          ""
+        ]
+      ],
+      "n": "Kart ve sakatlık bilgisi doğrulanamadı. | Süper Lig: 14 maçta 11G 2B 1M, averaj +14, 35 puan (1. sıra).",
+      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN"
+    },
+    "Beşiktaş": {
+      "p": [
+        [
+          "Dušan Vlahović",
+          "12–13",
+          "—",
+          "Sakat (kalça/uyluk)"
+        ],
+        [
+          "A. Murillo",
+          "—",
+          "—",
+          "Sakat (kalça/uyluk)"
+        ],
+        [
+          "E. Agbadou",
+          "—",
+          "—",
+          "Sakat (bilek/ayağ)"
+        ]
+      ],
+      "n": "Vlahović’in gol sayısı kaynaklarda 12 ve 13 diye farklı. Avrupa Ligi’nde Rashica da kadroda yok. | Süper Lig: 14 maçta 9G 2B 3M, averaj +17, 29 puan (4. sıra).",
+      "s": "Mackolik, Ajansspor, Sporkolik, Doğayıdınle, ESPN, ESPN, ESPN, ESPN"
+    },
+    "Manchester City": {
+      "p": [
+        [
+          "Erling Haaland",
+          "12",
+          "—",
+          ""
+        ],
+        [
+          "Rayan Cherki",
+          "5",
+          "—",
+          ""
+        ],
+        [
+          "Iliman Ndiaye",
+          "—",
+          "4",
+          ""
+        ],
+        [
+          "Joško Gvardiol",
+          "—",
+          "4",
+          ""
+        ],
+        [
+          "Mateo Kovačić",
+          "—",
+          "—",
+          "Şüpheli (kas)"
+        ]
+      ],
+      "n": "Haaland Premier Lig gol liderliğinde (14 maçta 12 gol). City’nin tek eksik endişesi Kovačić.",
+      "s": "Sportsgambler, Khel Now, The Hard Tackle, Scores24"
+    },
+    "Chelsea": {
+      "p": [
+        [
+          "João Pedro",
+          "5",
+          "—",
+          "Sakat (kas), bu maçta yok"
+        ],
+        [
+          "Morgan Rogers",
+          "5",
+          "—",
+          ""
+        ],
+        [
+          "Emanuel Emegha",
+          "4",
+          "—",
+          ""
+        ],
+        [
+          "Reece James",
+          "—",
+          "—",
+          "Sakat (diz), yeni yıla kadar yok"
+        ],
+        [
+          "Jorrel Hato",
+          "—",
+          "—",
+          "Şüpheli (darbe)"
+        ]
+      ],
+      "n": "Maxence Lacroix’in durumu kaynaklarda net değil. Chelsea son maçta Liverpool’u 3-0 yendi.",
+      "s": "Sportsgambler, Khel Now, Scores24, Razon y Saber"
+    },
+    "Bayer Leverkusen": {
+      "p": [
+        [
+          "R. Andrich",
+          "—",
+          "—",
+          "Sakat (baldır)"
+        ],
+        [
+          "M. Terrier",
+          "—",
+          "—",
+          "Sakat (baldır/bacak)"
+        ],
+        [
+          "V. Boniface",
+          "—",
+          "—",
+          "Statü gereği kadro dışı"
+        ]
+      ],
+      "n": "Gol ve asist verisi bu takım için doğrulanamadı.",
+      "s": "Mackolik, Ajansspor"
+    },
+    "Amed SK": {
+      "p": [],
+      "n": "Süper Lig güncel durum: 15 maçta 9G 3B 3M, averaj +16, 30 puan (3. sıra). 35 gol attı, 19 gol yedi. Son 5 maç: M-M-G-B-G.",
+      "s": "ESPN Public JSON (Süper Lig)"
+    },
+    "Başakşehir": {
+      "p": [],
+      "n": "Süper Lig güncel durum: 14 maçta 7G 3B 4M, averaj +8, 24 puan (6. sıra). 30 gol attı, 22 gol yedi. Son 5 maç: G-G-G-G-B.",
+      "s": "ESPN Public JSON (Süper Lig)"
+    },
+    "Kasımpaşa": {
+      "p": [],
+      "n": "Süper Lig güncel durum: 14 maçta 6G 6B 2M, averaj +6, 24 puan (7. sıra). 22 gol attı, 16 gol yedi. Son 5 maç: B-G-G-M-B.",
+      "s": "ESPN Public JSON (Süper Lig)"
+    },
+    "Kocaelispor": {
+      "p": [],
+      "n": "Süper Lig güncel durum: 14 maçta 7G 3B 4M, averaj +5, 24 puan (8. sıra). 18 gol attı, 13 gol yedi. Son 5 maç: B-G-B-G-B.",
+      "s": "ESPN Public JSON (Süper Lig)"
+    },
+    "Çaykur Rizespor": {
+      "p": [],
+      "n": "Süper Lig güncel durum: 14 maçta 6G 2B 6M, averaj -1, 20 puan (9. sıra). 20 gol attı, 21 gol yedi. Son 5 maç: B-G-G-G-M.",
+      "s": "ESPN Public JSON (Süper Lig)"
+    },
+    "Göztepe": {
+      "p": [],
+      "n": "Süper Lig güncel durum: 14 maçta 5G 4B 5M, averaj +3, 19 puan (10. sıra). 24 gol attı, 21 gol yedi. Son 5 maç: G-M-G-M-B.",
+      "s": "ESPN Public JSON (Süper Lig)"
+    },
+    "Çorum FK": {
+      "p": [],
+      "n": "Süper Lig güncel durum: 15 maçta 5G 1B 9M, averaj -10, 16 puan (11. sıra). 23 gol attı, 33 gol yedi. Son 5 maç: M-M-M-M-M.",
+      "s": "ESPN Public JSON (Süper Lig)"
+    },
+    "Gençlerbirliği": {
+      "p": [],
+      "n": "Süper Lig güncel durum: 14 maçta 4G 3B 7M, averaj -10, 15 puan (12. sıra). 14 gol attı, 24 gol yedi. Son 5 maç: G-M-G-M-B.",
+      "s": "ESPN Public JSON (Süper Lig)"
+    },
+    "Erzurumspor FK": {
+      "p": [],
+      "n": "Süper Lig güncel durum: 14 maçta 4G 3B 7M, averaj -11, 15 puan (13. sıra). 12 gol attı, 23 gol yedi. Son 5 maç: M-M-M-M-B.",
+      "s": "ESPN Public JSON (Süper Lig)"
+    },
+    "Konyaspor": {
+      "p": [],
+      "n": "Süper Lig güncel durum: 14 maçta 4G 2B 8M, averaj -7, 14 puan (14. sıra). 12 gol attı, 19 gol yedi. Son 5 maç: M-M-M-G-G.",
+      "s": "ESPN Public JSON (Süper Lig)"
+    },
+    "Alanyaspor": {
+      "p": [],
+      "n": "Süper Lig güncel durum: 14 maçta 3G 4B 7M, averaj -11, 13 puan (15. sıra). 12 gol attı, 23 gol yedi. Son 5 maç: M-M-M-M-B.",
+      "s": "ESPN Public JSON (Süper Lig)"
+    },
+    "Samsunspor": {
+      "p": [],
+      "n": "Süper Lig güncel durum: 14 maçta 3G 1B 10M, averaj -18, 10 puan (16. sıra). 17 gol attı, 35 gol yedi. Son 5 maç: M-G-M-G-M.",
+      "s": "ESPN Public JSON (Süper Lig)"
+    },
+    "Gaziantep FK": {
+      "p": [],
+      "n": "Süper Lig güncel durum: 14 maçta 2G 2B 10M, averaj -14, 8 puan (17. sıra). 10 gol attı, 24 gol yedi. Son 5 maç: M-M-M-M-M.",
+      "s": "ESPN Public JSON (Süper Lig)"
+    },
+    "Eyüpspor": {
+      "p": [],
+      "n": "Süper Lig güncel durum: 14 maçta 1G 1B 12M, averaj -32, 4 puan (18. sıra). 4 gol attı, 36 gol yedi. Son 5 maç: M-M-M-M-B.",
+      "s": "ESPN Public JSON (Süper Lig)"
+    },
+    "LASK": {
+      "p": [
+        [
+          "Andrade",
+          "—",
+          "—",
+          "Sakat"
+        ],
+        [
+          "Flecker",
+          "—",
+          "—",
+          "Sakat"
+        ],
+        [
+          "Bello",
+          "—",
+          "—",
+          "Sakat"
+        ],
+        [
+          "Smakaj",
+          "—",
+          "—",
+          "Sakat"
+        ]
+      ],
+      "n": "Şampiyonlar Ligi’nde 5 maçta 2G 3M ile 21. sırada yer alıyor. İlk maçta Arsenal’e 4-1 kaybetti, 6. haftada Fenerbahçe ile 2-2 berabere kaldı.",
+      "s": "Şampiyonlar Ligi 6. hafta verileri"
+    },
+    "Arsenal": {
+      "p": [
+        [
+          "Bukayo Saka",
+          "—",
+          "—",
+          "Sakat"
+        ],
+        [
+          "Martín Zubimendi",
+          "—",
+          "—",
+          "Sakat"
+        ]
+      ],
+      "n": "UCL’de Real Madrid’e 4-2 kaybetti. Premier Lig’de Spurs deplasmanında 1-1 berabere kaldı; Bournemouth karşısında %59.7 ile favori.",
+      "s": "Şampiyonlar Ligi & Premier Lig verileri"
+    },
+    "Real Madrid": {
+      "p": [
+        [
+          "Kylian Mbappé",
+          "14",
+          "—",
+          ""
+        ],
+        [
+          "Rodrygo",
+          "—",
+          "—",
+          "Sakat"
+        ],
+        [
+          "R. Asencio",
+          "—",
+          "—",
+          "Sakat"
+        ]
+      ],
+      "n": "Şampiyonlar Ligi’nde son 5 maçı kazandı ve toplam 39 golün 14’ünü (%36) Mbappé kaydetti. La Liga’da Osasuna karşısında %86.3 favori. EuroLeague basketbol şubesi de Paris ile karşılaşıyor.",
+      "s": "Şampiyonlar Ligi & La Liga verileri"
+    },
+    "Real Betis": {
+      "p": [],
+      "n": "La Liga’da Atlético Madrid’i deplasmanda 6-5 mağlup etti. Racing Santander karşısında evinde %65.3 favori; ancak savunması son maçta 5 gol yedi. Şampiyonlar Ligi’nde Como ile 0-0 berabere kaldı.",
+      "s": "Şampiyonlar Ligi & La Liga verileri"
+    },
+    "Como": {
+      "p": [],
+      "n": "Şampiyonlar Ligi 6. haftada Real Betis deplasmanından 0-0 beraberlikle döndü.",
+      "s": "Şampiyonlar Ligi verileri"
+    },
+    "Borussia Dortmund": {
+      "p": [],
+      "n": "Bundesliga’da son maçta Schalke’yi deplasmanda 1-0 yendi. Augsburg karşısında %62.5 ile evinde favori. Şampiyonlar Ligi’nde Inter’i 2-1 mağlup etti.",
+      "s": "Şampiyonlar Ligi & Bundesliga verileri"
+    },
+    "Inter": {
+      "p": [],
+      "n": "Şampiyonlar Ligi 6. haftada Borussia Dortmund deplasmanında 2-1 mağlup oldu.",
+      "s": "Şampiyonlar Ligi verileri"
+    },
+    "Hamburger SV": {
+      "p": [],
+      "n": "Union Berlin’i deplasmanda 2-1 yendi ancak Schalke 04 karşısında evinde 3-1 kaybetti.",
+      "s": "Bundesliga verileri"
+    },
+    "Schalke 04": {
+      "p": [],
+      "n": "Dortmund’a 0-1 yenildikten sonra Hamburger SV deplasmanında 3-1 galibiyet aldı.",
+      "s": "Bundesliga verileri"
+    },
+    "Elche": {
+      "p": [],
+      "n": "Osasuna deplasmanında 0-2 kaybettikten sonra evinde Sevilla ile 0-0 berabere kaldı.",
+      "s": "La Liga verileri"
+    },
+    "Sevilla": {
+      "p": [],
+      "n": "Málaga’yı 6-1 mağlup ettikten sonra Elche deplasmanından 0-0 beraberlikle döndü.",
+      "s": "La Liga verileri"
+    },
+    "Augsburg": {
+      "p": [],
+      "n": "Son Bundesliga maçında Köln’ü 2-0 yendi. Borussia Dortmund deplasmanında kazanma olasılığı %18.1 olarak tahmin ediliyor.",
+      "s": "Bundesliga verileri"
+    },
+    "Málaga": {
+      "p": [],
+      "n": "Sevilla deplasmanında 6-1 mağlup oldu. Barcelona karşısında evinde %4.7 galibiyet olasılığı ile ağır underdog konumunda.",
+      "s": "La Liga verileri"
+    },
+    "Barcelona": {
+      "p": [],
+      "n": "Son maçında Celta’yı 4-1 yendi. Málaga deplasmanında %86.9 galibiyet olasılığı ile haftanın en net favorilerinden biri.",
+      "s": "La Liga verileri"
+    },
+    "Racing Santander": {
+      "p": [],
+      "n": "Deportivo’ya 1-2 kaybetti. Real Betis deplasmanında %17 galibiyet olasılığı ile oynuyor.",
+      "s": "La Liga verileri"
+    },
+    "Osasuna": {
+      "p": [],
+      "n": "Elche’yi 2-0 mağlup etti ancak Real Madrid deplasmanında %5 olasılıkla zorlu bir maça çıkıyor.",
+      "s": "La Liga verileri"
+    },
+    "Bournemouth": {
+      "p": [],
+      "n": "Premier Lig 15. haftada Arsenal deplasmanına çıkıyor (%17 galibiyet olasılığı).",
+      "s": "Premier Lig verileri"
+    },
+    "Slovan Bratislava": {
+      "p": [],
+      "n": "Şampiyonlar Ligi: 6 maçta 0G 0B 6M, 0 puan (36. sıra).",
+      "s": "ESPN Public JSON (Şampiyonlar Ligi)"
+    },
+    "Shakhtar Donetsk": {
+      "p": [],
+      "n": "Şampiyonlar Ligi: 6 maçta 2G 1B 3M, 7 puan (21. sıra).",
+      "s": "ESPN Public JSON (Şampiyonlar Ligi)"
+    },
+    "LASK Linz": {
+      "p": [],
+      "n": "Şampiyonlar Ligi: 6 maçta 2G 1B 3M, 7 puan (22. sıra).",
+      "s": "ESPN Public JSON (Şampiyonlar Ligi)"
+    },
+    "Lens": {
+      "p": [],
+      "n": "Şampiyonlar Ligi: 6 maçta 2G 0B 4M, 6 puan (30. sıra).",
+      "s": "ESPN Public JSON (Şampiyonlar Ligi)"
+    },
+    "Bodo/Glimt": {
+      "p": [],
+      "n": "Şampiyonlar Ligi: 6 maçta 2G 1B 3M, 7 puan (28. sıra).",
+      "s": "ESPN Public JSON (Şampiyonlar Ligi)"
+    },
+    "Liverpool": {
+      "p": [],
+      "n": "Şampiyonlar Ligi: 6 maçta 4G 0B 2M, 12 puan (7. sıra).",
+      "s": "ESPN Public JSON (Şampiyonlar Ligi)"
+    },
+    "Porto": {
+      "p": [],
+      "n": "Şampiyonlar Ligi: 6 maçta 3G 0B 3M, 9 puan (14. sıra).",
+      "s": "ESPN Public JSON (Şampiyonlar Ligi)"
+    },
+    "PSV Eindhoven": {
+      "p": [],
+      "n": "Şampiyonlar Ligi: 6 maçta 1G 2B 3M, 5 puan (31. sıra).",
+      "s": "ESPN Public JSON (Şampiyonlar Ligi)"
+    },
+    "Atlético Madrid": {
+      "p": [],
+      "n": "Şampiyonlar Ligi: 6 maçta 2G 2B 2M, 8 puan (19. sıra).",
+      "s": "ESPN Public JSON (Şampiyonlar Ligi)"
+    },
+    "VfB Stuttgart": {
+      "p": [],
+      "n": "Şampiyonlar Ligi: 6 maçta 2G 1B 3M, 7 puan (23. sıra).",
+      "s": "ESPN Public JSON (Şampiyonlar Ligi)"
+    },
+    "Lille": {
+      "p": [],
+      "n": "Şampiyonlar Ligi: 6 maçta 2G 1B 3M, 7 puan (27. sıra).",
+      "s": "ESPN Public JSON (Şampiyonlar Ligi)"
+    },
+    "Fulham": {
+      "p": [],
+      "n": "Premier Lig: 14 maçta 2G 7B 5M, 13 puan (16. sıra).",
+      "s": "ESPN Public JSON (Premier Lig)"
+    },
+    "Brentford": {
+      "p": [],
+      "n": "Premier Lig: 14 maçta 5G 7B 2M, 22 puan (6. sıra).",
+      "s": "ESPN Public JSON (Premier Lig)"
+    },
+    "Ipswich Town": {
+      "p": [],
+      "n": "Premier Lig: 14 maçta 3G 3B 8M, 12 puan (17. sıra).",
+      "s": "ESPN Public JSON (Premier Lig)"
+    },
+    "Newcastle United": {
+      "p": [],
+      "n": "Premier Lig: 14 maçta 5G 4B 5M, 19 puan (12. sıra).",
+      "s": "ESPN Public JSON (Premier Lig)"
+    },
+    "Leeds United": {
+      "p": [],
+      "n": "Premier Lig: 14 maçta 6G 5B 3M, 23 puan (5. sıra).",
+      "s": "ESPN Public JSON (Premier Lig)"
+    },
+    "AFC Bournemouth": {
+      "p": [],
+      "n": "Premier Lig: 14 maçta 6G 4B 4M, 22 puan (8. sıra).",
+      "s": "ESPN Public JSON (Premier Lig)"
+    },
+    "Brighton & Hove Albion": {
+      "p": [],
+      "n": "Premier Lig: 14 maçta 7G 3B 4M, 24 puan (4. sıra).",
+      "s": "ESPN Public JSON (Premier Lig)"
+    },
+    "Everton": {
+      "p": [],
+      "n": "Premier Lig: 14 maçta 4G 6B 4M, 18 puan (13. sıra).",
+      "s": "ESPN Public JSON (Premier Lig)"
+    },
+    "Sunderland": {
+      "p": [],
+      "n": "Premier Lig: 14 maçta 3G 3B 8M, 12 puan (18. sıra).",
+      "s": "ESPN Public JSON (Premier Lig)"
+    },
+    "Nottingham Forest": {
+      "p": [],
+      "n": "Premier Lig: 14 maçta 3G 5B 6M, 14 puan (15. sıra).",
+      "s": "ESPN Public JSON (Premier Lig)"
+    },
+    "Coventry City": {
+      "p": [],
+      "n": "Premier Lig: 14 maçta 5G 0B 9M, 15 puan (14. sıra).",
+      "s": "ESPN Public JSON (Premier Lig)"
+    },
+    "Aston Villa": {
+      "p": [],
+      "n": "Premier Lig: 14 maçta 4G 7B 3M, 19 puan (11. sıra).",
+      "s": "ESPN Public JSON (Premier Lig)"
+    },
+    "Crystal Palace": {
+      "p": [],
+      "n": "Premier Lig: 14 maçta 2G 2B 10M, 8 puan (20. sıra).",
+      "s": "ESPN Public JSON (Premier Lig)"
+    },
+    "Manchester United": {
+      "p": [],
+      "n": "Premier Lig: 14 maçta 2G 5B 7M, 11 puan (19. sıra).",
+      "s": "ESPN Public JSON (Premier Lig)"
+    },
+    "Hull City": {
+      "p": [],
+      "n": "Premier Lig: 14 maçta 5G 6B 3M, 21 puan (9. sıra).",
+      "s": "ESPN Public JSON (Premier Lig)"
+    },
+    "Tottenham Hotspur": {
+      "p": [],
+      "n": "Premier Lig: 14 maçta 5G 5B 4M, 20 puan (10. sıra).",
+      "s": "ESPN Public JSON (Premier Lig)"
+    },
+    "Levante": {
+      "p": [],
+      "n": "La Liga: 15 maçta 2G 6B 7M, 12 puan (18. sıra).",
+      "s": "ESPN Public JSON (La Liga)"
+    },
+    "Alavés": {
+      "p": [],
+      "n": "La Liga: 15 maçta 5G 5B 5M, 20 puan (9. sıra).",
+      "s": "ESPN Public JSON (La Liga)"
+    },
+    "Villarreal": {
+      "p": [],
+      "n": "La Liga: 15 maçta 6G 3B 6M, 21 puan (8. sıra).",
+      "s": "ESPN Public JSON (La Liga)"
+    },
+    "Rayo Vallecano": {
+      "p": [],
+      "n": "La Liga: 15 maçta 5G 3B 7M, 18 puan (13. sıra).",
+      "s": "ESPN Public JSON (La Liga)"
+    },
+    "Valencia": {
+      "p": [],
+      "n": "La Liga: 15 maçta 4G 4B 7M, 16 puan (15. sıra).",
+      "s": "ESPN Public JSON (La Liga)"
+    },
+    "Deportivo": {
+      "p": [],
+      "n": "La Liga: 15 maçta 4G 6B 5M, 18 puan (12. sıra).",
+      "s": "ESPN Public JSON (La Liga)"
+    },
+    "Athletic Club": {
+      "p": [],
+      "n": "La Liga: 15 maçta 6G 5B 4M, 23 puan (6. sıra).",
+      "s": "ESPN Public JSON (La Liga)"
+    },
+    "Real Sociedad": {
+      "p": [],
+      "n": "La Liga: 16 maçta 7G 1B 8M, 22 puan (7. sıra).",
+      "s": "ESPN Public JSON (La Liga)"
+    },
+    "Getafe": {
+      "p": [],
+      "n": "La Liga: 15 maçta 3G 4B 8M, 13 puan (17. sıra).",
+      "s": "ESPN Public JSON (La Liga)"
+    },
+    "Espanyol": {
+      "p": [],
+      "n": "La Liga: 15 maçta 4G 5B 6M, 17 puan (14. sıra).",
+      "s": "ESPN Public JSON (La Liga)"
+    },
+    "Celta Vigo": {
+      "p": [],
+      "n": "La Liga: 15 maçta 2G 7B 6M, 13 puan (16. sıra).",
+      "s": "ESPN Public JSON (La Liga)"
+    },
+    "Hamburg SV": {
+      "p": [],
+      "n": "Bundesliga: 13 maçta 5G 1B 7M, 16 puan (11. sıra).",
+      "s": "ESPN Public JSON (Bundesliga)"
+    },
+    "FC Augsburg": {
+      "p": [],
+      "n": "Bundesliga: 12 maçta 5G 3B 4M, 18 puan (8. sıra).",
+      "s": "ESPN Public JSON (Bundesliga)"
+    },
+    "FC Cologne": {
+      "p": [],
+      "n": "Bundesliga: 12 maçta 3G 4B 5M, 13 puan (13. sıra).",
+      "s": "ESPN Public JSON (Bundesliga)"
+    },
+    "RB Leipzig": {
+      "p": [],
+      "n": "Bundesliga: 12 maçta 7G 1B 4M, 22 puan (5. sıra).",
+      "s": "ESPN Public JSON (Bundesliga)"
+    },
+    "SC Paderborn 07": {
+      "p": [],
+      "n": "Bundesliga: 12 maçta 3G 4B 5M, 13 puan (14. sıra).",
+      "s": "ESPN Public JSON (Bundesliga)"
+    },
+    "SV Elversberg": {
+      "p": [],
+      "n": "Bundesliga: 12 maçta 5G 1B 6M, 16 puan (10. sıra).",
+      "s": "ESPN Public JSON (Bundesliga)"
+    },
+    "1. FC Union Berlin": {
+      "p": [],
+      "n": "Bundesliga: 12 maçta 1G 4B 7M, 7 puan (17. sıra).",
+      "s": "ESPN Public JSON (Bundesliga)"
+    },
+    "Borussia Mönchengladbach": {
+      "p": [],
+      "n": "Bundesliga: 12 maçta 1G 2B 9M, 5 puan (18. sıra).",
+      "s": "ESPN Public JSON (Bundesliga)"
+    },
+    "Eintracht Frankfurt": {
+      "p": [],
+      "n": "Bundesliga: 12 maçta 5G 4B 3M, 19 puan (7. sıra).",
+      "s": "ESPN Public JSON (Bundesliga)"
+    },
+    "Mainz": {
+      "p": [],
+      "n": "Bundesliga: 12 maçta 5G 1B 6M, 16 puan (9. sıra).",
+      "s": "ESPN Public JSON (Bundesliga)"
+    },
+    "SC Freiburg": {
+      "p": [],
+      "n": "Bundesliga: 12 maçta 7G 3B 2M, 24 puan (4. sıra).",
+      "s": "ESPN Public JSON (Bundesliga)"
+    },
+    "TSG Hoffenheim": {
+      "p": [],
+      "n": "Bundesliga: 12 maçta 4G 1B 7M, 13 puan (15. sıra).",
+      "s": "ESPN Public JSON (Bundesliga)"
+    },
+    "Bayern Münih": {
+      "p": [],
+      "n": "Bundesliga: 12 maçta 7G 5B 0M, 26 puan (2. sıra).",
+      "s": "ESPN Public JSON (Bundesliga)"
+    },
+    "Werder Bremen": {
+      "p": [],
+      "n": "Bundesliga: 12 maçta 5G 4B 3M, 19 puan (6. sıra).",
+      "s": "ESPN Public JSON (Bundesliga)"
+    }
+  },
+  "R": {
+    "f1": "m",
+    "f2": "t",
+    "t1": "t",
+    "t2": "t",
+    "b1": "t",
+    "n1": "t",
+    "s1": "t",
+    "h1": "m",
+    "l1": "t",
+    "k1": "m",
+    "k2": "t",
+    "k3": "m",
+    "k4": "m"
+  },
+  "PR": {
+    "f1": [
+      15,
+      20,
+      65
+    ],
+    "f2": [
+      33,
+      24,
+      43
+    ],
+    "b1": [
+      63,
+      0,
+      37
+    ],
+    "t1": [
+      68,
+      0,
+      32
+    ],
+    "t2": [
+      70,
+      0,
+      30
+    ],
+    "t3": [
+      50,
+      0,
+      50
+    ],
+    "t4": [
+      50,
+      0,
+      50
+    ],
+    "s1": [
+      28,
+      26,
+      46
+    ],
+    "s2": [
+      21,
+      25,
+      54
+    ],
+    "s3": [
+      42,
+      25,
+      33
+    ],
+    "s4": [
+      4,
+      8,
+      88
+    ],
+    "s5": [
+      61,
+      24,
+      15
+    ],
+    "s6": [
+      34,
+      22,
+      44
+    ],
+    "s7": [
+      60,
+      23,
+      17
+    ],
+    "s8": [
+      37,
+      24,
+      39
+    ],
+    "s9": [
+      9,
+      14,
+      77
+    ],
+    "f3": [
+      25,
+      21,
+      54
+    ],
+    "espn-ucl-401915282": [
+      4,
+      14,
+      82
+    ],
+    "f4": [
+      43,
+      24,
+      33
+    ],
+    "espn-ucl-401915281": [
+      63,
+      16,
+      21
+    ],
+    "espn-ucl-401915370": [
+      52,
+      19,
+      29
+    ],
+    "espn-ucl-401915369": [
+      56,
+      17,
+      27
+    ],
+    "espn-ucl-401915366": [
+      19,
+      30,
+      51
+    ],
+    "espn-ucl-401915365": [
+      53,
+      26,
+      21
+    ],
+    "espn-epl-401879206": [
+      21,
+      26,
+      53
+    ],
+    "espn-epl-401878744": [
+      28,
+      25,
+      47
+    ],
+    "espn-epl-401878743": [
+      38,
+      29,
+      33
+    ],
+    "p1": [
+      58,
+      20,
+      22
+    ],
+    "ars1": [
+      53,
+      27,
+      20
+    ],
+    "espn-epl-401878745": [
+      66,
+      21,
+      13
+    ],
+    "espn-epl-401878741": [
+      25,
+      34,
+      41
+    ],
+    "espn-epl-401879208": [
+      28,
+      24,
+      48
+    ],
+    "espn-epl-401879207": [
+      37,
+      22,
+      41
+    ],
+    "espn-epl-401879205": [
+      34,
+      31,
+      35
+    ],
+    "l1": [
+      24,
+      27,
+      49
+    ],
+    "espn-laliga-401882771": [
+      29,
+      24,
+      47
+    ],
+    "espn-laliga-401882767": [
+      67,
+      18,
+      15
+    ],
+    "a1": [
+      5,
+      8,
+      87
+    ],
+    "a2": [
+      69,
+      15,
+      16
+    ],
+    "espn-laliga-401882776": [
+      72,
+      17,
+      11
+    ],
+    "espn-laliga-401882774": [
+      24,
+      25,
+      51
+    ],
+    "espn-laliga-401882768": [
+      61,
+      22,
+      17
+    ],
+    "rm1": [
+      85,
+      10,
+      5
+    ],
+    "espn-laliga-401882772": [
+      43,
+      33,
+      24
+    ],
+    "espn-buli-401884704": [
+      43,
+      29,
+      28
+    ],
+    "d1": [
+      58,
+      21,
+      21
+    ],
+    "espn-buli-401884703": [
+      22,
+      19,
+      59
+    ],
+    "espn-buli-401884701": [
+      46,
+      22,
+      32
+    ],
+    "espn-buli-401884708": [
+      74,
+      15,
+      11
+    ],
+    "espn-buli-401884705": [
+      24,
+      19,
+      57
+    ],
+    "espn-buli-401884706": [
+      27,
+      20,
+      53
+    ],
+    "espn-buli-401884707": [
+      13,
+      14,
+      73
+    ],
+    "espn-buli-401884702": [
+      33,
+      19,
+      48
+    ],
+    "espn-nba-401937107": [
+      22,
+      0,
+      78
+    ],
+    "k1": [
+      75,
+      0,
+      25
+    ],
+    "k3": [
+      34,
+      0,
+      66
+    ],
+    "espn-nba-401938680": [
+      40,
+      0,
+      60
+    ],
+    "espn-nba-401937110": [
+      66,
+      0,
+      34
+    ],
+    "espn-nba-401937111": [
+      73,
+      0,
+      27
+    ],
+    "k2": [
+      30,
+      0,
+      70
+    ],
+    "espn-nba-401938765": [
+      51,
+      0,
+      49
+    ],
+    "espn-nba-401937113": [
+      40,
+      0,
+      60
+    ],
+    "espn-nba-401937114": [
+      66,
+      0,
+      34
+    ],
+    "k4": [
+      68,
+      0,
+      32
+    ],
+    "espn-nba-401937116": [
+      11,
+      0,
+      89
+    ],
+    "espn-nba-401937117": [
+      13,
+      0,
+      87
+    ],
+    "k5": [
+      52,
+      0,
+      48
+    ],
+    "espn-nba-401910090": [
+      85,
+      0,
+      15
+    ],
+    "espn-nba-401910091": [
+      62,
+      0,
+      38
+    ],
+    "espn-nba-401910092": [
+      51,
+      0,
+      49
+    ],
+    "espn-nba-401910093": [
+      48,
+      0,
+      52
+    ],
+    "espn-nba-401910094": [
+      54,
+      0,
+      46
+    ],
+    "espn-nba-401910095": [
+      32,
+      0,
+      68
+    ],
+    "espn-nba-401910096": [
+      45,
+      0,
+      55
+    ],
+    "espn-nba-401910097": [
+      58,
+      0,
+      42
+    ],
+    "espn-nba-401910098": [
+      19,
+      0,
+      81
+    ],
+    "espn-nba-401910099": [
+      58,
+      0,
+      42
+    ],
+    "espn-nba-401910100": [
+      35,
+      0,
+      65
+    ],
+    "espn-nba-401910101": [
+      15,
+      0,
+      85
+    ],
+    "espn-nba-401910102": [
+      92,
+      0,
+      8
+    ],
+    "espn-nba-401910103": [
+      44,
+      0,
+      56
+    ],
+    "espn-nba-401910104": [
+      25,
+      0,
+      75
+    ],
+    "espn-nba-401910105": [
+      82,
+      0,
+      18
+    ],
+    "espn-nba-401910107": [
+      89,
+      0,
+      11
+    ],
+    "espn-nba-401910108": [
+      33,
+      0,
+      67
+    ],
+    "espn-nba-401910109": [
+      84,
+      0,
+      16
+    ],
+    "espn-nba-401910110": [
+      70,
+      0,
+      30
+    ],
+    "espn-nba-401910111": [
+      77,
+      0,
+      23
+    ],
+    "espn-nba-401910112": [
+      41,
+      0,
+      59
+    ],
+    "espn-nba-401910113": [
+      23,
+      0,
+      77
+    ],
+    "espn-nba-401910114": [
+      85,
+      0,
+      15
+    ],
+    "espn-nba-401910115": [
+      18,
+      0,
+      82
+    ],
+    "espn-nba-401910116": [
+      70,
+      0,
+      30
+    ],
+    "espn-ufc-401938150": [
+      40,
+      0,
+      60
+    ],
+    "espn-ufc-401938585": [
+      49,
+      0,
+      51
+    ],
+    "m3": [
+      70,
+      0,
+      30
+    ],
+    "m2": [
+      37,
+      0,
+      63
+    ],
+    "m1": [
+      57,
+      0,
+      43
+    ]
+  },
+  "FMT": {
+    "Çorum FK": "LLLLL",
+    "Amed SK": "LLWDW",
+    "Erzurumspor FK": "LLLLD",
+    "Kasımpaşa": "DWWLD",
+    "Alanyaspor": "LLLLD",
+    "Samsunspor": "LWLWL",
+    "Eyüpspor": "LLLLD",
+    "Galatasaray": "WWDWD",
+    "Kocaelispor": "DWDWD",
+    "Gençlerbirliği": "WLWLD",
+    "Çaykur Rizespor": "DWWWL",
+    "Başakşehir": "WWWWD",
+    "Göztepe": "WLWLD",
+    "Konyaspor": "LLLWW",
+    "Fenerbahçe": "DWWDD",
+    "Trabzonspor": "WWWWW",
+    "Gaziantep FK": "LLLLL",
+    "Beşiktaş": "WWDWL"
+  },
+  "GFA": {
+    "Galatasaray": [
+      33,
+      19
+    ],
+    "Trabzonspor": [
+      31,
+      8
+    ],
+    "Beşiktaş": [
+      34,
+      17
+    ],
+    "Amed SK": [
+      35,
+      19
+    ],
+    "Fenerbahçe": [
+      36,
+      14
+    ],
+    "Başakşehir": [
+      30,
+      22
+    ],
+    "Kasımpaşa": [
+      22,
+      16
+    ],
+    "Kocaelispor": [
+      18,
+      13
+    ],
+    "Çaykur Rizespor": [
+      20,
+      21
+    ],
+    "Göztepe": [
+      24,
+      21
+    ],
+    "Çorum FK": [
+      23,
+      33
+    ],
+    "Gençlerbirliği": [
+      14,
+      24
+    ],
+    "Erzurumspor FK": [
+      12,
+      23
+    ],
+    "Konyaspor": [
+      12,
+      19
+    ],
+    "Alanyaspor": [
+      12,
+      23
+    ],
+    "Samsunspor": [
+      17,
+      35
+    ],
+    "Gaziantep FK": [
+      10,
+      24
+    ],
+    "Eyüpspor": [
+      4,
+      36
+    ]
+  },
+  "PP": {
+    "f1": 65,
+    "b1": 63,
+    "t1": 68,
+    "t2": 70,
+    "f2": 55,
+    "n1": 80,
+    "s1": 74,
+    "s4": 85,
+    "s8": 66,
+    "s9": 74,
+    "k1": 72,
+    "k2": 68,
+    "k3": 63,
+    "t5": 62,
+    "t6": 64,
+    "m1": 57,
+    "m2": 62,
+    "m3": 70,
+    "k4": 68,
+    "h1": 68,
+    "l1": 76,
+    "s2": 70,
+    "d1": 82,
+    "p1": 80,
+    "a1": 85,
+    "a2": 82,
+    "k5": 57,
+    "rm1": 85,
+    "ars1": 80,
+    "espn-epl-401879205": 90,
+    "espn-epl-401878743": 86,
+    "s5": 85,
+    "espn-buli-401884702": 85,
+    "s7": 83,
+    "espn-laliga-401882768": 83,
+    "espn-epl-401879206": 79,
+    "espn-buli-401884703": 78,
+    "espn-laliga-401882774": 76,
+    "espn-laliga-401882772": 76,
+    "espn-buli-401884705": 76,
+    "espn-buli-401884708": 74,
+    "espn-nba-401910102": 92,
+    "espn-nba-401910107": 89,
+    "espn-nba-401910090": 85,
+    "espn-nba-401910101": 85,
+    "espn-nba-401910114": 85,
+    "espn-nba-401910109": 84,
+    "espn-nba-401910115": 82,
+    "espn-nba-401910098": 81,
+    "espn-nba-401910116": 70,
+    "espn-nba-401910095": 68,
+    "espn-nba-401910100": 65,
+    "espn-ufc-401938150": 60,
+    "espn-epl-401878741": 75,
+    "espn-epl-401879207": 75,
+    "s6": 74,
+    "espn-buli-401884706": 73,
+    "espn-buli-401884707": 73,
+    "espn-epl-401878744": 72,
+    "espn-laliga-401882771": 71,
+    "espn-buli-401884701": 71,
+    "espn-laliga-401882767": 67,
+    "espn-nba-401910105": 82,
+    "espn-nba-401910111": 77,
+    "espn-nba-401910113": 77,
+    "espn-nba-401910091": 62,
+    "espn-nba-401910097": 58,
+    "espn-nba-401910099": 58
+  },
+  "NOTE": {
+    "f1": "Fenerbahçe’yi %65 favori gördüm ama LASK evinde iki gol atıp 2-2 kaldı. Fenerbahçe’nin bir önceki lig maçı da 2-2 bitmişti. Sıralama ve forma baktım, takımın deplasmandaki savunma açıklarını hafife aldım. Aynı maçta 1.5 üst fikri tutardı, sadece sonuç bahsi tutmadı.",
+    "h1": "HSV’yi evinde “1-X” ile düşük güvenle seçtim (SportRadar: HSV %41, beraberlik %27). Schalke 3-1 kazandı. Yeni yükselen Schalke’nin deplasman gücünü ve HSV’nin savunmasını hafife aldım.",
+    "k1": "Orlando’ya %72 verdim, Chicago son iki maçı ağır fark yenilgiyle kapatmıştı. NBA’de tek maçlık favorinin kaybetme ihtimali yüksektir. Dört makul NBA bahsini aynı gece toplamak toplam riski artırdı.",
+    "k3": "Indiana 1 sayı farkla kaybetti (106–105). Washington’ın son maçlarının çekişmeli olduğunu not etmiştim, buna rağmen “Orta” güven vermem fazlaydı.",
+    "k4": "Lakers evinde favoriydi ama 1 sayı farkla kaybetti (119–120). Bir sonraki kuponda NBA bahsi sayısını azaltacağım."
+  },
+  "meta": {
+    "updatedAt": "2026-12-12T02:07:10.985Z",
+    "source": "ESPN Public JSON"
+  }
+}
