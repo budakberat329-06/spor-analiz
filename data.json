@@ -829,10 +829,11 @@
             ]
           ],
           "fm": [
-            "DWWDD",
-            "WWWWW"
+            "WWDDD",
+            "WWWWL"
           ],
-          "fnote": "Fenerbahçe 14 maçta 7G 3B 4M (24 puan, 5. sıra). Trabzonspor 14 maçta 11G 1B 2M (34 puan, 2. sıra)."
+          "fnote": "Fenerbahçe 14 maçta 7G 3B 4M (24 puan, 5. sıra). Trabzonspor 14 maçta 11G 1B 2M (34 puan, 2. sıra).",
+          "fin": "3–1"
         },
         {
           "id": "s9",
@@ -1731,7 +1732,8 @@
               "2.5 üst",
               "Düşük"
             ]
-          ]
+          ],
+          "fin": "0–6"
         },
         {
           "id": "espn-epl-401879207",
@@ -2054,7 +2056,8 @@
               "1X (Real Sociedad kazanır ya da berabere)",
               "Yüksek"
             ]
-          ]
+          ],
+          "fin": "2–0"
         },
         {
           "id": "espn-laliga-401882772",
@@ -2064,8 +2067,8 @@
           "a": "Celta Vigo",
           "pr": [
             43,
-            33,
-            24
+            34,
+            23
           ],
           "v": "Dengeli eşleşme, önde görünen taraf: Espanyol (%43).",
           "c": 2,
@@ -2440,7 +2443,8 @@
               "Karşılıklı gol var",
               "Düşük"
             ]
-          ]
+          ],
+          "fin": "3–1"
         },
         {
           "id": "espn-buli-401884702",
@@ -2449,9 +2453,9 @@
           "h": "Werder Bremen",
           "a": "Bayer Leverkusen",
           "pr": [
-            33,
+            32,
             20,
-            47
+            48
           ],
           "v": "Dengeli eşleşme, önde görünen taraf: Bayer Leverkusen (%48).",
           "c": 1,
@@ -3858,9 +3862,9 @@
           "h": "KAA Gent",
           "a": "SK Brann",
           "pr": [
-            31,
+            32,
             29,
-            40
+            39
           ],
           "v": "Dengeli eşleşme, önde görünen taraf: SK Brann (%40).",
           "c": 1,
@@ -4042,9 +4046,9 @@
           "h": "Red Star Belgrade",
           "a": "Trabzonspor",
           "pr": [
-            17,
-            21,
-            62
+            18,
+            22,
+            60
           ],
           "v": "Trabzonspor deplasmanda favori. Beklenen gol: 0.98 – 2.04.",
           "c": 2,
@@ -4448,7 +4452,8 @@
               "X-2 (Fiorentina kazanır ya da berabere)",
               "Orta"
             ]
-          ]
+          ],
+          "fin": "1–0"
         },
         {
           "id": "espn-seriea-401875028",
@@ -4457,9 +4462,9 @@
           "h": "Napoli",
           "a": "Milan",
           "pr": [
-            30,
+            29,
             25,
-            45
+            46
           ],
           "v": "Dengeli eşleşme, önde görünen taraf: Milan (%46).",
           "c": 1,
@@ -4962,7 +4967,8 @@
               "2.5 üst",
               "Orta"
             ]
-          ]
+          ],
+          "fin": "4–2"
         },
         {
           "id": "espn-ligue1-401876368",
@@ -5882,9 +5888,9 @@
           "h": "Brooklyn Nets",
           "a": "Boston Celtics",
           "pr": [
-            22,
+            19,
             0,
-            78
+            81
           ],
           "bn": [
             [
@@ -5913,9 +5919,9 @@
           "h": "Oklahoma City Thunder",
           "a": "Toronto Raptors",
           "pr": [
-            60,
+            59,
             0,
-            40
+            41
           ],
           "bn": [
             [
@@ -5944,9 +5950,9 @@
           "h": "Indiana Pacers",
           "a": "Detroit Pistons",
           "pr": [
-            41,
+            42,
             0,
-            59
+            58
           ],
           "bn": [
             [
@@ -7260,10 +7266,10 @@
       "13T19:00",
       "Fenerbahçe",
       "Trabzonspor",
-      24,
+      27,
       34,
-      50,
-      79,
+      53,
+      73,
       [
         38,
         24,
@@ -7300,8 +7306,8 @@
       "Trabzonspor",
       11,
       1,
-      2,
-      23,
+      3,
+      21,
       34
     ],
     [
@@ -7321,6 +7327,14 @@
       29
     ],
     [
+      "Fenerbahçe",
+      8,
+      3,
+      4,
+      24,
+      27
+    ],
+    [
       "Kasımpaşa",
       7,
       6,
@@ -7335,14 +7349,6 @@
       4,
       6,
       27
-    ],
-    [
-      "Fenerbahçe",
-      7,
-      3,
-      4,
-      22,
-      24
     ],
     [
       "Başakşehir",
@@ -7638,12 +7644,12 @@
     },
     "Kasımpaşa": {
       "p": [],
-      "n": "Süper Lig güncel durum: 15 maçta 7G 6B 2M, averaj +7, 27 puan (5. sıra). 23 gol attı, 16 gol yedi. Son 5 maç: G-G-M-B-G.",
+      "n": "Süper Lig güncel durum: 15 maçta 7G 6B 2M, averaj +7, 27 puan (6. sıra). 23 gol attı, 16 gol yedi. Son 5 maç: G-G-M-B-G.",
       "s": "ESPN Public JSON (Süper Lig)"
     },
     "Kocaelispor": {
       "p": [],
-      "n": "Süper Lig güncel durum: 15 maçta 8G 3B 4M, averaj +6, 27 puan (6. sıra). 20 gol attı, 14 gol yedi. Son 5 maç: G-B-G-B-G.",
+      "n": "Süper Lig güncel durum: 15 maçta 8G 3B 4M, averaj +6, 27 puan (7. sıra). 20 gol attı, 14 gol yedi. Son 5 maç: G-B-G-B-G.",
       "s": "ESPN Public JSON (Süper Lig)"
     },
     "Çaykur Rizespor": {
@@ -8563,7 +8569,8 @@
     "m3": "t",
     "ars1": "t",
     "s7": "t",
-    "s6": "m"
+    "s6": "m",
+    "s8": "m"
   },
   "PR": {
     "f1": [
@@ -8783,8 +8790,8 @@
     ],
     "espn-laliga-401882772": [
       43,
-      33,
-      24
+      34,
+      23
     ],
     "espn-buli-401884704": [
       43,
@@ -8827,9 +8834,9 @@
       71
     ],
     "espn-buli-401884702": [
-      33,
+      32,
       20,
-      47
+      48
     ],
     "espn-nba-401937107": [
       22,
@@ -8942,19 +8949,19 @@
       43
     ],
     "espn-nba-401910098": [
-      22,
+      19,
       0,
-      78
+      81
     ],
     "espn-nba-401910099": [
-      60,
+      59,
       0,
-      40
+      41
     ],
     "espn-nba-401910100": [
-      41,
+      42,
       0,
-      59
+      58
     ],
     "espn-nba-401910101": [
       17,
@@ -9267,9 +9274,9 @@
       19
     ],
     "espn-uecl-401915618": [
-      31,
+      32,
       29,
-      40
+      39
     ],
     "espn-uecl-401915620": [
       7,
@@ -9287,9 +9294,9 @@
       61
     ],
     "espn-uecl-401915622": [
-      17,
-      21,
-      62
+      18,
+      22,
+      60
     ],
     "espn-uecl-401915613": [
       50,
@@ -9332,9 +9339,9 @@
       53
     ],
     "espn-seriea-401875028": [
-      30,
+      29,
       25,
-      45
+      46
     ],
     "espn-seriea-401875032": [
       57,
@@ -9407,8 +9414,8 @@
     "Başakşehir": "WWWDL",
     "Göztepe": "LWLDW",
     "Konyaspor": "LLWWL",
-    "Fenerbahçe": "DWWDD",
-    "Trabzonspor": "WWWWW",
+    "Fenerbahçe": "WWDDD",
+    "Trabzonspor": "WWWWL",
     "Gaziantep FK": "LLLLL",
     "Beşiktaş": "WWDWL"
   },
@@ -9418,8 +9425,8 @@
       19
     ],
     "Trabzonspor": [
-      31,
-      8
+      32,
+      11
     ],
     "Beşiktaş": [
       34,
@@ -9430,8 +9437,8 @@
       19
     ],
     "Fenerbahçe": [
-      36,
-      14
+      39,
+      15
     ],
     "Başakşehir": [
       30,
@@ -9593,8 +9600,8 @@
           "Trabzonspor",
           11,
           1,
-          2,
-          23,
+          3,
+          21,
           34
         ],
         [
@@ -9614,6 +9621,14 @@
           29
         ],
         [
+          "Fenerbahçe",
+          8,
+          3,
+          4,
+          24,
+          27
+        ],
+        [
           "Kasımpaşa",
           7,
           6,
@@ -9628,14 +9643,6 @@
           4,
           6,
           27
-        ],
-        [
-          "Fenerbahçe",
-          7,
-          3,
-          4,
-          22,
-          24
         ],
         [
           "Başakşehir",
@@ -10666,6 +10673,14 @@
           23
         ],
         [
+          "Aston Villa",
+          5,
+          7,
+          3,
+          4,
+          22
+        ],
+        [
           "Newcastle United",
           6,
           4,
@@ -10698,14 +10713,6 @@
           20
         ],
         [
-          "Aston Villa",
-          4,
-          7,
-          3,
-          -2,
-          19
-        ],
-        [
           "Everton",
           4,
           6,
@@ -10725,8 +10732,8 @@
           "Coventry City",
           5,
           0,
-          9,
-          -11,
+          10,
+          -17,
           15
         ],
         [
@@ -10914,8 +10921,8 @@
           "Getafe",
           3,
           4,
-          8,
-          -16,
+          9,
+          -18,
           13
         ],
         [
@@ -10959,8 +10966,8 @@
           "Bayern Münih",
           7,
           5,
-          0,
-          21,
+          1,
+          19,
           26
         ],
         [
@@ -11036,6 +11043,14 @@
           16
         ],
         [
+          "TSG Hoffenheim",
+          5,
+          1,
+          7,
+          -4,
+          16
+        ],
+        [
           "Hamburg SV",
           5,
           1,
@@ -11049,14 +11064,6 @@
           4,
           6,
           -4,
-          13
-        ],
-        [
-          "TSG Hoffenheim",
-          4,
-          1,
-          7,
-          -6,
           13
         ],
         [
@@ -11212,8 +11219,8 @@
           "Fiorentina",
           3,
           3,
-          8,
-          -10,
+          9,
+          -11,
           12
         ],
         [
@@ -11223,6 +11230,14 @@
           9,
           -15,
           12
+        ],
+        [
+          "Parma",
+          3,
+          2,
+          10,
+          -15,
+          11
         ],
         [
           "Venezia",
@@ -11239,14 +11254,6 @@
           10,
           -17,
           9
-        ],
-        [
-          "Parma",
-          2,
-          2,
-          10,
-          -16,
-          8
         ]
       ]
     },
@@ -11289,8 +11296,16 @@
           "Monaco",
           6,
           5,
+          3,
+          3,
+          23
+        ],
+        [
+          "Stade Rennais",
+          7,
           2,
           5,
+          2,
           23
         ],
         [
@@ -11331,14 +11346,6 @@
           2,
           6,
           3,
-          20
-        ],
-        [
-          "Stade Rennais",
-          6,
-          2,
-          5,
-          0,
           20
         ],
         [
@@ -11516,6 +11523,10 @@
     "s6": {
       "res": "m",
       "at": "2026-12-13T16:35:13.115Z"
+    },
+    "s8": {
+      "res": "m",
+      "at": "2026-12-13T20:16:30.852Z"
     }
   }
 }
