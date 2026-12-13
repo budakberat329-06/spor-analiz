@@ -2008,7 +2008,8 @@
               "X-2 (Athletic Club kazanır ya da berabere)",
               "Orta"
             ]
-          ]
+          ],
+          "fin": "1–1"
         },
         {
           "id": "espn-laliga-401882768",
@@ -4416,8 +4417,8 @@
           "a": "Fiorentina",
           "pr": [
             22,
-            24,
-            54
+            25,
+            53
           ],
           "v": "Dengeli eşleşme, önde görünen taraf: Fiorentina (%54).",
           "c": 2,
@@ -7467,7 +7468,7 @@
         ]
       ],
       "n": "Teknik direktör Emre Belözoğlu sarı kart cezasıyla Trabzonspor maçında kulübede olamayacak. Nathan Aké baldır kası sakatlığı yaşıyor, ancak haber 25 gün öncesine ait, güncel durumu doğrulayamadım. | Süper Lig: 14 maçta 7G 3B 4M, averaj +22, 24 puan (7. sıra).",
-      "s": "Sporkolik, Doğayıdınle (14. hafta), Mackolik, beIN SPORTS, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
+      "s": "Sporkolik, Doğayıdınle (14. hafta), Mackolik, beIN SPORTS, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
     },
     "Trabzonspor": {
       "p": [
@@ -7485,7 +7486,7 @@
         ]
       ],
       "n": "Ligin en iyi savunması: 14 maçta 8 gol yedi. Salah’ın gol sayısı kaynaklarda 9 ve 10 diye farklı görünüyor. Sarı kart cezası riski olan oyuncular var, isimlerini doğrulayamadım. | Süper Lig: 14 maçta 11G 1B 2M, averaj +23, 34 puan (2. sıra).",
-      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
+      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
     },
     "Galatasaray": {
       "p": [
@@ -7503,7 +7504,7 @@
         ]
       ],
       "n": "Kart ve sakatlık bilgisi doğrulanamadı. | Süper Lig: 15 maçta 12G 2B 1M, averaj +18, 38 puan (1. sıra).",
-      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
+      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
     },
     "Beşiktaş": {
       "p": [
@@ -7527,7 +7528,7 @@
         ]
       ],
       "n": "Vlahović’in gol sayısı kaynaklarda 12 ve 13 diye farklı. Avrupa Ligi’nde Rashica da kadroda yok. | Süper Lig: 14 maçta 9G 2B 3M, averaj +17, 29 puan (4. sıra).",
-      "s": "Mackolik, Ajansspor, Sporkolik, Doğayıdınle, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
+      "s": "Mackolik, Ajansspor, Sporkolik, Doğayıdınle, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
     },
     "Manchester City": {
       "p": [
@@ -7632,7 +7633,7 @@
     },
     "Başakşehir": {
       "p": [],
-      "n": "Süper Lig güncel durum: 15 maçta 7G 3B 5M, averaj +6, 24 puan (8. sıra). 30 gol attı, 24 gol yedi. Son 5 maç: G-G-G-G-B.",
+      "n": "Süper Lig güncel durum: 15 maçta 7G 3B 5M, averaj +6, 24 puan (8. sıra). 30 gol attı, 24 gol yedi. Son 5 maç: G-G-G-B-M.",
       "s": "ESPN Public JSON (Süper Lig)"
     },
     "Kasımpaşa": {
@@ -7647,12 +7648,12 @@
     },
     "Çaykur Rizespor": {
       "p": [],
-      "n": "Süper Lig güncel durum: 15 maçta 7G 2B 6M, averaj +1, 23 puan (9. sıra). 22 gol attı, 21 gol yedi. Son 5 maç: B-G-G-G-M.",
+      "n": "Süper Lig güncel durum: 15 maçta 7G 2B 6M, averaj +1, 23 puan (9. sıra). 22 gol attı, 21 gol yedi. Son 5 maç: G-G-G-M-G.",
       "s": "ESPN Public JSON (Süper Lig)"
     },
     "Göztepe": {
       "p": [],
-      "n": "Süper Lig güncel durum: 15 maçta 6G 4B 5M, averaj +5, 22 puan (10. sıra). 27 gol attı, 22 gol yedi. Son 5 maç: G-M-G-M-B.",
+      "n": "Süper Lig güncel durum: 15 maçta 6G 4B 5M, averaj +5, 22 puan (10. sıra). 27 gol attı, 22 gol yedi. Son 5 maç: M-G-M-B-G.",
       "s": "ESPN Public JSON (Süper Lig)"
     },
     "Çorum FK": {
@@ -7672,7 +7673,7 @@
     },
     "Konyaspor": {
       "p": [],
-      "n": "Süper Lig güncel durum: 15 maçta 4G 2B 9M, averaj -9, 14 puan (14. sıra). 13 gol attı, 22 gol yedi. Son 5 maç: M-M-M-G-G.",
+      "n": "Süper Lig güncel durum: 15 maçta 4G 2B 9M, averaj -9, 14 puan (14. sıra). 13 gol attı, 22 gol yedi. Son 5 maç: M-M-G-G-M.",
       "s": "ESPN Public JSON (Süper Lig)"
     },
     "Alanyaspor": {
@@ -9327,8 +9328,8 @@
     ],
     "espn-seriea-401874761": [
       22,
-      24,
-      54
+      25,
+      53
     ],
     "espn-seriea-401875028": [
       30,
@@ -9573,7 +9574,7 @@
     "k4": "Lakers evinde favoriydi ama 1 sayı farkla kaybetti (119–120). Bir sonraki kuponda NBA bahsi sayısını azaltacağım."
   },
   "meta": {
-    "updatedAt": "2026-12-13T16:35:13.116Z",
+    "updatedAt": "2026-12-13T17:19:22.672Z",
     "source": "ESPN Public JSON"
   },
   "STANDINGS": {
@@ -10814,20 +10815,20 @@
           26
         ],
         [
+          "Athletic Club",
+          6,
+          6,
+          4,
+          9,
+          24
+        ],
+        [
           "Villarreal",
           7,
           3,
           6,
           6,
           24
-        ],
-        [
-          "Athletic Club",
-          6,
-          5,
-          4,
-          9,
-          23
         ],
         [
           "Real Sociedad",
@@ -10854,20 +10855,20 @@
           21
         ],
         [
+          "Deportivo",
+          4,
+          7,
+          5,
+          -4,
+          19
+        ],
+        [
           "Osasuna",
           5,
           4,
           6,
           -8,
           19
-        ],
-        [
-          "Deportivo",
-          4,
-          6,
-          5,
-          -4,
-          18
         ],
         [
           "Rayo Vallecano",
