@@ -667,8 +667,8 @@
           ],
           "v": "Kocaelispor 8. sırada, sadece 13 gol yedi. Gençlerbirliği 15 puanda, averajı −10.",
           "fm": [
-            "DWDWD",
-            "WLWLD"
+            "WDWDW",
+            "LWLDL"
           ],
           "fnote": "Kocaelispor 14 maçta 7G 3B 4M (24 puan, 8. sıra). Gençlerbirliği 14 maçta 4G 3B 7M (15 puan, 12. sıra).",
           "bf": [
@@ -684,7 +684,8 @@
               "3.5 alt",
               "Düşük"
             ]
-          ]
+          ],
+          "fin": "2–1"
         },
         {
           "id": "s6",
@@ -809,9 +810,9 @@
             }
           ],
           "pr": [
-            38,
+            37,
             24,
-            38
+            39
           ],
           "v": "Dengeli maç. Fenerbahçe’de Asensio sakat ve teknik direktör Belözoğlu cezalı. Trabzonspor ligin en iyi savunması (8 gol yedi) ve son 5 maçını kazandı.",
           "c": 1,
@@ -1592,8 +1593,8 @@
           "a": "Everton",
           "pr": [
             66,
-            21,
-            13
+            22,
+            12
           ],
           "v": "Brighton & Hove Albion evinde favori. Beklenen gol: 1.87 – 0.51.",
           "c": 2,
@@ -1685,9 +1686,9 @@
           "h": "Coventry City",
           "a": "Aston Villa",
           "pr": [
-            28,
+            27,
             24,
-            48
+            49
           ],
           "v": "Dengeli eşleşme, önde görünen taraf: Aston Villa (%48).",
           "c": 2,
@@ -1779,9 +1780,9 @@
           "h": "Hull City",
           "a": "Tottenham Hotspur",
           "pr": [
-            34,
+            35,
             31,
-            35
+            34
           ],
           "v": "Dengeli eşleşme, önde görünen taraf: Tottenham Hotspur (%35).",
           "c": 1,
@@ -2011,8 +2012,8 @@
           "a": "Getafe",
           "pr": [
             61,
-            22,
-            17
+            23,
+            16
           ],
           "v": "Dengeli eşleşme, önde görünen taraf: Real Sociedad (%61).",
           "c": 3,
@@ -2342,8 +2343,8 @@
           "h": "Mainz",
           "a": "SC Freiburg",
           "pr": [
-            27,
-            20,
+            26,
+            21,
             53
           ],
           "v": "Dengeli eşleşme, önde görünen taraf: SC Freiburg (%53).",
@@ -2441,8 +2442,8 @@
           "a": "Bayer Leverkusen",
           "pr": [
             33,
-            19,
-            48
+            20,
+            47
           ],
           "v": "Dengeli eşleşme, önde görünen taraf: Bayer Leverkusen (%48).",
           "c": 1,
@@ -4347,7 +4348,8 @@
               "2.5 üst",
               "Düşük"
             ]
-          ]
+          ],
+          "fin": "2–1"
         },
         {
           "id": "espn-seriea-401874766",
@@ -4356,8 +4358,8 @@
           "h": "Inter",
           "a": "Torino",
           "pr": [
-            79,
-            12,
+            78,
+            13,
             9
           ],
           "v": "Inter evinde favori. Beklenen gol: 3.50 – 1.15.",
@@ -4405,9 +4407,9 @@
           "h": "Parma",
           "a": "Fiorentina",
           "pr": [
-            22,
+            23,
             24,
-            54
+            53
           ],
           "v": "Dengeli eşleşme, önde görünen taraf: Fiorentina (%54).",
           "c": 2,
@@ -4446,9 +4448,9 @@
           "h": "Napoli",
           "a": "Milan",
           "pr": [
-            29,
+            30,
             25,
-            46
+            45
           ],
           "v": "Dengeli eşleşme, önde görünen taraf: Milan (%46).",
           "c": 1,
@@ -4870,8 +4872,8 @@
           "a": "Lille",
           "pr": [
             28,
-            38,
-            34
+            37,
+            35
           ],
           "v": "Dengeli eşleşme, önde görünen taraf: Lille (%34).",
           "c": 2,
@@ -4914,9 +4916,9 @@
           "h": "Stade Rennais",
           "a": "Monaco",
           "pr": [
-            34,
+            35,
             22,
-            44
+            43
           ],
           "v": "Dengeli eşleşme, önde görünen taraf: Monaco (%44).",
           "c": 1,
@@ -5715,7 +5717,8 @@
               "76ers kazanır",
               "Orta"
             ]
-          ]
+          ],
+          "fin": "100–118"
         },
         {
           "id": "espn-nba-401910093",
@@ -5741,7 +5744,8 @@
           "fnote": "Cleveland Cavaliers (10-14, ort. 115.3 sayı) — Golden State Warriors (13-10, ort. 112.7 sayı).",
           "v": "Çekişmeli NBA eşleşmesi, Golden State Warriors hafif önde (%52).",
           "c": 1,
-          "bf": []
+          "bf": [],
+          "fin": "106–116"
         },
         {
           "id": "espn-nba-401910094",
@@ -5767,7 +5771,8 @@
           "fnote": "Miami Heat (15-8, ort. 119.4 sayı) — New York Knicks (13-11, ort. 109.7 sayı).",
           "v": "Çekişmeli NBA eşleşmesi, Miami Heat hafif önde (%54).",
           "c": 1,
-          "bf": []
+          "bf": [],
+          "fin": "104–98"
         },
         {
           "id": "espn-nba-401910095",
@@ -5798,7 +5803,8 @@
               "Timberwolves kazanır",
               "Orta"
             ]
-          ]
+          ],
+          "fin": "119–131"
         },
         {
           "id": "espn-nba-401910096",
@@ -5824,7 +5830,8 @@
           "fnote": "Utah Jazz (7-18, ort. 109.9 sayı) — Denver Nuggets (12-10, ort. 114.3 sayı).",
           "v": "Çekişmeli NBA eşleşmesi, Denver Nuggets hafif önde (%55).",
           "c": 1,
-          "bf": []
+          "bf": [],
+          "fin": "123–137"
         },
         {
           "id": "espn-nba-401910097",
@@ -5855,7 +5862,8 @@
               "Blazers kazanır",
               "Düşük"
             ]
-          ]
+          ],
+          "fin": "114–121"
         },
         {
           "id": "espn-nba-401910098",
@@ -6019,9 +6027,9 @@
           "h": "Sacramento Kings",
           "a": "New Orleans Pelicans",
           "pr": [
-            43,
+            42,
             0,
-            57
+            58
           ],
           "bn": [
             [
@@ -6138,9 +6146,9 @@
           "h": "Chicago Bulls",
           "a": "Miami Heat",
           "pr": [
-            33,
+            32,
             0,
-            67
+            68
           ],
           "bn": [
             [
@@ -6200,9 +6208,9 @@
           "h": "Memphis Grizzlies",
           "a": "Golden State Warriors",
           "pr": [
-            74,
+            72,
             0,
-            26
+            28
           ],
           "bn": [
             [
@@ -6231,9 +6239,9 @@
           "h": "Houston Rockets",
           "a": "New York Knicks",
           "pr": [
-            77,
+            79,
             0,
-            23
+            21
           ],
           "bn": [
             [
@@ -6262,9 +6270,9 @@
           "h": "Phoenix Suns",
           "a": "Atlanta Hawks",
           "pr": [
-            41,
+            36,
             0,
-            59
+            64
           ],
           "bn": [
             [
@@ -6293,9 +6301,9 @@
           "h": "Utah Jazz",
           "a": "Minnesota Timberwolves",
           "pr": [
-            23,
+            18,
             0,
-            77
+            82
           ],
           "bn": [
             [
@@ -6355,9 +6363,9 @@
           "h": "Cleveland Cavaliers",
           "a": "San Antonio Spurs",
           "pr": [
-            18,
+            17,
             0,
-            82
+            83
           ],
           "bn": [
             [
@@ -6386,9 +6394,9 @@
           "h": "Portland Trail Blazers",
           "a": "Denver Nuggets",
           "pr": [
-            70,
+            64,
             0,
-            30
+            36
           ],
           "bn": [
             [
@@ -6443,9 +6451,9 @@
           "h": "Detroit Pistons",
           "a": "Phoenix Suns",
           "pr": [
-            79,
+            81,
             0,
-            21
+            19
           ],
           "bn": [
             [
@@ -6474,9 +6482,9 @@
           "h": "Indiana Pacers",
           "a": "Golden State Warriors",
           "pr": [
-            49,
+            46,
             0,
-            51
+            54
           ],
           "bn": [
             [
@@ -6500,9 +6508,9 @@
           "h": "Orlando Magic",
           "a": "Cleveland Cavaliers",
           "pr": [
-            61,
+            67,
             0,
-            39
+            33
           ],
           "bn": [
             [
@@ -6593,9 +6601,9 @@
           "h": "Chicago Bulls",
           "a": "Utah Jazz",
           "pr": [
-            53,
+            58,
             0,
-            47
+            42
           ],
           "bn": [
             [
@@ -6619,9 +6627,9 @@
           "h": "Memphis Grizzlies",
           "a": "Miami Heat",
           "pr": [
-            70,
+            69,
             0,
-            30
+            31
           ],
           "bn": [
             [
@@ -6650,9 +6658,9 @@
           "h": "New Orleans Pelicans",
           "a": "New York Knicks",
           "pr": [
-            26,
+            29,
             0,
-            74
+            71
           ],
           "bn": [
             [
@@ -6743,9 +6751,9 @@
           "h": "Minnesota Timberwolves",
           "a": "Los Angeles Lakers",
           "pr": [
-            66,
+            69,
             0,
-            34
+            31
           ],
           "bn": [
             [
@@ -7020,7 +7028,8 @@
             0,
             43
           ],
-          "c": 1
+          "c": 1,
+          "fin": "0–1"
         },
         {
           "id": "m2",
@@ -7048,7 +7057,8 @@
             0,
             63
           ],
-          "c": 2
+          "c": 2,
+          "fin": "1–0"
         },
         {
           "id": "m3",
@@ -7072,7 +7082,8 @@
               "l": "Johnson galibiyet (20-9)",
               "p": 69
             }
-          ]
+          ],
+          "fin": "1–0"
         },
         {
           "id": "espn-ufc-401938150",
@@ -7123,7 +7134,8 @@
               "p": 68
             }
           ],
-          "c": 1
+          "c": 1,
+          "fin": "0–1"
         }
       ]
     }
@@ -7193,10 +7205,10 @@
       "13T13:30",
       "Kocaelispor",
       "Gençlerbirliği",
-      24,
+      27,
       15,
-      50,
-      29,
+      53,
+      27,
       [
         61,
         24,
@@ -7243,9 +7255,9 @@
       50,
       79,
       [
-        38,
+        37,
         24,
-        38
+        39
       ],
       "Dengeli maç. Fenerbahçe’de Asensio sakat ve teknik direktör Belözoğlu cezalı. Trabzonspor ligin en iyi savunması (8 gol yedi) ve son 5 maçını kazandı."
     ],
@@ -7307,6 +7319,14 @@
       27
     ],
     [
+      "Kocaelispor",
+      8,
+      3,
+      4,
+      6,
+      27
+    ],
+    [
       "Fenerbahçe",
       7,
       3,
@@ -7320,14 +7340,6 @@
       3,
       4,
       8,
-      24
-    ],
-    [
-      "Kocaelispor",
-      7,
-      3,
-      4,
-      5,
       24
     ],
     [
@@ -7358,8 +7370,8 @@
       "Gençlerbirliği",
       4,
       3,
-      7,
-      -10,
+      8,
+      -11,
       15
     ],
     [
@@ -7445,8 +7457,8 @@
           "Sakat (diz)"
         ]
       ],
-      "n": "Teknik direktör Emre Belözoğlu sarı kart cezasıyla Trabzonspor maçında kulübede olamayacak. Nathan Aké baldır kası sakatlığı yaşıyor, ancak haber 25 gün öncesine ait, güncel durumu doğrulayamadım. | Süper Lig: 14 maçta 7G 3B 4M, averaj +22, 24 puan (6. sıra).",
-      "s": "Sporkolik, Doğayıdınle (14. hafta), Mackolik, beIN SPORTS, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
+      "n": "Teknik direktör Emre Belözoğlu sarı kart cezasıyla Trabzonspor maçında kulübede olamayacak. Nathan Aké baldır kası sakatlığı yaşıyor, ancak haber 25 gün öncesine ait, güncel durumu doğrulayamadım. | Süper Lig: 14 maçta 7G 3B 4M, averaj +22, 24 puan (7. sıra).",
+      "s": "Sporkolik, Doğayıdınle (14. hafta), Mackolik, beIN SPORTS, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
     },
     "Trabzonspor": {
       "p": [
@@ -7464,7 +7476,7 @@
         ]
       ],
       "n": "Ligin en iyi savunması: 14 maçta 8 gol yedi. Salah’ın gol sayısı kaynaklarda 9 ve 10 diye farklı görünüyor. Sarı kart cezası riski olan oyuncular var, isimlerini doğrulayamadım. | Süper Lig: 14 maçta 11G 1B 2M, averaj +23, 34 puan (2. sıra).",
-      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
+      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
     },
     "Galatasaray": {
       "p": [
@@ -7482,7 +7494,7 @@
         ]
       ],
       "n": "Kart ve sakatlık bilgisi doğrulanamadı. | Süper Lig: 15 maçta 12G 2B 1M, averaj +18, 38 puan (1. sıra).",
-      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
+      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
     },
     "Beşiktaş": {
       "p": [
@@ -7506,7 +7518,7 @@
         ]
       ],
       "n": "Vlahović’in gol sayısı kaynaklarda 12 ve 13 diye farklı. Avrupa Ligi’nde Rashica da kadroda yok. | Süper Lig: 14 maçta 9G 2B 3M, averaj +17, 29 puan (4. sıra).",
-      "s": "Mackolik, Ajansspor, Sporkolik, Doğayıdınle, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
+      "s": "Mackolik, Ajansspor, Sporkolik, Doğayıdınle, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
     },
     "Manchester City": {
       "p": [
@@ -7611,7 +7623,7 @@
     },
     "Başakşehir": {
       "p": [],
-      "n": "Süper Lig güncel durum: 14 maçta 7G 3B 4M, averaj +8, 24 puan (7. sıra). 30 gol attı, 22 gol yedi. Son 5 maç: G-G-G-G-B.",
+      "n": "Süper Lig güncel durum: 14 maçta 7G 3B 4M, averaj +8, 24 puan (8. sıra). 30 gol attı, 22 gol yedi. Son 5 maç: G-G-G-G-B.",
       "s": "ESPN Public JSON (Süper Lig)"
     },
     "Kasımpaşa": {
@@ -7621,7 +7633,7 @@
     },
     "Kocaelispor": {
       "p": [],
-      "n": "Süper Lig güncel durum: 14 maçta 7G 3B 4M, averaj +5, 24 puan (8. sıra). 18 gol attı, 13 gol yedi. Son 5 maç: B-G-B-G-B.",
+      "n": "Süper Lig güncel durum: 15 maçta 8G 3B 4M, averaj +6, 27 puan (6. sıra). 20 gol attı, 14 gol yedi. Son 5 maç: B-G-B-G-B.",
       "s": "ESPN Public JSON (Süper Lig)"
     },
     "Çaykur Rizespor": {
@@ -7641,7 +7653,7 @@
     },
     "Gençlerbirliği": {
       "p": [],
-      "n": "Süper Lig güncel durum: 14 maçta 4G 3B 7M, averaj -10, 15 puan (12. sıra). 14 gol attı, 24 gol yedi. Son 5 maç: G-M-G-M-B.",
+      "n": "Süper Lig güncel durum: 15 maçta 4G 3B 8M, averaj -11, 15 puan (12. sıra). 15 gol attı, 26 gol yedi. Son 5 maç: G-M-G-M-B.",
       "s": "ESPN Public JSON (Süper Lig)"
     },
     "Erzurumspor FK": {
@@ -8533,7 +8545,12 @@
     "p1": "t",
     "a1": "t",
     "a2": "t",
-    "espn-nba-401910090": "t"
+    "espn-nba-401910090": "t",
+    "s5": "t",
+    "espn-nba-401910095": "t",
+    "m1": "m",
+    "m2": "m",
+    "m3": "t"
   },
   "PR": {
     "f1": [
@@ -8607,9 +8624,9 @@
       17
     ],
     "s8": [
-      38,
+      37,
       24,
-      38
+      39
     ],
     "s9": [
       9,
@@ -8683,8 +8700,8 @@
     ],
     "espn-epl-401878745": [
       66,
-      21,
-      13
+      22,
+      12
     ],
     "espn-epl-401878741": [
       25,
@@ -8692,9 +8709,9 @@
       41
     ],
     "espn-epl-401879208": [
-      28,
+      27,
       24,
-      48
+      49
     ],
     "espn-epl-401879207": [
       37,
@@ -8702,9 +8719,9 @@
       41
     ],
     "espn-epl-401879205": [
-      34,
+      35,
       31,
-      35
+      34
     ],
     "l1": [
       24,
@@ -8743,8 +8760,8 @@
     ],
     "espn-laliga-401882768": [
       61,
-      22,
-      17
+      23,
+      16
     ],
     "rm1": [
       85,
@@ -8787,8 +8804,8 @@
       57
     ],
     "espn-buli-401884706": [
-      27,
-      20,
+      26,
+      21,
       53
     ],
     "espn-buli-401884707": [
@@ -8798,8 +8815,8 @@
     ],
     "espn-buli-401884702": [
       33,
-      19,
-      48
+      20,
+      47
     ],
     "espn-nba-401937107": [
       22,
@@ -8937,9 +8954,9 @@
       16
     ],
     "espn-nba-401910103": [
-      43,
+      42,
       0,
-      57
+      58
     ],
     "espn-nba-401910104": [
       30,
@@ -8957,9 +8974,9 @@
       10
     ],
     "espn-nba-401910108": [
-      33,
+      32,
       0,
-      67
+      68
     ],
     "espn-nba-401910109": [
       86,
@@ -8967,24 +8984,24 @@
       14
     ],
     "espn-nba-401910110": [
-      74,
+      72,
       0,
-      26
+      28
     ],
     "espn-nba-401910111": [
-      77,
+      79,
       0,
-      23
+      21
     ],
     "espn-nba-401910112": [
-      41,
+      36,
       0,
-      59
+      64
     ],
     "espn-nba-401910113": [
-      23,
+      18,
       0,
-      77
+      82
     ],
     "espn-nba-401910114": [
       85,
@@ -8992,14 +9009,14 @@
       15
     ],
     "espn-nba-401910115": [
-      18,
+      17,
       0,
-      82
+      83
     ],
     "espn-nba-401910116": [
-      70,
+      64,
       0,
-      30
+      36
     ],
     "espn-ufc-401938150": [
       40,
@@ -9032,19 +9049,19 @@
       43
     ],
     "espn-nba-401910119": [
-      79,
+      81,
       0,
-      21
+      19
     ],
     "espn-nba-401910120": [
-      49,
+      46,
       0,
-      51
+      54
     ],
     "espn-nba-401910121": [
-      61,
+      67,
       0,
-      39
+      33
     ],
     "espn-nba-401910122": [
       41,
@@ -9057,19 +9074,19 @@
       69
     ],
     "espn-nba-401910124": [
-      53,
+      58,
       0,
-      47
+      42
     ],
     "espn-nba-401910125": [
-      70,
+      69,
       0,
-      30
+      31
     ],
     "espn-nba-401910126": [
-      26,
+      29,
       0,
-      74
+      71
     ],
     "espn-nba-401910127": [
       88,
@@ -9082,9 +9099,9 @@
       5
     ],
     "espn-nba-401910129": [
-      66,
+      69,
       0,
-      34
+      31
     ],
     "espn-uel-401915511": [
       37,
@@ -9292,19 +9309,19 @@
       41
     ],
     "espn-seriea-401874766": [
-      79,
-      12,
+      78,
+      13,
       9
     ],
     "espn-seriea-401874761": [
-      22,
+      23,
       24,
-      54
+      53
     ],
     "espn-seriea-401875028": [
-      29,
+      30,
       25,
-      46
+      45
     ],
     "espn-seriea-401875032": [
       57,
@@ -9348,13 +9365,13 @@
     ],
     "espn-ligue1-401876372": [
       28,
-      38,
-      34
+      37,
+      35
     ],
     "espn-ligue1-401876369": [
-      34,
+      35,
       22,
-      44
+      43
     ],
     "espn-ligue1-401876368": [
       40,
@@ -9371,8 +9388,8 @@
     "Samsunspor": "WLWLW",
     "Eyüpspor": "LLLDL",
     "Galatasaray": "WDWDW",
-    "Kocaelispor": "DWDWD",
-    "Gençlerbirliği": "WLWLD",
+    "Kocaelispor": "WDWDW",
+    "Gençlerbirliği": "LWLDL",
     "Çaykur Rizespor": "DWWWL",
     "Başakşehir": "WWWWD",
     "Göztepe": "WLWLD",
@@ -9412,8 +9429,8 @@
       16
     ],
     "Kocaelispor": [
-      18,
-      13
+      20,
+      14
     ],
     "Çaykur Rizespor": [
       20,
@@ -9428,8 +9445,8 @@
       33
     ],
     "Gençlerbirliği": [
-      14,
-      24
+      15,
+      26
     ],
     "Erzurumspor FK": [
       12,
@@ -9544,7 +9561,7 @@
     "k4": "Lakers evinde favoriydi ama 1 sayı farkla kaybetti (119–120). Bir sonraki kuponda NBA bahsi sayısını azaltacağım."
   },
   "meta": {
-    "updatedAt": "2026-12-13T02:52:00.817Z",
+    "updatedAt": "2026-12-13T14:01:36.354Z",
     "source": "ESPN Public JSON"
   },
   "STANDINGS": {
@@ -9592,6 +9609,14 @@
           27
         ],
         [
+          "Kocaelispor",
+          8,
+          3,
+          4,
+          6,
+          27
+        ],
+        [
           "Fenerbahçe",
           7,
           3,
@@ -9605,14 +9630,6 @@
           3,
           4,
           8,
-          24
-        ],
-        [
-          "Kocaelispor",
-          7,
-          3,
-          4,
-          5,
           24
         ],
         [
@@ -9643,8 +9660,8 @@
           "Gençlerbirliği",
           4,
           3,
-          7,
-          -10,
+          8,
+          -11,
           15
         ],
         [
@@ -11060,19 +11077,11 @@
       "rows": [
         [
           "Lazio",
-          11,
+          12,
           3,
           0,
-          20,
-          36
-        ],
-        [
-          "Roma",
-          10,
-          3,
-          1,
-          28,
-          33
+          21,
+          39
         ],
         [
           "Inter",
@@ -11088,6 +11097,14 @@
           3,
           1,
           16,
+          33
+        ],
+        [
+          "Roma",
+          10,
+          3,
+          2,
+          27,
           33
         ],
         [
@@ -11454,6 +11471,26 @@
     "t2": {
       "res": "t",
       "at": "2026-12-13T02:52:00.527Z"
+    },
+    "s5": {
+      "res": "t",
+      "at": "2026-12-13T14:01:36.353Z"
+    },
+    "espn-nba-401910095": {
+      "res": "t",
+      "at": "2026-12-13T14:01:36.354Z"
+    },
+    "m1": {
+      "res": "m",
+      "at": "2026-12-13T14:01:36.354Z"
+    },
+    "m2": {
+      "res": "m",
+      "at": "2026-12-13T14:01:36.354Z"
+    },
+    "m3": {
+      "res": "t",
+      "at": "2026-12-13T14:01:36.354Z"
     }
   }
 }
