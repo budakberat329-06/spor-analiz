@@ -580,10 +580,11 @@
             ]
           ],
           "fm": [
-            "LLLLD",
-            "WWDWD"
+            "LLLDL",
+            "WDWDW"
           ],
-          "fnote": "Eyüpspor 14 maçta 1G 1B 12M (4 puan, 18. sıra). Galatasaray 14 maçta 11G 2B 1M (35 puan, 1. sıra)."
+          "fnote": "Eyüpspor 14 maçta 1G 1B 12M (4 puan, 18. sıra). Galatasaray 14 maçta 11G 2B 1M (35 puan, 1. sıra).",
+          "fin": "0–4"
         },
         {
           "id": "s5",
@@ -760,9 +761,9 @@
             }
           ],
           "pr": [
-            37,
+            38,
             24,
-            39
+            38
           ],
           "v": "Dengeli maç. Fenerbahçe’de Asensio sakat ve teknik direktör Belözoğlu cezalı. Trabzonspor ligin en iyi savunması (8 gol yedi) ve son 5 maçını kazandı.",
           "c": 1,
@@ -937,7 +938,8 @@
               "22 puan",
               "Chelsea"
             ]
-          ]
+          ],
+          "fin": "3–3"
         },
         {
           "id": "d1",
@@ -1002,7 +1004,8 @@
               "45 puan",
               "Barcelona"
             ]
-          ]
+          ],
+          "fin": "0–6"
         },
         {
           "id": "a2",
@@ -1034,7 +1037,8 @@
               "20 puan",
               "Racing Santander"
             ]
-          ]
+          ],
+          "fin": "1–1"
         },
         {
           "id": "rm1",
@@ -1441,7 +1445,8 @@
               "3.5 alt",
               "Düşük"
             ]
-          ]
+          ],
+          "fin": "0–2"
         },
         {
           "id": "espn-epl-401878744",
@@ -1486,7 +1491,8 @@
               "Karşılıklı gol var",
               "Düşük"
             ]
-          ]
+          ],
+          "fin": "0–3"
         },
         {
           "id": "espn-epl-401878743",
@@ -1527,7 +1533,8 @@
               "3.5 alt",
               "Düşük"
             ]
-          ]
+          ],
+          "fin": "0–0"
         },
         {
           "id": "espn-epl-401878745",
@@ -1855,7 +1862,8 @@
               "Karşılıklı gol var",
               "Düşük"
             ]
-          ]
+          ],
+          "fin": "2–0"
         },
         {
           "id": "espn-laliga-401882776",
@@ -1864,8 +1872,8 @@
           "h": "Atlético Madrid",
           "a": "Valencia",
           "pr": [
-            72,
-            17,
+            71,
+            18,
             11
           ],
           "v": "Atlético Madrid evinde favori. Beklenen gol: 2.31 – 0.77.",
@@ -2276,7 +2284,8 @@
               "2.5 üst",
               "Orta"
             ]
-          ]
+          ],
+          "fin": "2–2"
         },
         {
           "id": "espn-buli-401884706",
@@ -2335,8 +2344,8 @@
           "a": "Bayern Münih",
           "pr": [
             13,
-            14,
-            73
+            15,
+            72
           ],
           "v": "Bayern Münih deplasmanda favori. Beklenen gol: 0.89 – 3.20.",
           "c": 3,
@@ -2531,6 +2540,24 @@
           "p": "Pistons kazanır",
           "why": "Detroit Pistons sayı farkı ve galibiyet oranıyla önde (%65)",
           "c": 2
+        },
+        {
+          "id": "espn-nba-401910128",
+          "p": "Rockets kazanır",
+          "why": "Houston Rockets sayı farkı ve galibiyet oranıyla önde (%95)",
+          "c": 3
+        },
+        {
+          "id": "espn-nba-401910127",
+          "p": "Thunder kazanır",
+          "why": "Oklahoma City Thunder sayı farkı ve galibiyet oranıyla önde (%88)",
+          "c": 3
+        },
+        {
+          "id": "espn-nba-401910105",
+          "p": "Pistons kazanır",
+          "why": "Detroit Pistons sayı farkı ve galibiyet oranıyla önde (%82)",
+          "c": 3
         }
       ],
       "ms": [
@@ -3061,7 +3088,8 @@
               "Grizzlies kazanır",
               "Yüksek"
             ]
-          ]
+          ],
+          "fin": "136–103"
         },
         {
           "id": "espn-nba-401910091",
@@ -3070,9 +3098,9 @@
           "h": "Washington Wizards",
           "a": "Charlotte Hornets",
           "pr": [
-            62,
+            68,
             0,
-            38
+            32
           ],
           "bn": [
             [
@@ -3272,9 +3300,9 @@
           "h": "Brooklyn Nets",
           "a": "Boston Celtics",
           "pr": [
-            19,
+            21,
             0,
-            81
+            79
           ],
           "bn": [
             [
@@ -3303,9 +3331,9 @@
           "h": "Oklahoma City Thunder",
           "a": "Toronto Raptors",
           "pr": [
-            58,
+            60,
             0,
-            42
+            40
           ],
           "bn": [
             [
@@ -3334,9 +3362,9 @@
           "h": "Indiana Pacers",
           "a": "Detroit Pistons",
           "pr": [
-            35,
+            41,
             0,
-            65
+            59
           ],
           "bn": [
             [
@@ -3365,9 +3393,9 @@
           "h": "Chicago Bulls",
           "a": "Houston Rockets",
           "pr": [
-            15,
+            17,
             0,
-            85
+            83
           ],
           "bn": [
             [
@@ -3396,9 +3424,9 @@
           "h": "San Antonio Spurs",
           "a": "LA Clippers",
           "pr": [
-            92,
+            84,
             0,
-            8
+            16
           ],
           "bn": [
             [
@@ -3427,9 +3455,9 @@
           "h": "Sacramento Kings",
           "a": "New Orleans Pelicans",
           "pr": [
-            44,
+            42,
             0,
-            56
+            58
           ],
           "bn": [
             [
@@ -3511,7 +3539,7 @@
         {
           "id": "espn-nba-401910107",
           "lig": "NBA",
-          "d": "2026-12-15T03:30:00+03:00",
+          "d": "2026-12-17T03:00:00+03:00",
           "h": "Boston Celtics",
           "a": "Washington Wizards",
           "pr": [
@@ -3577,9 +3605,9 @@
           "h": "Dallas Mavericks",
           "a": "Milwaukee Bucks",
           "pr": [
-            84,
+            86,
             0,
-            16
+            14
           ],
           "bn": [
             [
@@ -3608,9 +3636,9 @@
           "h": "Memphis Grizzlies",
           "a": "Golden State Warriors",
           "pr": [
-            70,
+            74,
             0,
-            30
+            26
           ],
           "bn": [
             [
@@ -3814,6 +3842,363 @@
           "bf": [
             [
               "Blazers kazanır",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-nba-401910118",
+          "lig": "NBA",
+          "d": "2026-12-17T03:00:00+03:00",
+          "h": "Charlotte Hornets",
+          "a": "LA Clippers",
+          "pr": [
+            51,
+            0,
+            49
+          ],
+          "bn": [
+            [
+              "%51",
+              "Hornets · ESPN/Model"
+            ],
+            [
+              "%49",
+              "Clippers"
+            ]
+          ],
+          "fnote": "Charlotte Hornets (5-17, ort. 102.7 sayı) — LA Clippers (5-18, ort. 109.5 sayı).",
+          "v": "Çekişmeli NBA eşleşmesi, Charlotte Hornets hafif önde (%51).",
+          "c": 1,
+          "bf": []
+        },
+        {
+          "id": "espn-nba-401910119",
+          "lig": "NBA",
+          "d": "2026-12-17T03:00:00+03:00",
+          "h": "Detroit Pistons",
+          "a": "Phoenix Suns",
+          "pr": [
+            79,
+            0,
+            21
+          ],
+          "bn": [
+            [
+              "%79",
+              "Pistons · ESPN/Model"
+            ],
+            [
+              "%21",
+              "Suns"
+            ]
+          ],
+          "fnote": "Detroit Pistons (15-8, ort. 111.0 sayı) — Phoenix Suns (10-13, ort. 111.9 sayı).",
+          "v": "Detroit Pistons belirgin favori (%79).",
+          "c": 3,
+          "bf": [
+            [
+              "Pistons kazanır",
+              "Yüksek"
+            ]
+          ]
+        },
+        {
+          "id": "espn-nba-401910120",
+          "lig": "NBA",
+          "d": "2026-12-17T03:00:00+03:00",
+          "h": "Indiana Pacers",
+          "a": "Golden State Warriors",
+          "pr": [
+            49,
+            0,
+            51
+          ],
+          "bn": [
+            [
+              "%49",
+              "Pacers · ESPN/Model"
+            ],
+            [
+              "%51",
+              "Warriors"
+            ]
+          ],
+          "fnote": "Indiana Pacers (9-15, ort. 113.0 sayı) — Golden State Warriors (13-10, ort. 112.7 sayı).",
+          "v": "Çekişmeli NBA eşleşmesi, Golden State Warriors hafif önde (%51).",
+          "c": 1,
+          "bf": []
+        },
+        {
+          "id": "espn-nba-401910121",
+          "lig": "NBA",
+          "d": "2026-12-17T03:00:00+03:00",
+          "h": "Orlando Magic",
+          "a": "Cleveland Cavaliers",
+          "pr": [
+            61,
+            0,
+            39
+          ],
+          "bn": [
+            [
+              "%61",
+              "Magic · ESPN/Model"
+            ],
+            [
+              "%39",
+              "Cavaliers"
+            ]
+          ],
+          "fnote": "Orlando Magic (11-11, ort. 107.9 sayı) — Cleveland Cavaliers (10-14, ort. 115.3 sayı).",
+          "v": "Çekişmeli NBA eşleşmesi, Orlando Magic hafif önde (%61).",
+          "c": 2,
+          "bf": [
+            [
+              "Magic kazanır",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-nba-401910122",
+          "lig": "NBA",
+          "d": "2026-12-17T03:30:00+03:00",
+          "h": "Brooklyn Nets",
+          "a": "Dallas Mavericks",
+          "pr": [
+            41,
+            0,
+            59
+          ],
+          "bn": [
+            [
+              "%41",
+              "Nets · ESPN/Model"
+            ],
+            [
+              "%59",
+              "Mavericks"
+            ]
+          ],
+          "fnote": "Brooklyn Nets (8-15, ort. 111.3 sayı) — Dallas Mavericks (13-10, ort. 112.7 sayı).",
+          "v": "Çekişmeli NBA eşleşmesi, Dallas Mavericks hafif önde (%59).",
+          "c": 1,
+          "bf": [
+            [
+              "Mavericks kazanır",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-nba-401910123",
+          "lig": "NBA",
+          "d": "2026-12-17T03:30:00+03:00",
+          "h": "Toronto Raptors",
+          "a": "San Antonio Spurs",
+          "pr": [
+            31,
+            0,
+            69
+          ],
+          "bn": [
+            [
+              "%31",
+              "Raptors · ESPN/Model"
+            ],
+            [
+              "%69",
+              "Spurs"
+            ]
+          ],
+          "fnote": "Toronto Raptors (10-13, ort. 113.4 sayı) — San Antonio Spurs (20-5, ort. 117.4 sayı).",
+          "v": "San Antonio Spurs belirgin favori (%69).",
+          "c": 2,
+          "bf": [
+            [
+              "Spurs kazanır",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-nba-401910124",
+          "lig": "NBA",
+          "d": "2026-12-17T04:00:00+03:00",
+          "h": "Chicago Bulls",
+          "a": "Utah Jazz",
+          "pr": [
+            53,
+            0,
+            47
+          ],
+          "bn": [
+            [
+              "%53",
+              "Bulls · ESPN/Model"
+            ],
+            [
+              "%47",
+              "Jazz"
+            ]
+          ],
+          "fnote": "Chicago Bulls (9-14, ort. 114.2 sayı) — Utah Jazz (7-18, ort. 109.9 sayı).",
+          "v": "Çekişmeli NBA eşleşmesi, Chicago Bulls hafif önde (%53).",
+          "c": 1,
+          "bf": []
+        },
+        {
+          "id": "espn-nba-401910125",
+          "lig": "NBA",
+          "d": "2026-12-17T04:00:00+03:00",
+          "h": "Memphis Grizzlies",
+          "a": "Miami Heat",
+          "pr": [
+            70,
+            0,
+            30
+          ],
+          "bn": [
+            [
+              "%70",
+              "Grizzlies · ESPN/Model"
+            ],
+            [
+              "%30",
+              "Heat"
+            ]
+          ],
+          "fnote": "Memphis Grizzlies (17-9, ort. 115.6 sayı) — Miami Heat (15-8, ort. 119.4 sayı).",
+          "v": "Memphis Grizzlies belirgin favori (%70).",
+          "c": 2,
+          "bf": [
+            [
+              "Grizzlies kazanır",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-nba-401910126",
+          "lig": "NBA",
+          "d": "2026-12-17T04:00:00+03:00",
+          "h": "New Orleans Pelicans",
+          "a": "New York Knicks",
+          "pr": [
+            26,
+            0,
+            74
+          ],
+          "bn": [
+            [
+              "%26",
+              "Pelicans · ESPN/Model"
+            ],
+            [
+              "%74",
+              "Knicks"
+            ]
+          ],
+          "fnote": "New Orleans Pelicans (7-18, ort. 114.4 sayı) — New York Knicks (13-11, ort. 109.7 sayı).",
+          "v": "New York Knicks belirgin favori (%74).",
+          "c": 3,
+          "bf": [
+            [
+              "Knicks kazanır",
+              "Yüksek"
+            ]
+          ]
+        },
+        {
+          "id": "espn-nba-401910127",
+          "lig": "NBA",
+          "d": "2026-12-17T04:00:00+03:00",
+          "h": "Oklahoma City Thunder",
+          "a": "Sacramento Kings",
+          "pr": [
+            88,
+            0,
+            12
+          ],
+          "bn": [
+            [
+              "%88",
+              "Thunder · ESPN/Model"
+            ],
+            [
+              "%12",
+              "Kings"
+            ]
+          ],
+          "fnote": "Oklahoma City Thunder (12-12, ort. 113.1 sayı) — Sacramento Kings (3-20, ort. 106.1 sayı).",
+          "v": "Oklahoma City Thunder belirgin favori (%88).",
+          "c": 3,
+          "bf": [
+            [
+              "Thunder kazanır",
+              "Yüksek"
+            ]
+          ]
+        },
+        {
+          "id": "espn-nba-401910128",
+          "lig": "NBA",
+          "d": "2026-12-17T04:30:00+03:00",
+          "h": "Houston Rockets",
+          "a": "Milwaukee Bucks",
+          "pr": [
+            95,
+            0,
+            5
+          ],
+          "bn": [
+            [
+              "%95",
+              "Rockets · ESPN/Model"
+            ],
+            [
+              "%5",
+              "Bucks"
+            ]
+          ],
+          "fnote": "Houston Rockets (19-5, ort. 118.8 sayı) — Milwaukee Bucks (5-21, ort. 110.2 sayı).",
+          "v": "Houston Rockets belirgin favori (%95).",
+          "c": 3,
+          "bf": [
+            [
+              "Rockets kazanır",
+              "Yüksek"
+            ]
+          ]
+        },
+        {
+          "id": "espn-nba-401910129",
+          "lig": "NBA",
+          "d": "2026-12-17T05:30:00+03:00",
+          "h": "Minnesota Timberwolves",
+          "a": "Los Angeles Lakers",
+          "pr": [
+            66,
+            0,
+            34
+          ],
+          "bn": [
+            [
+              "%66",
+              "Timberwolves · ESPN/Model"
+            ],
+            [
+              "%34",
+              "Lakers"
+            ]
+          ],
+          "fnote": "Minnesota Timberwolves (18-7, ort. 115.2 sayı) — Los Angeles Lakers (18-6, ort. 117.4 sayı).",
+          "v": "Minnesota Timberwolves belirgin favori (%66).",
+          "c": 2,
+          "bf": [
+            [
+              "Timberwolves kazanır",
               "Orta"
             ]
           ]
@@ -4229,9 +4614,9 @@
       "Eyüpspor",
       "Galatasaray",
       4,
-      35,
+      38,
       7,
-      79,
+      80,
       [
         4,
         8,
@@ -4293,9 +4678,9 @@
       50,
       79,
       [
-        37,
+        38,
         24,
-        39
+        38
       ],
       "Dengeli maç. Fenerbahçe’de Asensio sakat ve teknik direktör Belözoğlu cezalı. Trabzonspor ligin en iyi savunması (8 gol yedi) ve son 5 maçını kazandı."
     ],
@@ -4318,11 +4703,11 @@
   "ST": [
     [
       "Galatasaray",
-      11,
+      12,
       2,
       1,
-      14,
-      35
+      18,
+      38
     ],
     [
       "Trabzonspor",
@@ -4456,8 +4841,8 @@
       "Eyüpspor",
       1,
       1,
-      12,
-      -32,
+      13,
+      -36,
       4
     ]
   ],
@@ -4496,7 +4881,7 @@
         ]
       ],
       "n": "Teknik direktör Emre Belözoğlu sarı kart cezasıyla Trabzonspor maçında kulübede olamayacak. Nathan Aké baldır kası sakatlığı yaşıyor, ancak haber 25 gün öncesine ait, güncel durumu doğrulayamadım. | Süper Lig: 14 maçta 7G 3B 4M, averaj +22, 24 puan (6. sıra).",
-      "s": "Sporkolik, Doğayıdınle (14. hafta), Mackolik, beIN SPORTS, ESPN, ESPN, ESPN, ESPN, ESPN"
+      "s": "Sporkolik, Doğayıdınle (14. hafta), Mackolik, beIN SPORTS, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
     },
     "Trabzonspor": {
       "p": [
@@ -4514,7 +4899,7 @@
         ]
       ],
       "n": "Ligin en iyi savunması: 14 maçta 8 gol yedi. Salah’ın gol sayısı kaynaklarda 9 ve 10 diye farklı görünüyor. Sarı kart cezası riski olan oyuncular var, isimlerini doğrulayamadım. | Süper Lig: 14 maçta 11G 1B 2M, averaj +23, 34 puan (2. sıra).",
-      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN, ESPN"
+      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
     },
     "Galatasaray": {
       "p": [
@@ -4531,8 +4916,8 @@
           ""
         ]
       ],
-      "n": "Kart ve sakatlık bilgisi doğrulanamadı. | Süper Lig: 14 maçta 11G 2B 1M, averaj +14, 35 puan (1. sıra).",
-      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN, ESPN"
+      "n": "Kart ve sakatlık bilgisi doğrulanamadı. | Süper Lig: 15 maçta 12G 2B 1M, averaj +18, 38 puan (1. sıra).",
+      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
     },
     "Beşiktaş": {
       "p": [
@@ -4556,7 +4941,7 @@
         ]
       ],
       "n": "Vlahović’in gol sayısı kaynaklarda 12 ve 13 diye farklı. Avrupa Ligi’nde Rashica da kadroda yok. | Süper Lig: 14 maçta 9G 2B 3M, averaj +17, 29 puan (4. sıra).",
-      "s": "Mackolik, Ajansspor, Sporkolik, Doğayıdınle, ESPN, ESPN, ESPN, ESPN, ESPN"
+      "s": "Mackolik, Ajansspor, Sporkolik, Doğayıdınle, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
     },
     "Manchester City": {
       "p": [
@@ -4666,7 +5051,7 @@
     },
     "Kasımpaşa": {
       "p": [],
-      "n": "Süper Lig güncel durum: 15 maçta 7G 6B 2M, averaj +7, 27 puan (5. sıra). 23 gol attı, 16 gol yedi. Son 5 maç: B-G-G-M-B.",
+      "n": "Süper Lig güncel durum: 15 maçta 7G 6B 2M, averaj +7, 27 puan (5. sıra). 23 gol attı, 16 gol yedi. Son 5 maç: G-G-M-B-G.",
       "s": "ESPN Public JSON (Süper Lig)"
     },
     "Kocaelispor": {
@@ -4696,7 +5081,7 @@
     },
     "Erzurumspor FK": {
       "p": [],
-      "n": "Süper Lig güncel durum: 15 maçta 4G 3B 8M, averaj -12, 15 puan (13. sıra). 12 gol attı, 24 gol yedi. Son 5 maç: M-M-M-M-B.",
+      "n": "Süper Lig güncel durum: 15 maçta 4G 3B 8M, averaj -12, 15 puan (13. sıra). 12 gol attı, 24 gol yedi. Son 5 maç: M-M-M-B-M.",
       "s": "ESPN Public JSON (Süper Lig)"
     },
     "Konyaspor": {
@@ -4706,12 +5091,12 @@
     },
     "Alanyaspor": {
       "p": [],
-      "n": "Süper Lig güncel durum: 15 maçta 3G 4B 8M, averaj -12, 13 puan (15. sıra). 13 gol attı, 25 gol yedi. Son 5 maç: M-M-M-M-B.",
+      "n": "Süper Lig güncel durum: 15 maçta 3G 4B 8M, averaj -12, 13 puan (15. sıra). 13 gol attı, 25 gol yedi. Son 5 maç: M-M-M-B-M.",
       "s": "ESPN Public JSON (Süper Lig)"
     },
     "Samsunspor": {
       "p": [],
-      "n": "Süper Lig güncel durum: 15 maçta 4G 1B 10M, averaj -17, 13 puan (16. sıra). 19 gol attı, 36 gol yedi. Son 5 maç: M-G-M-G-M.",
+      "n": "Süper Lig güncel durum: 15 maçta 4G 1B 10M, averaj -17, 13 puan (16. sıra). 19 gol attı, 36 gol yedi. Son 5 maç: G-M-G-M-G.",
       "s": "ESPN Public JSON (Süper Lig)"
     },
     "Gaziantep FK": {
@@ -4721,7 +5106,7 @@
     },
     "Eyüpspor": {
       "p": [],
-      "n": "Süper Lig güncel durum: 14 maçta 1G 1B 12M, averaj -32, 4 puan (18. sıra). 4 gol attı, 36 gol yedi. Son 5 maç: M-M-M-M-B.",
+      "n": "Süper Lig güncel durum: 15 maçta 1G 1B 13M, averaj -36, 4 puan (18. sıra). 4 gol attı, 40 gol yedi. Son 5 maç: M-M-M-M-B.",
       "s": "ESPN Public JSON (Süper Lig)"
     },
     "LASK": {
@@ -5143,7 +5528,12 @@
     "k4": "m",
     "s2": "t",
     "d1": "t",
-    "k5": "t"
+    "k5": "t",
+    "s4": "t",
+    "p1": "t",
+    "a1": "t",
+    "a2": "t",
+    "espn-nba-401910090": "t"
   },
   "PR": {
     "f1": [
@@ -5217,9 +5607,9 @@
       17
     ],
     "s8": [
-      37,
+      38,
       24,
-      39
+      38
     ],
     "s9": [
       9,
@@ -5342,8 +5732,8 @@
       16
     ],
     "espn-laliga-401882776": [
-      72,
-      17,
+      71,
+      18,
       11
     ],
     "espn-laliga-401882774": [
@@ -5403,8 +5793,8 @@
     ],
     "espn-buli-401884707": [
       13,
-      14,
-      73
+      15,
+      72
     ],
     "espn-buli-401884702": [
       33,
@@ -5487,9 +5877,9 @@
       15
     ],
     "espn-nba-401910091": [
-      62,
+      68,
       0,
-      38
+      32
     ],
     "espn-nba-401910092": [
       51,
@@ -5522,34 +5912,34 @@
       43
     ],
     "espn-nba-401910098": [
-      19,
+      21,
       0,
-      81
+      79
     ],
     "espn-nba-401910099": [
-      58,
+      60,
       0,
-      42
+      40
     ],
     "espn-nba-401910100": [
-      35,
+      41,
       0,
-      65
+      59
     ],
     "espn-nba-401910101": [
-      15,
+      17,
       0,
-      85
+      83
     ],
     "espn-nba-401910102": [
-      92,
+      84,
       0,
-      8
+      16
     ],
     "espn-nba-401910103": [
-      44,
+      42,
       0,
-      56
+      58
     ],
     "espn-nba-401910104": [
       25,
@@ -5572,14 +5962,14 @@
       67
     ],
     "espn-nba-401910109": [
-      84,
+      86,
       0,
-      16
+      14
     ],
     "espn-nba-401910110": [
-      70,
+      74,
       0,
-      30
+      26
     ],
     "espn-nba-401910111": [
       77,
@@ -5635,6 +6025,66 @@
       57,
       0,
       43
+    ],
+    "espn-nba-401910118": [
+      51,
+      0,
+      49
+    ],
+    "espn-nba-401910119": [
+      79,
+      0,
+      21
+    ],
+    "espn-nba-401910120": [
+      49,
+      0,
+      51
+    ],
+    "espn-nba-401910121": [
+      61,
+      0,
+      39
+    ],
+    "espn-nba-401910122": [
+      41,
+      0,
+      59
+    ],
+    "espn-nba-401910123": [
+      31,
+      0,
+      69
+    ],
+    "espn-nba-401910124": [
+      53,
+      0,
+      47
+    ],
+    "espn-nba-401910125": [
+      70,
+      0,
+      30
+    ],
+    "espn-nba-401910126": [
+      26,
+      0,
+      74
+    ],
+    "espn-nba-401910127": [
+      88,
+      0,
+      12
+    ],
+    "espn-nba-401910128": [
+      95,
+      0,
+      5
+    ],
+    "espn-nba-401910129": [
+      66,
+      0,
+      34
     ]
   },
   "FMT": {
@@ -5644,8 +6094,8 @@
     "Kasımpaşa": "WWLDW",
     "Alanyaspor": "LLLDL",
     "Samsunspor": "WLWLW",
-    "Eyüpspor": "LLLLD",
-    "Galatasaray": "WWDWD",
+    "Eyüpspor": "LLLDL",
+    "Galatasaray": "WDWDW",
     "Kocaelispor": "DWDWD",
     "Gençlerbirliği": "WLWLD",
     "Çaykur Rizespor": "DWWWL",
@@ -5659,7 +6109,7 @@
   },
   "GFA": {
     "Galatasaray": [
-      33,
+      37,
       19
     ],
     "Trabzonspor": [
@@ -5728,7 +6178,7 @@
     ],
     "Eyüpspor": [
       4,
-      36
+      40
     ]
   },
   "PP": {
@@ -5799,7 +6249,9 @@
     "espn-nba-401910113": 77,
     "espn-nba-401910091": 62,
     "espn-nba-401910097": 58,
-    "espn-nba-401910099": 58
+    "espn-nba-401910099": 58,
+    "espn-nba-401910128": 95,
+    "espn-nba-401910127": 88
   },
   "NOTE": {
     "f1": "Fenerbahçe’yi %65 favori gördüm ama LASK evinde iki gol atıp 2-2 kaldı. Fenerbahçe’nin bir önceki lig maçı da 2-2 bitmişti. Sıralama ve forma baktım, takımın deplasmandaki savunma açıklarını hafife aldım. Aynı maçta 1.5 üst fikri tutardı, sadece sonuç bahsi tutmadı.",
@@ -5809,7 +6261,7 @@
     "k4": "Lakers evinde favoriydi ama 1 sayı farkla kaybetti (119–120). Bir sonraki kuponda NBA bahsi sayısını azaltacağım."
   },
   "meta": {
-    "updatedAt": "2026-12-12T16:29:20.563Z",
+    "updatedAt": "2026-12-13T01:07:26.711Z",
     "source": "ESPN Public JSON"
   }
 }
