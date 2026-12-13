@@ -134,6 +134,54 @@
           "p": "Çifte şans 1-X",
           "why": "Espanyol iç saha avantajı, yenilmeme ihtimali %76",
           "c": 2
+        },
+        {
+          "id": "espn-uecl-401915627",
+          "p": "Monaco MS 1",
+          "why": "Monaco evinde gol ortalaması ve formda belirgin önde (%91)",
+          "c": 3
+        },
+        {
+          "id": "espn-uecl-401915729",
+          "p": "FC Nordsjælland MS 1",
+          "why": "FC Nordsjælland evinde gol ortalaması ve formda belirgin önde (%90)",
+          "c": 3
+        },
+        {
+          "id": "espn-uecl-401915731",
+          "p": "Ajax Amsterdam MS 1",
+          "why": "Ajax Amsterdam evinde gol ortalaması ve formda belirgin önde (%85)",
+          "c": 3
+        },
+        {
+          "id": "espn-uecl-401915624",
+          "p": "FC Twente MS 1",
+          "why": "FC Twente evinde gol ortalaması ve formda belirgin önde (%82)",
+          "c": 3
+        },
+        {
+          "id": "espn-uecl-401915620",
+          "p": "SC Freiburg MS 2",
+          "why": "SC Freiburg deplasmanda form ve gol istatistiğiyle net favori (%82)",
+          "c": 3
+        },
+        {
+          "id": "espn-uecl-401915623",
+          "p": "Çifte şans 1-X",
+          "why": "Borac Banja Luka iç saha avantajı, yenilmeme ihtimali %81",
+          "c": 3
+        },
+        {
+          "id": "espn-seriea-401875032",
+          "p": "Çifte şans 1-X",
+          "why": "Atalanta iç saha avantajı, yenilmeme ihtimali %78",
+          "c": 2
+        },
+        {
+          "id": "espn-seriea-401874783",
+          "p": "Juventus MS 1",
+          "why": "Juventus evinde gol ortalaması ve formda belirgin önde (%71)",
+          "c": 2
         }
       ],
       "ms": [
@@ -2429,6 +2477,2521 @@
               "Orta"
             ]
           ]
+        },
+        {
+          "id": "espn-uel-401915511",
+          "lig": "UEFA Avrupa Ligi",
+          "d": "2026-12-10T20:45:00+03:00",
+          "h": "Anderlecht",
+          "a": "TSG Hoffenheim",
+          "pr": [
+            37,
+            22,
+            41
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: TSG Hoffenheim (%41).",
+          "c": 1,
+          "fin": "1–4",
+          "bn": [
+            [
+              "9 puan",
+              "Anderlecht"
+            ],
+            [
+              "10 puan",
+              "TSG Hoffenheim"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Anderlecht galibiyet",
+              "p": 50
+            },
+            {
+              "l": "TSG Hoffenheim galibiyet",
+              "p": 50
+            }
+          ],
+          "fnote": "Anderlecht 6 maçta 3G 0B 3M (9 puan, 15. sıra). TSG Hoffenheim 6 maçta 3G 1B 2M (10 puan, 10. sıra).",
+          "bf": [
+            [
+              "Karşılıklı gol var",
+              "Orta"
+            ],
+            [
+              "2.5 üst",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-uel-401915500",
+          "lig": "UEFA Avrupa Ligi",
+          "d": "2026-12-10T20:45:00+03:00",
+          "h": "Ararat-Armenia",
+          "a": "NEC Nijmegen",
+          "pr": [
+            11,
+            12,
+            77
+          ],
+          "v": "NEC Nijmegen deplasmanda favori. Beklenen gol: 1.34 – 3.50.",
+          "c": 3,
+          "fin": "2–3",
+          "bn": [
+            [
+              "0 puan",
+              "Ararat-Armenia"
+            ],
+            [
+              "13 puan",
+              "NEC Nijmegen"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Ararat-Armenia galibiyet",
+              "p": 0
+            },
+            {
+              "l": "NEC Nijmegen galibiyet",
+              "p": 67
+            }
+          ],
+          "fnote": "Ararat-Armenia 6 maçta 0G 0B 6M (0 puan, 36. sıra). NEC Nijmegen 6 maçta 4G 1B 1M (13 puan, 6. sıra).",
+          "bf": [
+            [
+              "NEC Nijmegen MS 2",
+              "Yüksek"
+            ],
+            [
+              "X-2 (NEC Nijmegen kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "Karşılıklı gol var",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-uel-401915494",
+          "lig": "UEFA Avrupa Ligi",
+          "d": "2026-12-10T20:45:00+03:00",
+          "h": "AZ Alkmaar",
+          "a": "SK Sturm Graz",
+          "pr": [
+            85,
+            11,
+            4
+          ],
+          "v": "AZ Alkmaar evinde favori. Beklenen gol: 2.64 – 0.40.",
+          "c": 3,
+          "fin": "1–0",
+          "bn": [
+            [
+              "12 puan",
+              "AZ Alkmaar"
+            ],
+            [
+              "4 puan",
+              "SK Sturm Graz"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "AZ Alkmaar galibiyet",
+              "p": 67
+            },
+            {
+              "l": "SK Sturm Graz galibiyet",
+              "p": 17
+            }
+          ],
+          "fnote": "AZ Alkmaar 6 maçta 4G 0B 2M (12 puan, 8. sıra). SK Sturm Graz 6 maçta 1G 1B 4M (4 puan, 33. sıra).",
+          "bf": [
+            [
+              "AZ Alkmaar MS 1",
+              "Yüksek"
+            ],
+            [
+              "1X (AZ Alkmaar kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "2.5 üst",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-uel-401915499",
+          "lig": "UEFA Avrupa Ligi",
+          "d": "2026-12-10T20:45:00+03:00",
+          "h": "Hapoel Be'er",
+          "a": "Juventus",
+          "pr": [
+            2,
+            6,
+            92
+          ],
+          "v": "Juventus deplasmanda favori. Beklenen gol: 0.43 – 3.50.",
+          "c": 3,
+          "fin": "1–5",
+          "bn": [
+            [
+              "1 puan",
+              "Hapoel Be'er"
+            ],
+            [
+              "16 puan",
+              "Juventus"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Hapoel Be'er galibiyet",
+              "p": 0
+            },
+            {
+              "l": "Juventus galibiyet",
+              "p": 83
+            }
+          ],
+          "fnote": "Hapoel Be'er 6 maçta 0G 1B 5M (1 puan, 35. sıra). Juventus 6 maçta 5G 1B 0M (16 puan, 1. sıra).",
+          "bf": [
+            [
+              "Juventus MS 2",
+              "Yüksek"
+            ],
+            [
+              "X-2 (Juventus kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "2.5 üst",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-uel-401915496",
+          "lig": "UEFA Avrupa Ligi",
+          "d": "2026-12-10T20:45:00+03:00",
+          "h": "Jagiellonia Bialystok",
+          "a": "Crystal Palace",
+          "pr": [
+            21,
+            20,
+            59
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Crystal Palace (%59).",
+          "c": 2,
+          "fin": "2–2",
+          "bn": [
+            [
+              "5 puan",
+              "Jagiellonia Bialystok"
+            ],
+            [
+              "9 puan",
+              "Crystal Palace"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Jagiellonia Bialystok galibiyet",
+              "p": 17
+            },
+            {
+              "l": "Crystal Palace galibiyet",
+              "p": 33
+            }
+          ],
+          "fnote": "Jagiellonia Bialystok 6 maçta 1G 2B 3M (5 puan, 29. sıra). Crystal Palace 6 maçta 2G 3B 1M (9 puan, 13. sıra).",
+          "bf": [
+            [
+              "Crystal Palace MS 2",
+              "Orta"
+            ],
+            [
+              "X-2 (Crystal Palace kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "Karşılıklı gol var",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-uel-401915495",
+          "lig": "UEFA Avrupa Ligi",
+          "d": "2026-12-10T20:45:00+03:00",
+          "h": "Marseille",
+          "a": "Celta Vigo",
+          "pr": [
+            35,
+            37,
+            28
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Marseille (%35).",
+          "c": 2,
+          "fin": "1–1",
+          "bn": [
+            [
+              "7 puan",
+              "Marseille"
+            ],
+            [
+              "4 puan",
+              "Celta Vigo"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Marseille galibiyet",
+              "p": 33
+            },
+            {
+              "l": "Celta Vigo galibiyet",
+              "p": 17
+            }
+          ],
+          "fnote": "Marseille 6 maçta 2G 1B 3M (7 puan, 24. sıra). Celta Vigo 6 maçta 1G 1B 4M (4 puan, 32. sıra).",
+          "bf": [
+            [
+              "1X (Marseille kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "3.5 alt",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-uel-401915487",
+          "lig": "UEFA Avrupa Ligi",
+          "d": "2026-12-10T20:45:00+03:00",
+          "h": "NK Celje",
+          "a": "Olympiacos",
+          "pr": [
+            22,
+            29,
+            49
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Olympiacos (%49).",
+          "c": 2,
+          "fin": "1–1",
+          "bn": [
+            [
+              "6 puan",
+              "NK Celje"
+            ],
+            [
+              "11 puan",
+              "Olympiacos"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "NK Celje galibiyet",
+              "p": 17
+            },
+            {
+              "l": "Olympiacos galibiyet",
+              "p": 50
+            }
+          ],
+          "fnote": "NK Celje 6 maçta 1G 3B 2M (6 puan, 26. sıra). Olympiacos 6 maçta 3G 2B 1M (11 puan, 9. sıra).",
+          "bf": [
+            [
+              "X-2 (Olympiacos kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "3.5 alt",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-uel-401915498",
+          "lig": "UEFA Avrupa Ligi",
+          "d": "2026-12-10T20:45:00+03:00",
+          "h": "Omonia Nicosia",
+          "a": "Celtic",
+          "pr": [
+            33,
+            17,
+            50
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Celtic (%50).",
+          "c": 1,
+          "fin": "2–3",
+          "bn": [
+            [
+              "6 puan",
+              "Omonia Nicosia"
+            ],
+            [
+              "9 puan",
+              "Celtic"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Omonia Nicosia galibiyet",
+              "p": 33
+            },
+            {
+              "l": "Celtic galibiyet",
+              "p": 50
+            }
+          ],
+          "fnote": "Omonia Nicosia 6 maçta 2G 0B 4M (6 puan, 27. sıra). Celtic 6 maçta 3G 0B 3M (9 puan, 19. sıra).",
+          "bf": [
+            [
+              "Karşılıklı gol var",
+              "Orta"
+            ],
+            [
+              "2.5 üst",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-uel-401915497",
+          "lig": "UEFA Avrupa Ligi",
+          "d": "2026-12-10T20:45:00+03:00",
+          "h": "Stade Rennais",
+          "a": "Dinamo Zagreb",
+          "pr": [
+            46,
+            31,
+            23
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Stade Rennais (%46).",
+          "c": 2,
+          "fin": "2–1",
+          "bn": [
+            [
+              "9 puan",
+              "Stade Rennais"
+            ],
+            [
+              "7 puan",
+              "Dinamo Zagreb"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Stade Rennais galibiyet",
+              "p": 33
+            },
+            {
+              "l": "Dinamo Zagreb galibiyet",
+              "p": 33
+            }
+          ],
+          "fnote": "Stade Rennais 6 maçta 2G 3B 1M (9 puan, 17. sıra). Dinamo Zagreb 6 maçta 2G 1B 3M (7 puan, 23. sıra).",
+          "bf": [
+            [
+              "1X (Stade Rennais kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "3.5 alt",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-uel-401915493",
+          "lig": "UEFA Avrupa Ligi",
+          "d": "2026-12-10T23:00:00+03:00",
+          "h": "Milan",
+          "a": "Sunderland",
+          "pr": [
+            68,
+            19,
+            13
+          ],
+          "v": "Milan evinde favori. Beklenen gol: 2.08 – 0.77.",
+          "c": 2,
+          "fin": "3–0",
+          "bn": [
+            [
+              "9 puan",
+              "Milan"
+            ],
+            [
+              "8 puan",
+              "Sunderland"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Milan galibiyet",
+              "p": 50
+            },
+            {
+              "l": "Sunderland galibiyet",
+              "p": 33
+            }
+          ],
+          "fnote": "Milan 6 maçta 3G 0B 3M (9 puan, 14. sıra). Sunderland 6 maçta 2G 2B 2M (8 puan, 22. sıra).",
+          "bf": [
+            [
+              "Milan MS 1",
+              "Orta"
+            ],
+            [
+              "1X (Milan kazanır ya da berabere)",
+              "Yüksek"
+            ]
+          ]
+        },
+        {
+          "id": "espn-uel-401915488",
+          "lig": "UEFA Avrupa Ligi",
+          "d": "2026-12-10T23:00:00+03:00",
+          "h": "AFC Bournemouth",
+          "a": "Viktoria Plzen",
+          "pr": [
+            73,
+            15,
+            12
+          ],
+          "v": "AFC Bournemouth evinde favori. Beklenen gol: 2.83 – 1.11.",
+          "c": 3,
+          "fin": "2–3",
+          "bn": [
+            [
+              "15 puan",
+              "AFC Bournemouth"
+            ],
+            [
+              "9 puan",
+              "Viktoria Plzen"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "AFC Bournemouth galibiyet",
+              "p": 83
+            },
+            {
+              "l": "Viktoria Plzen galibiyet",
+              "p": 50
+            }
+          ],
+          "fnote": "AFC Bournemouth 6 maçta 5G 0B 1M (15 puan, 4. sıra). Viktoria Plzen 6 maçta 3G 0B 3M (9 puan, 16. sıra).",
+          "bf": [
+            [
+              "AFC Bournemouth MS 1",
+              "Yüksek"
+            ],
+            [
+              "1X (AFC Bournemouth kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "Karşılıklı gol var",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-uel-401915491",
+          "lig": "UEFA Avrupa Ligi",
+          "d": "2026-12-10T23:00:00+03:00",
+          "h": "Benfica",
+          "a": "OFI Crete",
+          "pr": [
+            83,
+            10,
+            7
+          ],
+          "v": "Benfica evinde favori. Beklenen gol: 3.50 – 0.99.",
+          "c": 3,
+          "fin": "6–1",
+          "bn": [
+            [
+              "15 puan",
+              "Benfica"
+            ],
+            [
+              "6 puan",
+              "OFI Crete"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Benfica galibiyet",
+              "p": 83
+            },
+            {
+              "l": "OFI Crete galibiyet",
+              "p": 33
+            }
+          ],
+          "fnote": "Benfica 6 maçta 5G 0B 1M (15 puan, 3. sıra). OFI Crete 6 maçta 2G 0B 4M (6 puan, 28. sıra).",
+          "bf": [
+            [
+              "Benfica MS 1",
+              "Yüksek"
+            ],
+            [
+              "1X (Benfica kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "Karşılıklı gol var",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-uel-401915486",
+          "lig": "UEFA Avrupa Ligi",
+          "d": "2026-12-10T23:00:00+03:00",
+          "h": "Lech Poznan",
+          "a": "Ferencvaros",
+          "pr": [
+            4,
+            8,
+            88
+          ],
+          "v": "Ferencvaros deplasmanda favori. Beklenen gol: 0.61 – 3.39.",
+          "c": 3,
+          "fin": "2–1",
+          "bn": [
+            [
+              "5 puan",
+              "Lech Poznan"
+            ],
+            [
+              "13 puan",
+              "Ferencvaros"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Lech Poznan galibiyet",
+              "p": 17
+            },
+            {
+              "l": "Ferencvaros galibiyet",
+              "p": 67
+            }
+          ],
+          "fnote": "Lech Poznan 6 maçta 1G 2B 3M (5 puan, 30. sıra). Ferencvaros 6 maçta 4G 1B 1M (13 puan, 5. sıra).",
+          "bf": [
+            [
+              "Ferencvaros MS 2",
+              "Yüksek"
+            ],
+            [
+              "X-2 (Ferencvaros kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "2.5 üst",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-uel-401915510",
+          "lig": "UEFA Avrupa Ligi",
+          "d": "2026-12-10T23:00:00+03:00",
+          "h": "Levski Sofia",
+          "a": "Lillestrom",
+          "pr": [
+            68,
+            20,
+            12
+          ],
+          "v": "Levski Sofia evinde favori. Beklenen gol: 1.94 – 0.64.",
+          "c": 2,
+          "fin": "3–3",
+          "bn": [
+            [
+              "8 puan",
+              "Levski Sofia"
+            ],
+            [
+              "3 puan",
+              "Lillestrom"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Levski Sofia galibiyet",
+              "p": 33
+            },
+            {
+              "l": "Lillestrom galibiyet",
+              "p": 0
+            }
+          ],
+          "fnote": "Levski Sofia 6 maçta 2G 2B 2M (8 puan, 21. sıra). Lillestrom 6 maçta 0G 3B 3M (3 puan, 34. sıra).",
+          "bf": [
+            [
+              "Levski Sofia MS 1",
+              "Orta"
+            ],
+            [
+              "1X (Levski Sofia kazanır ya da berabere)",
+              "Yüksek"
+            ]
+          ]
+        },
+        {
+          "id": "espn-uel-401915485",
+          "lig": "UEFA Avrupa Ligi",
+          "d": "2026-12-10T23:00:00+03:00",
+          "h": "Lyon",
+          "a": "Union St.-Gilloise",
+          "pr": [
+            14,
+            18,
+            68
+          ],
+          "v": "Union St.-Gilloise deplasmanda favori. Beklenen gol: 1.02 – 2.41.",
+          "c": 2,
+          "fin": "2–2",
+          "bn": [
+            [
+              "9 puan",
+              "Lyon"
+            ],
+            [
+              "12 puan",
+              "Union St.-Gilloise"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Lyon galibiyet",
+              "p": 33
+            },
+            {
+              "l": "Union St.-Gilloise galibiyet",
+              "p": 50
+            }
+          ],
+          "fnote": "Lyon 6 maçta 2G 3B 1M (9 puan, 18. sıra). Union St.-Gilloise 6 maçta 3G 3B 0M (12 puan, 7. sıra).",
+          "bf": [
+            [
+              "Union St.-Gilloise MS 2",
+              "Orta"
+            ],
+            [
+              "X-2 (Union St.-Gilloise kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "Karşılıklı gol var",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-uel-401915489",
+          "lig": "UEFA Avrupa Ligi",
+          "d": "2026-12-10T23:00:00+03:00",
+          "h": "RB Salzburg",
+          "a": "Sparta Prague",
+          "pr": [
+            47,
+            26,
+            27
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: RB Salzburg (%47).",
+          "c": 2,
+          "fin": "1–0",
+          "bn": [
+            [
+              "10 puan",
+              "RB Salzburg"
+            ],
+            [
+              "4 puan",
+              "Sparta Prague"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "RB Salzburg galibiyet",
+              "p": 50
+            },
+            {
+              "l": "Sparta Prague galibiyet",
+              "p": 17
+            }
+          ],
+          "fnote": "RB Salzburg 6 maçta 3G 1B 2M (10 puan, 12. sıra). Sparta Prague 6 maçta 1G 1B 4M (4 puan, 31. sıra).",
+          "bf": [
+            [
+              "1X (RB Salzburg kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "3.5 alt",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-uel-401915490",
+          "lig": "UEFA Avrupa Ligi",
+          "d": "2026-12-10T23:00:00+03:00",
+          "h": "Real Sociedad",
+          "a": "Torreense",
+          "pr": [
+            77,
+            12,
+            11
+          ],
+          "v": "Real Sociedad evinde favori. Beklenen gol: 3.50 – 1.34.",
+          "c": 3,
+          "fin": "3–2",
+          "bn": [
+            [
+              "8 puan",
+              "Real Sociedad"
+            ],
+            [
+              "6 puan",
+              "Torreense"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Real Sociedad galibiyet",
+              "p": 33
+            },
+            {
+              "l": "Torreense galibiyet",
+              "p": 33
+            }
+          ],
+          "fnote": "Real Sociedad 6 maçta 2G 2B 2M (8 puan, 20. sıra). Torreense 6 maçta 2G 0B 4M (6 puan, 25. sıra).",
+          "bf": [
+            [
+              "Real Sociedad MS 1",
+              "Yüksek"
+            ],
+            [
+              "1X (Real Sociedad kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "Karşılıklı gol var",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-uecl-401915731",
+          "lig": "UEFA Konferans Ligi",
+          "d": "2026-12-17T23:00:00+03:00",
+          "h": "Ajax Amsterdam",
+          "a": "Getafe",
+          "pr": [
+            85,
+            9,
+            6
+          ],
+          "v": "Ajax Amsterdam evinde favori. Beklenen gol: 3.50 – 0.86.",
+          "c": 3,
+          "bn": [
+            [
+              "9 puan",
+              "Ajax Amsterdam"
+            ],
+            [
+              "4 puan",
+              "Getafe"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Ajax Amsterdam galibiyet",
+              "p": 60
+            },
+            {
+              "l": "Getafe galibiyet",
+              "p": 20
+            }
+          ],
+          "fnote": "Ajax Amsterdam 5 maçta 3G 0B 2M (9 puan, 10. sıra). Getafe 5 maçta 1G 1B 3M (4 puan, 25. sıra).",
+          "bf": [
+            [
+              "Ajax Amsterdam MS 1",
+              "Yüksek"
+            ],
+            [
+              "1X (Ajax Amsterdam kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "2.5 üst",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-uecl-401915627",
+          "lig": "UEFA Konferans Ligi",
+          "d": "2026-12-17T23:00:00+03:00",
+          "h": "Monaco",
+          "a": "Lincoln Red Imps",
+          "pr": [
+            91,
+            7,
+            2
+          ],
+          "v": "Monaco evinde favori. Beklenen gol: 3.50 – 0.48.",
+          "c": 3,
+          "bn": [
+            [
+              "13 puan",
+              "Monaco"
+            ],
+            [
+              "3 puan",
+              "Lincoln Red Imps"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Monaco galibiyet",
+              "p": 80
+            },
+            {
+              "l": "Lincoln Red Imps galibiyet",
+              "p": 20
+            }
+          ],
+          "fnote": "Monaco 5 maçta 4G 1B 0M (13 puan, 1. sıra). Lincoln Red Imps 5 maçta 1G 0B 4M (3 puan, 34. sıra).",
+          "bf": [
+            [
+              "Monaco MS 1",
+              "Yüksek"
+            ],
+            [
+              "1X (Monaco kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "2.5 üst",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-uecl-401915626",
+          "lig": "UEFA Konferans Ligi",
+          "d": "2026-12-17T23:00:00+03:00",
+          "h": "Atalanta",
+          "a": "Mjällby AIF",
+          "pr": [
+            49,
+            28,
+            23
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Atalanta (%49).",
+          "c": 2,
+          "bn": [
+            [
+              "10 puan",
+              "Atalanta"
+            ],
+            [
+              "7 puan",
+              "Mjällby AIF"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Atalanta galibiyet",
+              "p": 60
+            },
+            {
+              "l": "Mjällby AIF galibiyet",
+              "p": 40
+            }
+          ],
+          "fnote": "Atalanta 5 maçta 3G 1B 1M (10 puan, 6. sıra). Mjällby AIF 5 maçta 2G 1B 2M (7 puan, 20. sıra).",
+          "bf": [
+            [
+              "1X (Atalanta kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "3.5 alt",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-uecl-401915623",
+          "lig": "UEFA Konferans Ligi",
+          "d": "2026-12-17T23:00:00+03:00",
+          "h": "Borac Banja Luka",
+          "a": "Riga FC",
+          "pr": [
+            56,
+            25,
+            19
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Borac Banja Luka (%56).",
+          "c": 3,
+          "bn": [
+            [
+              "3 puan",
+              "Borac Banja Luka"
+            ],
+            [
+              "3 puan",
+              "Riga FC"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Borac Banja Luka galibiyet",
+              "p": 20
+            },
+            {
+              "l": "Riga FC galibiyet",
+              "p": 0
+            }
+          ],
+          "fnote": "Borac Banja Luka 5 maçta 1G 0B 4M (3 puan, 30. sıra). Riga FC 5 maçta 0G 3B 2M (3 puan, 33. sıra).",
+          "bf": [
+            [
+              "1X (Borac Banja Luka kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "3.5 alt",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-uecl-401915614",
+          "lig": "UEFA Konferans Ligi",
+          "d": "2026-12-17T23:00:00+03:00",
+          "h": "Braga",
+          "a": "Egnatia",
+          "pr": [
+            46,
+            31,
+            23
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Braga (%46).",
+          "c": 2,
+          "bn": [
+            [
+              "7 puan",
+              "Braga"
+            ],
+            [
+              "8 puan",
+              "Egnatia"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Braga galibiyet",
+              "p": 40
+            },
+            {
+              "l": "Egnatia galibiyet",
+              "p": 40
+            }
+          ],
+          "fnote": "Braga 5 maçta 2G 1B 2M (7 puan, 19. sıra). Egnatia 5 maçta 2G 2B 1M (8 puan, 17. sıra).",
+          "bf": [
+            [
+              "1X (Braga kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "3.5 alt",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-uecl-401915615",
+          "lig": "UEFA Konferans Ligi",
+          "d": "2026-12-17T23:00:00+03:00",
+          "h": "CSKA Sofia",
+          "a": "FC Thun",
+          "pr": [
+            53,
+            25,
+            22
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: CSKA Sofia (%53).",
+          "c": 2,
+          "bn": [
+            [
+              "4 puan",
+              "CSKA Sofia"
+            ],
+            [
+              "3 puan",
+              "FC Thun"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "CSKA Sofia galibiyet",
+              "p": 20
+            },
+            {
+              "l": "FC Thun galibiyet",
+              "p": 20
+            }
+          ],
+          "fnote": "CSKA Sofia 5 maçta 1G 1B 3M (4 puan, 26. sıra). FC Thun 5 maçta 1G 0B 4M (3 puan, 31. sıra).",
+          "bf": [
+            [
+              "1X (CSKA Sofia kazanır ya da berabere)",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-uecl-401915625",
+          "lig": "UEFA Konferans Ligi",
+          "d": "2026-12-17T23:00:00+03:00",
+          "h": "FC Lugano",
+          "a": "Sint-Truidense",
+          "pr": [
+            31,
+            25,
+            44
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Sint-Truidense (%44).",
+          "c": 1,
+          "bn": [
+            [
+              "10 puan",
+              "FC Lugano"
+            ],
+            [
+              "13 puan",
+              "Sint-Truidense"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "FC Lugano galibiyet",
+              "p": 60
+            },
+            {
+              "l": "Sint-Truidense galibiyet",
+              "p": 80
+            }
+          ],
+          "fnote": "FC Lugano 5 maçta 3G 1B 1M (10 puan, 7. sıra). Sint-Truidense 5 maçta 4G 1B 0M (13 puan, 2. sıra)."
+        },
+        {
+          "id": "espn-uecl-401915730",
+          "lig": "UEFA Konferans Ligi",
+          "d": "2026-12-17T23:00:00+03:00",
+          "h": "FC Midtjylland",
+          "a": "Hajduk Split",
+          "pr": [
+            71,
+            19,
+            10
+          ],
+          "v": "FC Midtjylland evinde favori. Beklenen gol: 2.12 – 0.65.",
+          "c": 2,
+          "bn": [
+            [
+              "7 puan",
+              "FC Midtjylland"
+            ],
+            [
+              "6 puan",
+              "Hajduk Split"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "FC Midtjylland galibiyet",
+              "p": 40
+            },
+            {
+              "l": "Hajduk Split galibiyet",
+              "p": 40
+            }
+          ],
+          "fnote": "FC Midtjylland 5 maçta 2G 1B 2M (7 puan, 21. sıra). Hajduk Split 5 maçta 2G 0B 3M (6 puan, 22. sıra).",
+          "bf": [
+            [
+              "FC Midtjylland MS 1",
+              "Yüksek"
+            ],
+            [
+              "1X (FC Midtjylland kazanır ya da berabere)",
+              "Yüksek"
+            ]
+          ]
+        },
+        {
+          "id": "espn-uecl-401915729",
+          "lig": "UEFA Konferans Ligi",
+          "d": "2026-12-17T23:00:00+03:00",
+          "h": "FC Nordsjælland",
+          "a": "KuPS Kuopio",
+          "pr": [
+            90,
+            7,
+            3
+          ],
+          "v": "FC Nordsjælland evinde favori. Beklenen gol: 3.48 – 0.53.",
+          "c": 3,
+          "bn": [
+            [
+              "8 puan",
+              "FC Nordsjælland"
+            ],
+            [
+              "1 puan",
+              "KuPS Kuopio"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "FC Nordsjælland galibiyet",
+              "p": 40
+            },
+            {
+              "l": "KuPS Kuopio galibiyet",
+              "p": 0
+            }
+          ],
+          "fnote": "FC Nordsjælland 5 maçta 2G 2B 1M (8 puan, 13. sıra). KuPS Kuopio 5 maçta 0G 1B 4M (1 puan, 36. sıra).",
+          "bf": [
+            [
+              "FC Nordsjælland MS 1",
+              "Yüksek"
+            ],
+            [
+              "1X (FC Nordsjælland kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "2.5 üst",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-uecl-401915624",
+          "lig": "UEFA Konferans Ligi",
+          "d": "2026-12-17T23:00:00+03:00",
+          "h": "FC Twente",
+          "a": "Kairat Almaty",
+          "pr": [
+            82,
+            13,
+            5
+          ],
+          "v": "FC Twente evinde favori. Beklenen gol: 2.54 – 0.50.",
+          "c": 3,
+          "bn": [
+            [
+              "9 puan",
+              "FC Twente"
+            ],
+            [
+              "5 puan",
+              "Kairat Almaty"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "FC Twente galibiyet",
+              "p": 60
+            },
+            {
+              "l": "Kairat Almaty galibiyet",
+              "p": 20
+            }
+          ],
+          "fnote": "FC Twente 5 maçta 3G 0B 2M (9 puan, 12. sıra). Kairat Almaty 5 maçta 1G 2B 2M (5 puan, 24. sıra).",
+          "bf": [
+            [
+              "FC Twente MS 1",
+              "Yüksek"
+            ],
+            [
+              "1X (FC Twente kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "2.5 üst",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-uecl-401915619",
+          "lig": "UEFA Konferans Ligi",
+          "d": "2026-12-17T23:00:00+03:00",
+          "h": "Inter D'Escaldes",
+          "a": "AGF",
+          "pr": [
+            8,
+            20,
+            72
+          ],
+          "v": "AGF deplasmanda favori. Beklenen gol: 0.45 – 1.87.",
+          "c": 3,
+          "bn": [
+            [
+              "3 puan",
+              "Inter D'Escaldes"
+            ],
+            [
+              "8 puan",
+              "AGF"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Inter D'Escaldes galibiyet",
+              "p": 20
+            },
+            {
+              "l": "AGF galibiyet",
+              "p": 40
+            }
+          ],
+          "fnote": "Inter D'Escaldes 5 maçta 1G 0B 4M (3 puan, 32. sıra). AGF 5 maçta 2G 2B 1M (8 puan, 14. sıra).",
+          "bf": [
+            [
+              "AGF MS 2",
+              "Yüksek"
+            ],
+            [
+              "X-2 (AGF kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "3.5 alt",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-uecl-401915621",
+          "lig": "UEFA Konferans Ligi",
+          "d": "2026-12-17T23:00:00+03:00",
+          "h": "Jablonec",
+          "a": "Iberia 1999",
+          "pr": [
+            43,
+            38,
+            19
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Jablonec (%43).",
+          "c": 3,
+          "bn": [
+            [
+              "5 puan",
+              "Jablonec"
+            ],
+            [
+              "4 puan",
+              "Iberia 1999"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Jablonec galibiyet",
+              "p": 20
+            },
+            {
+              "l": "Iberia 1999 galibiyet",
+              "p": 20
+            }
+          ],
+          "fnote": "Jablonec 5 maçta 1G 2B 2M (5 puan, 23. sıra). Iberia 1999 5 maçta 1G 1B 3M (4 puan, 27. sıra).",
+          "bf": [
+            [
+              "1X (Jablonec kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "3.5 alt",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-uecl-401915618",
+          "lig": "UEFA Konferans Ligi",
+          "d": "2026-12-17T23:00:00+03:00",
+          "h": "KAA Gent",
+          "a": "SK Brann",
+          "pr": [
+            31,
+            29,
+            40
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: SK Brann (%40).",
+          "c": 1,
+          "bn": [
+            [
+              "8 puan",
+              "KAA Gent"
+            ],
+            [
+              "10 puan",
+              "SK Brann"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "KAA Gent galibiyet",
+              "p": 40
+            },
+            {
+              "l": "SK Brann galibiyet",
+              "p": 60
+            }
+          ],
+          "fnote": "KAA Gent 5 maçta 2G 2B 1M (8 puan, 18. sıra). SK Brann 5 maçta 3G 1B 1M (10 puan, 9. sıra).",
+          "bf": [
+            [
+              "3.5 alt",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-uecl-401915620",
+          "lig": "UEFA Konferans Ligi",
+          "d": "2026-12-17T23:00:00+03:00",
+          "h": "Kauno Zalgiris",
+          "a": "SC Freiburg",
+          "pr": [
+            7,
+            11,
+            82
+          ],
+          "v": "SC Freiburg deplasmanda favori. Beklenen gol: 0.80 – 3.08.",
+          "c": 3,
+          "bn": [
+            [
+              "3 puan",
+              "Kauno Zalgiris"
+            ],
+            [
+              "12 puan",
+              "SC Freiburg"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Kauno Zalgiris galibiyet",
+              "p": 20
+            },
+            {
+              "l": "SC Freiburg galibiyet",
+              "p": 80
+            }
+          ],
+          "fnote": "Kauno Zalgiris 5 maçta 1G 0B 4M (3 puan, 35. sıra). SC Freiburg 5 maçta 4G 0B 1M (12 puan, 4. sıra).",
+          "bf": [
+            [
+              "SC Freiburg MS 2",
+              "Yüksek"
+            ],
+            [
+              "X-2 (SC Freiburg kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "2.5 üst",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-uecl-401915617",
+          "lig": "UEFA Konferans Ligi",
+          "d": "2026-12-17T23:00:00+03:00",
+          "h": "Pafos",
+          "a": "Heart of Midlothian",
+          "pr": [
+            30,
+            28,
+            42
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Heart of Midlothian (%42).",
+          "c": 1,
+          "bn": [
+            [
+              "4 puan",
+              "Pafos"
+            ],
+            [
+              "4 puan",
+              "Heart of Midlothian"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Pafos galibiyet",
+              "p": 20
+            },
+            {
+              "l": "Heart of Midlothian galibiyet",
+              "p": 20
+            }
+          ],
+          "fnote": "Pafos 5 maçta 1G 1B 3M (4 puan, 29. sıra). Heart of Midlothian 5 maçta 1G 1B 3M (4 puan, 28. sıra).",
+          "bf": [
+            [
+              "X-2 (Heart of Midlothian kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "3.5 alt",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-uecl-401915616",
+          "lig": "UEFA Konferans Ligi",
+          "d": "2026-12-17T23:00:00+03:00",
+          "h": "Panathinaikos",
+          "a": "Brighton & Hove Albion",
+          "pr": [
+            19,
+            20,
+            61
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Brighton & Hove Albion (%61).",
+          "c": 3,
+          "bn": [
+            [
+              "9 puan",
+              "Panathinaikos"
+            ],
+            [
+              "11 puan",
+              "Brighton & Hove Albion"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Panathinaikos galibiyet",
+              "p": 60
+            },
+            {
+              "l": "Brighton & Hove Albion galibiyet",
+              "p": 60
+            }
+          ],
+          "fnote": "Panathinaikos 5 maçta 3G 0B 2M (9 puan, 11. sıra). Brighton & Hove Albion 5 maçta 3G 2B 0M (11 puan, 5. sıra).",
+          "bf": [
+            [
+              "Brighton & Hove Albion MS 2",
+              "Orta"
+            ],
+            [
+              "X-2 (Brighton & Hove Albion kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "Karşılıklı gol var",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-uecl-401915622",
+          "lig": "UEFA Konferans Ligi",
+          "d": "2026-12-17T23:00:00+03:00",
+          "h": "Red Star Belgrade",
+          "a": "Trabzonspor",
+          "pr": [
+            17,
+            21,
+            62
+          ],
+          "v": "Trabzonspor deplasmanda favori. Beklenen gol: 0.98 – 2.04.",
+          "c": 2,
+          "bn": [
+            [
+              "8 puan",
+              "Red Star Belgrade"
+            ],
+            [
+              "12 puan",
+              "Trabzonspor"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Red Star Belgrade galibiyet",
+              "p": 40
+            },
+            {
+              "l": "Trabzonspor galibiyet",
+              "p": 80
+            }
+          ],
+          "fnote": "Red Star Belgrade 5 maçta 2G 2B 1M (8 puan, 16. sıra). Trabzonspor 5 maçta 4G 0B 1M (12 puan, 3. sıra).",
+          "bf": [
+            [
+              "Trabzonspor MS 2",
+              "Orta"
+            ],
+            [
+              "X-2 (Trabzonspor kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "2.5 üst",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-uecl-401915613",
+          "lig": "UEFA Konferans Ligi",
+          "d": "2026-12-17T23:00:00+03:00",
+          "h": "Universitatea Craiova",
+          "a": "F.C. København",
+          "pr": [
+            50,
+            24,
+            26
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Universitatea Craiova (%50).",
+          "c": 2,
+          "bn": [
+            [
+              "10 puan",
+              "Universitatea Craiova"
+            ],
+            [
+              "8 puan",
+              "F.C. København"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Universitatea Craiova galibiyet",
+              "p": 60
+            },
+            {
+              "l": "F.C. København galibiyet",
+              "p": 40
+            }
+          ],
+          "fnote": "Universitatea Craiova 5 maçta 3G 1B 1M (10 puan, 8. sıra). F.C. København 5 maçta 2G 2B 1M (8 puan, 15. sıra).",
+          "bf": [
+            [
+              "1X (Universitatea Craiova kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "Karşılıklı gol var",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-seriea-401874775",
+          "lig": "Serie A",
+          "d": "2026-12-11T22:45:00+03:00",
+          "h": "Udinese",
+          "a": "Frosinone",
+          "pr": [
+            12,
+            13,
+            75
+          ],
+          "v": "Frosinone deplasmanda favori. Beklenen gol: 1.33 – 3.32.",
+          "c": 3,
+          "fin": "2–3",
+          "bn": [
+            [
+              "9 puan",
+              "Udinese"
+            ],
+            [
+              "27 puan",
+              "Frosinone"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Udinese galibiyet",
+              "p": 13
+            },
+            {
+              "l": "Frosinone galibiyet",
+              "p": 53
+            }
+          ],
+          "fnote": "Udinese 15 maçta 2G 3B 10M (9 puan, 19. sıra). Frosinone 15 maçta 8G 3B 4M (27 puan, 6. sıra).",
+          "bf": [
+            [
+              "Frosinone MS 2",
+              "Yüksek"
+            ],
+            [
+              "X-2 (Frosinone kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "Karşılıklı gol var",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-seriea-401874820",
+          "lig": "Serie A",
+          "d": "2026-12-12T17:00:00+03:00",
+          "h": "Cagliari",
+          "a": "Venezia",
+          "pr": [
+            41,
+            36,
+            23
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Cagliari (%41).",
+          "c": 2,
+          "fin": "0–0",
+          "bn": [
+            [
+              "17 puan",
+              "Cagliari"
+            ],
+            [
+              "11 puan",
+              "Venezia"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Cagliari galibiyet",
+              "p": 33
+            },
+            {
+              "l": "Venezia galibiyet",
+              "p": 20
+            }
+          ],
+          "fnote": "Cagliari 15 maçta 5G 2B 8M (17 puan, 12. sıra). Venezia 15 maçta 3G 2B 10M (11 puan, 18. sıra).",
+          "bf": [
+            [
+              "1X (Cagliari kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "3.5 alt",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-seriea-401874982",
+          "lig": "Serie A",
+          "d": "2026-12-12T20:00:00+03:00",
+          "h": "Lecce",
+          "a": "Sassuolo",
+          "pr": [
+            40,
+            25,
+            35
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Lecce (%40).",
+          "c": 1,
+          "fin": "0–1",
+          "bn": [
+            [
+              "13 puan",
+              "Lecce"
+            ],
+            [
+              "12 puan",
+              "Sassuolo"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Lecce galibiyet",
+              "p": 27
+            },
+            {
+              "l": "Sassuolo galibiyet",
+              "p": 20
+            }
+          ],
+          "fnote": "Lecce 15 maçta 4G 1B 10M (13 puan, 15. sıra). Sassuolo 15 maçta 3G 3B 9M (12 puan, 17. sıra).",
+          "bf": [
+            [
+              "Karşılıklı gol var",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-seriea-401874821",
+          "lig": "Serie A",
+          "d": "2026-12-12T22:45:00+03:00",
+          "h": "Como",
+          "a": "Bologna",
+          "pr": [
+            54,
+            27,
+            19
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Como (%54).",
+          "c": 3,
+          "fin": "2–1",
+          "bn": [
+            [
+              "32 puan",
+              "Como"
+            ],
+            [
+              "22 puan",
+              "Bologna"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Como galibiyet",
+              "p": 67
+            },
+            {
+              "l": "Bologna galibiyet",
+              "p": 40
+            }
+          ],
+          "fnote": "Como 15 maçta 10G 2B 3M (32 puan, 5. sıra). Bologna 15 maçta 6G 4B 5M (22 puan, 8. sıra).",
+          "bf": [
+            [
+              "1X (Como kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "3.5 alt",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-seriea-401875007",
+          "lig": "Serie A",
+          "d": "2026-12-13T14:30:00+03:00",
+          "h": "Lazio",
+          "a": "Roma",
+          "pr": [
+            35,
+            24,
+            41
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Roma (%41).",
+          "c": 1,
+          "bn": [
+            [
+              "36 puan",
+              "Lazio"
+            ],
+            [
+              "33 puan",
+              "Roma"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Lazio galibiyet",
+              "p": 79
+            },
+            {
+              "l": "Roma galibiyet",
+              "p": 71
+            }
+          ],
+          "fnote": "Lazio 14 maçta 11G 3B 0M (36 puan, 1. sıra). Roma 14 maçta 10G 3B 1M (33 puan, 2. sıra).",
+          "bf": [
+            [
+              "Karşılıklı gol var",
+              "Düşük"
+            ],
+            [
+              "2.5 üst",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-seriea-401874766",
+          "lig": "Serie A",
+          "d": "2026-12-13T17:00:00+03:00",
+          "h": "Inter",
+          "a": "Torino",
+          "pr": [
+            79,
+            12,
+            9
+          ],
+          "v": "Inter evinde favori. Beklenen gol: 3.50 – 1.15.",
+          "c": 3,
+          "bn": [
+            [
+              "33 puan",
+              "Inter"
+            ],
+            [
+              "15 puan",
+              "Torino"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Inter galibiyet",
+              "p": 71
+            },
+            {
+              "l": "Torino galibiyet",
+              "p": 29
+            }
+          ],
+          "fnote": "Inter 14 maçta 10G 3B 1M (33 puan, 3. sıra). Torino 14 maçta 4G 3B 7M (15 puan, 13. sıra).",
+          "bf": [
+            [
+              "Inter MS 1",
+              "Yüksek"
+            ],
+            [
+              "1X (Inter kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "Karşılıklı gol var",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-seriea-401874761",
+          "lig": "Serie A",
+          "d": "2026-12-13T20:00:00+03:00",
+          "h": "Parma",
+          "a": "Fiorentina",
+          "pr": [
+            22,
+            24,
+            54
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Fiorentina (%54).",
+          "c": 2,
+          "bn": [
+            [
+              "8 puan",
+              "Parma"
+            ],
+            [
+              "12 puan",
+              "Fiorentina"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Parma galibiyet",
+              "p": 14
+            },
+            {
+              "l": "Fiorentina galibiyet",
+              "p": 21
+            }
+          ],
+          "fnote": "Parma 14 maçta 2G 2B 10M (8 puan, 20. sıra). Fiorentina 14 maçta 3G 3B 8M (12 puan, 16. sıra).",
+          "bf": [
+            [
+              "X-2 (Fiorentina kazanır ya da berabere)",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-seriea-401875028",
+          "lig": "Serie A",
+          "d": "2026-12-13T22:45:00+03:00",
+          "h": "Napoli",
+          "a": "Milan",
+          "pr": [
+            29,
+            25,
+            46
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Milan (%46).",
+          "c": 1,
+          "bn": [
+            [
+              "19 puan",
+              "Napoli"
+            ],
+            [
+              "33 puan",
+              "Milan"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Napoli galibiyet",
+              "p": 36
+            },
+            {
+              "l": "Milan galibiyet",
+              "p": 71
+            }
+          ],
+          "fnote": "Napoli 14 maçta 5G 4B 5M (19 puan, 9. sıra). Milan 14 maçta 10G 3B 1M (33 puan, 4. sıra).",
+          "bf": [
+            [
+              "X-2 (Milan kazanır ya da berabere)",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-seriea-401875032",
+          "lig": "Serie A",
+          "d": "2026-12-14T20:30:00+03:00",
+          "h": "Atalanta",
+          "a": "Genoa",
+          "pr": [
+            57,
+            21,
+            22
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Atalanta (%57).",
+          "c": 2,
+          "bn": [
+            [
+              "19 puan",
+              "Atalanta"
+            ],
+            [
+              "17 puan",
+              "Genoa"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Atalanta galibiyet",
+              "p": 36
+            },
+            {
+              "l": "Genoa galibiyet",
+              "p": 36
+            }
+          ],
+          "fnote": "Atalanta 14 maçta 5G 4B 5M (19 puan, 10. sıra). Genoa 14 maçta 5G 2B 7M (17 puan, 11. sıra).",
+          "bf": [
+            [
+              "1X (Atalanta kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "Karşılıklı gol var",
+              "Düşük"
+            ],
+            [
+              "2.5 üst",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-seriea-401874783",
+          "lig": "Serie A",
+          "d": "2026-12-14T22:45:00+03:00",
+          "h": "Juventus",
+          "a": "Monza",
+          "pr": [
+            71,
+            17,
+            12
+          ],
+          "v": "Juventus evinde favori. Beklenen gol: 2.77 – 1.07.",
+          "c": 2,
+          "bn": [
+            [
+              "24 puan",
+              "Juventus"
+            ],
+            [
+              "13 puan",
+              "Monza"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Juventus galibiyet",
+              "p": 50
+            },
+            {
+              "l": "Monza galibiyet",
+              "p": 29
+            }
+          ],
+          "fnote": "Juventus 14 maçta 7G 3B 4M (24 puan, 7. sıra). Monza 14 maçta 4G 1B 9M (13 puan, 14. sıra).",
+          "bf": [
+            [
+              "Juventus MS 1",
+              "Yüksek"
+            ],
+            [
+              "1X (Juventus kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "Karşılıklı gol var",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-ligue1-401876375",
+          "lig": "Ligue 1",
+          "d": "2026-12-11T22:45:00+03:00",
+          "h": "AJ Auxerre",
+          "a": "Toulouse",
+          "pr": [
+            22,
+            22,
+            56
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Toulouse (%56).",
+          "c": 2,
+          "fin": "1–1",
+          "bn": [
+            [
+              "13 puan",
+              "AJ Auxerre"
+            ],
+            [
+              "18 puan",
+              "Toulouse"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "AJ Auxerre galibiyet",
+              "p": 21
+            },
+            {
+              "l": "Toulouse galibiyet",
+              "p": 29
+            }
+          ],
+          "fnote": "AJ Auxerre 14 maçta 3G 4B 7M (13 puan, 16. sıra). Toulouse 14 maçta 4G 6B 4M (18 puan, 12. sıra).",
+          "bf": [
+            [
+              "X-2 (Toulouse kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "Karşılıklı gol var",
+              "Düşük"
+            ],
+            [
+              "2.5 üst",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-ligue1-401876370",
+          "lig": "Ligue 1",
+          "d": "2026-12-12T19:15:00+03:00",
+          "h": "PSG",
+          "a": "Paris FC",
+          "pr": [
+            57,
+            24,
+            19
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: PSG (%57).",
+          "c": 3,
+          "fin": "2–0",
+          "bn": [
+            [
+              "35 puan",
+              "PSG"
+            ],
+            [
+              "24 puan",
+              "Paris FC"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "PSG galibiyet",
+              "p": 79
+            },
+            {
+              "l": "Paris FC galibiyet",
+              "p": 50
+            }
+          ],
+          "fnote": "PSG 14 maçta 11G 2B 1M (35 puan, 1. sıra). Paris FC 14 maçta 7G 3B 4M (24 puan, 3. sıra).",
+          "bf": [
+            [
+              "1X (PSG kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "3.5 alt",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-ligue1-401876376",
+          "lig": "Ligue 1",
+          "d": "2026-12-12T22:45:00+03:00",
+          "h": "Angers",
+          "a": "Strasbourg",
+          "pr": [
+            25,
+            22,
+            53
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Strasbourg (%53).",
+          "c": 2,
+          "fin": "1–0",
+          "bn": [
+            [
+              "11 puan",
+              "Angers"
+            ],
+            [
+              "13 puan",
+              "Strasbourg"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Angers galibiyet",
+              "p": 21
+            },
+            {
+              "l": "Strasbourg galibiyet",
+              "p": 29
+            }
+          ],
+          "fnote": "Angers 14 maçta 3G 2B 9M (11 puan, 17. sıra). Strasbourg 14 maçta 4G 1B 9M (13 puan, 15. sıra).",
+          "bf": [
+            [
+              "X-2 (Strasbourg kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "Karşılıklı gol var",
+              "Düşük"
+            ],
+            [
+              "2.5 üst",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-ligue1-401876374",
+          "lig": "Ligue 1",
+          "d": "2026-12-12T22:45:00+03:00",
+          "h": "Brest",
+          "a": "Troyes",
+          "pr": [
+            71,
+            18,
+            11
+          ],
+          "v": "Brest evinde favori. Beklenen gol: 2.19 – 0.72.",
+          "c": 2,
+          "fin": "0–1",
+          "bn": [
+            [
+              "21 puan",
+              "Brest"
+            ],
+            [
+              "14 puan",
+              "Troyes"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Brest galibiyet",
+              "p": 43
+            },
+            {
+              "l": "Troyes galibiyet",
+              "p": 29
+            }
+          ],
+          "fnote": "Brest 14 maçta 6G 3B 5M (21 puan, 7. sıra). Troyes 14 maçta 4G 2B 8M (14 puan, 14. sıra).",
+          "bf": [
+            [
+              "Brest MS 1",
+              "Yüksek"
+            ],
+            [
+              "1X (Brest kazanır ya da berabere)",
+              "Yüksek"
+            ]
+          ]
+        },
+        {
+          "id": "espn-ligue1-401876373",
+          "lig": "Ligue 1",
+          "d": "2026-12-12T22:45:00+03:00",
+          "h": "Le Havre AC",
+          "a": "Le Mans",
+          "pr": [
+            30,
+            25,
+            45
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Le Mans (%45).",
+          "c": 1,
+          "fin": "2–0",
+          "bn": [
+            [
+              "8 puan",
+              "Le Havre AC"
+            ],
+            [
+              "15 puan",
+              "Le Mans"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Le Havre AC galibiyet",
+              "p": 14
+            },
+            {
+              "l": "Le Mans galibiyet",
+              "p": 21
+            }
+          ],
+          "fnote": "Le Havre AC 14 maçta 2G 2B 10M (8 puan, 18. sıra). Le Mans 14 maçta 3G 6B 5M (15 puan, 13. sıra).",
+          "bf": [
+            [
+              "X-2 (Le Mans kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "Karşılıklı gol var",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-ligue1-401876371",
+          "lig": "Ligue 1",
+          "d": "2026-12-12T22:45:00+03:00",
+          "h": "Nice",
+          "a": "Lens",
+          "pr": [
+            40,
+            23,
+            37
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Nice (%40).",
+          "c": 1,
+          "fin": "1–2",
+          "bn": [
+            [
+              "20 puan",
+              "Nice"
+            ],
+            [
+              "20 puan",
+              "Lens"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Nice galibiyet",
+              "p": 43
+            },
+            {
+              "l": "Lens galibiyet",
+              "p": 43
+            }
+          ],
+          "fnote": "Nice 14 maçta 6G 2B 6M (20 puan, 9. sıra). Lens 14 maçta 6G 2B 6M (20 puan, 8. sıra).",
+          "bf": [
+            [
+              "Karşılıklı gol var",
+              "Orta"
+            ],
+            [
+              "2.5 üst",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-ligue1-401876372",
+          "lig": "Ligue 1",
+          "d": "2026-12-13T17:00:00+03:00",
+          "h": "Lorient",
+          "a": "Lille",
+          "pr": [
+            28,
+            38,
+            34
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Lille (%34).",
+          "c": 2,
+          "bn": [
+            [
+              "19 puan",
+              "Lorient"
+            ],
+            [
+              "22 puan",
+              "Lille"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Lorient galibiyet",
+              "p": 38
+            },
+            {
+              "l": "Lille galibiyet",
+              "p": 46
+            }
+          ],
+          "fnote": "Lorient 13 maçta 5G 4B 4M (19 puan, 11. sıra). Lille 13 maçta 6G 4B 3M (22 puan, 6. sıra).",
+          "bf": [
+            [
+              "X-2 (Lille kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "3.5 alt",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-ligue1-401876369",
+          "lig": "Ligue 1",
+          "d": "2026-12-13T19:15:00+03:00",
+          "h": "Stade Rennais",
+          "a": "Monaco",
+          "pr": [
+            34,
+            22,
+            44
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Monaco (%44).",
+          "c": 1,
+          "bn": [
+            [
+              "20 puan",
+              "Stade Rennais"
+            ],
+            [
+              "23 puan",
+              "Monaco"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Stade Rennais galibiyet",
+              "p": 46
+            },
+            {
+              "l": "Monaco galibiyet",
+              "p": 46
+            }
+          ],
+          "fnote": "Stade Rennais 13 maçta 6G 2B 5M (20 puan, 10. sıra). Monaco 13 maçta 6G 5B 2M (23 puan, 5. sıra).",
+          "bf": [
+            [
+              "Karşılıklı gol var",
+              "Orta"
+            ],
+            [
+              "2.5 üst",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-ligue1-401876368",
+          "lig": "Ligue 1",
+          "d": "2026-12-13T22:45:00+03:00",
+          "h": "Lyon",
+          "a": "Marseille",
+          "pr": [
+            40,
+            26,
+            34
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Lyon (%40).",
+          "c": 1,
+          "bn": [
+            [
+              "23 puan",
+              "Lyon"
+            ],
+            [
+              "24 puan",
+              "Marseille"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Lyon galibiyet",
+              "p": 54
+            },
+            {
+              "l": "Marseille galibiyet",
+              "p": 62
+            }
+          ],
+          "fnote": "Lyon 13 maçta 7G 2B 4M (23 puan, 4. sıra). Marseille 13 maçta 8G 0B 5M (24 puan, 2. sıra).",
+          "bf": [
+            [
+              "Karşılıklı gol var",
+              "Düşük"
+            ]
+          ]
         }
       ]
     },
@@ -3120,7 +5683,8 @@
               "Wizards kazanır",
               "Orta"
             ]
-          ]
+          ],
+          "fin": "90–96"
         },
         {
           "id": "espn-nba-401910092",
@@ -3160,9 +5724,9 @@
           "h": "Cleveland Cavaliers",
           "a": "Golden State Warriors",
           "pr": [
-            48,
+            43,
             0,
-            52
+            57
           ],
           "bn": [
             [
@@ -3212,9 +5776,9 @@
           "h": "Phoenix Suns",
           "a": "Minnesota Timberwolves",
           "pr": [
-            33,
+            25,
             0,
-            67
+            75
           ],
           "bn": [
             [
@@ -3243,9 +5807,9 @@
           "h": "Utah Jazz",
           "a": "Denver Nuggets",
           "pr": [
-            44,
+            50,
             0,
-            56
+            50
           ],
           "bn": [
             [
@@ -3300,9 +5864,9 @@
           "h": "Brooklyn Nets",
           "a": "Boston Celtics",
           "pr": [
-            21,
+            22,
             0,
-            79
+            78
           ],
           "bn": [
             [
@@ -3455,9 +6019,9 @@
           "h": "Sacramento Kings",
           "a": "New Orleans Pelicans",
           "pr": [
-            42,
+            43,
             0,
-            58
+            57
           ],
           "bn": [
             [
@@ -3481,9 +6045,9 @@
           "h": "Charlotte Hornets",
           "a": "Toronto Raptors",
           "pr": [
-            25,
+            30,
             0,
-            75
+            70
           ],
           "bn": [
             [
@@ -3543,9 +6107,9 @@
           "h": "Boston Celtics",
           "a": "Washington Wizards",
           "pr": [
-            89,
+            90,
             0,
-            11
+            10
           ],
           "bn": [
             [
@@ -3853,9 +6417,9 @@
           "h": "Charlotte Hornets",
           "a": "LA Clippers",
           "pr": [
-            51,
+            57,
             0,
-            49
+            43
           ],
           "bn": [
             [
@@ -4533,7 +7097,8 @@
               "p": 92
             }
           ],
-          "c": 2
+          "c": 2,
+          "fin": "0–1"
         },
         {
           "id": "espn-ufc-401938585",
@@ -4881,7 +7446,7 @@
         ]
       ],
       "n": "Teknik direktör Emre Belözoğlu sarı kart cezasıyla Trabzonspor maçında kulübede olamayacak. Nathan Aké baldır kası sakatlığı yaşıyor, ancak haber 25 gün öncesine ait, güncel durumu doğrulayamadım. | Süper Lig: 14 maçta 7G 3B 4M, averaj +22, 24 puan (6. sıra).",
-      "s": "Sporkolik, Doğayıdınle (14. hafta), Mackolik, beIN SPORTS, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
+      "s": "Sporkolik, Doğayıdınle (14. hafta), Mackolik, beIN SPORTS, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
     },
     "Trabzonspor": {
       "p": [
@@ -4899,7 +7464,7 @@
         ]
       ],
       "n": "Ligin en iyi savunması: 14 maçta 8 gol yedi. Salah’ın gol sayısı kaynaklarda 9 ve 10 diye farklı görünüyor. Sarı kart cezası riski olan oyuncular var, isimlerini doğrulayamadım. | Süper Lig: 14 maçta 11G 1B 2M, averaj +23, 34 puan (2. sıra).",
-      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
+      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
     },
     "Galatasaray": {
       "p": [
@@ -4917,7 +7482,7 @@
         ]
       ],
       "n": "Kart ve sakatlık bilgisi doğrulanamadı. | Süper Lig: 15 maçta 12G 2B 1M, averaj +18, 38 puan (1. sıra).",
-      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
+      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
     },
     "Beşiktaş": {
       "p": [
@@ -4941,7 +7506,7 @@
         ]
       ],
       "n": "Vlahović’in gol sayısı kaynaklarda 12 ve 13 diye farklı. Avrupa Ligi’nde Rashica da kadroda yok. | Süper Lig: 14 maçta 9G 2B 3M, averaj +17, 29 puan (4. sıra).",
-      "s": "Mackolik, Ajansspor, Sporkolik, Doğayıdınle, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
+      "s": "Mackolik, Ajansspor, Sporkolik, Doğayıdınle, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
     },
     "Manchester City": {
       "p": [
@@ -5106,7 +7671,7 @@
     },
     "Eyüpspor": {
       "p": [],
-      "n": "Süper Lig güncel durum: 15 maçta 1G 1B 13M, averaj -36, 4 puan (18. sıra). 4 gol attı, 40 gol yedi. Son 5 maç: M-M-M-M-B.",
+      "n": "Süper Lig güncel durum: 15 maçta 1G 1B 13M, averaj -36, 4 puan (18. sıra). 4 gol attı, 40 gol yedi. Son 5 maç: M-M-M-B-M.",
       "s": "ESPN Public JSON (Süper Lig)"
     },
     "LASK": {
@@ -5510,6 +8075,441 @@
       "p": [],
       "n": "Bundesliga: 12 maçta 5G 4B 3M, 19 puan (6. sıra).",
       "s": "ESPN Public JSON (Bundesliga)"
+    },
+    "Anderlecht": {
+      "p": [],
+      "n": "UEFA Avrupa Ligi: 6 maçta 3G 0B 3M, 9 puan (15. sıra).",
+      "s": "ESPN Public JSON (UEFA Avrupa Ligi)"
+    },
+    "Ararat-Armenia": {
+      "p": [],
+      "n": "UEFA Avrupa Ligi: 6 maçta 0G 0B 6M, 0 puan (36. sıra).",
+      "s": "ESPN Public JSON (UEFA Avrupa Ligi)"
+    },
+    "NEC Nijmegen": {
+      "p": [],
+      "n": "UEFA Avrupa Ligi: 6 maçta 4G 1B 1M, 13 puan (6. sıra).",
+      "s": "ESPN Public JSON (UEFA Avrupa Ligi)"
+    },
+    "AZ Alkmaar": {
+      "p": [],
+      "n": "UEFA Avrupa Ligi: 6 maçta 4G 0B 2M, 12 puan (8. sıra).",
+      "s": "ESPN Public JSON (UEFA Avrupa Ligi)"
+    },
+    "SK Sturm Graz": {
+      "p": [],
+      "n": "UEFA Avrupa Ligi: 6 maçta 1G 1B 4M, 4 puan (33. sıra).",
+      "s": "ESPN Public JSON (UEFA Avrupa Ligi)"
+    },
+    "Hapoel Be'er": {
+      "p": [],
+      "n": "UEFA Avrupa Ligi: 6 maçta 0G 1B 5M, 1 puan (35. sıra).",
+      "s": "ESPN Public JSON (UEFA Avrupa Ligi)"
+    },
+    "Juventus": {
+      "p": [],
+      "n": "UEFA Avrupa Ligi: 6 maçta 5G 1B 0M, 16 puan (1. sıra).",
+      "s": "ESPN Public JSON (UEFA Avrupa Ligi)"
+    },
+    "Jagiellonia Bialystok": {
+      "p": [],
+      "n": "UEFA Avrupa Ligi: 6 maçta 1G 2B 3M, 5 puan (29. sıra).",
+      "s": "ESPN Public JSON (UEFA Avrupa Ligi)"
+    },
+    "Marseille": {
+      "p": [],
+      "n": "UEFA Avrupa Ligi: 6 maçta 2G 1B 3M, 7 puan (24. sıra).",
+      "s": "ESPN Public JSON (UEFA Avrupa Ligi)"
+    },
+    "NK Celje": {
+      "p": [],
+      "n": "UEFA Avrupa Ligi: 6 maçta 1G 3B 2M, 6 puan (26. sıra).",
+      "s": "ESPN Public JSON (UEFA Avrupa Ligi)"
+    },
+    "Olympiacos": {
+      "p": [],
+      "n": "UEFA Avrupa Ligi: 6 maçta 3G 2B 1M, 11 puan (9. sıra).",
+      "s": "ESPN Public JSON (UEFA Avrupa Ligi)"
+    },
+    "Omonia Nicosia": {
+      "p": [],
+      "n": "UEFA Avrupa Ligi: 6 maçta 2G 0B 4M, 6 puan (27. sıra).",
+      "s": "ESPN Public JSON (UEFA Avrupa Ligi)"
+    },
+    "Celtic": {
+      "p": [],
+      "n": "UEFA Avrupa Ligi: 6 maçta 3G 0B 3M, 9 puan (19. sıra).",
+      "s": "ESPN Public JSON (UEFA Avrupa Ligi)"
+    },
+    "Stade Rennais": {
+      "p": [],
+      "n": "UEFA Avrupa Ligi: 6 maçta 2G 3B 1M, 9 puan (17. sıra).",
+      "s": "ESPN Public JSON (UEFA Avrupa Ligi)"
+    },
+    "Dinamo Zagreb": {
+      "p": [],
+      "n": "UEFA Avrupa Ligi: 6 maçta 2G 1B 3M, 7 puan (23. sıra).",
+      "s": "ESPN Public JSON (UEFA Avrupa Ligi)"
+    },
+    "Milan": {
+      "p": [],
+      "n": "UEFA Avrupa Ligi: 6 maçta 3G 0B 3M, 9 puan (14. sıra).",
+      "s": "ESPN Public JSON (UEFA Avrupa Ligi)"
+    },
+    "Viktoria Plzen": {
+      "p": [],
+      "n": "UEFA Avrupa Ligi: 6 maçta 3G 0B 3M, 9 puan (16. sıra).",
+      "s": "ESPN Public JSON (UEFA Avrupa Ligi)"
+    },
+    "Benfica": {
+      "p": [],
+      "n": "UEFA Avrupa Ligi: 6 maçta 5G 0B 1M, 15 puan (3. sıra).",
+      "s": "ESPN Public JSON (UEFA Avrupa Ligi)"
+    },
+    "OFI Crete": {
+      "p": [],
+      "n": "UEFA Avrupa Ligi: 6 maçta 2G 0B 4M, 6 puan (28. sıra).",
+      "s": "ESPN Public JSON (UEFA Avrupa Ligi)"
+    },
+    "Lech Poznan": {
+      "p": [],
+      "n": "UEFA Avrupa Ligi: 6 maçta 1G 2B 3M, 5 puan (30. sıra).",
+      "s": "ESPN Public JSON (UEFA Avrupa Ligi)"
+    },
+    "Ferencvaros": {
+      "p": [],
+      "n": "UEFA Avrupa Ligi: 6 maçta 4G 1B 1M, 13 puan (5. sıra).",
+      "s": "ESPN Public JSON (UEFA Avrupa Ligi)"
+    },
+    "Levski Sofia": {
+      "p": [],
+      "n": "UEFA Avrupa Ligi: 6 maçta 2G 2B 2M, 8 puan (21. sıra).",
+      "s": "ESPN Public JSON (UEFA Avrupa Ligi)"
+    },
+    "Lillestrom": {
+      "p": [],
+      "n": "UEFA Avrupa Ligi: 6 maçta 0G 3B 3M, 3 puan (34. sıra).",
+      "s": "ESPN Public JSON (UEFA Avrupa Ligi)"
+    },
+    "Lyon": {
+      "p": [],
+      "n": "UEFA Avrupa Ligi: 6 maçta 2G 3B 1M, 9 puan (18. sıra).",
+      "s": "ESPN Public JSON (UEFA Avrupa Ligi)"
+    },
+    "Union St.-Gilloise": {
+      "p": [],
+      "n": "UEFA Avrupa Ligi: 6 maçta 3G 3B 0M, 12 puan (7. sıra).",
+      "s": "ESPN Public JSON (UEFA Avrupa Ligi)"
+    },
+    "RB Salzburg": {
+      "p": [],
+      "n": "UEFA Avrupa Ligi: 6 maçta 3G 1B 2M, 10 puan (12. sıra).",
+      "s": "ESPN Public JSON (UEFA Avrupa Ligi)"
+    },
+    "Sparta Prague": {
+      "p": [],
+      "n": "UEFA Avrupa Ligi: 6 maçta 1G 1B 4M, 4 puan (31. sıra).",
+      "s": "ESPN Public JSON (UEFA Avrupa Ligi)"
+    },
+    "Torreense": {
+      "p": [],
+      "n": "UEFA Avrupa Ligi: 6 maçta 2G 0B 4M, 6 puan (25. sıra).",
+      "s": "ESPN Public JSON (UEFA Avrupa Ligi)"
+    },
+    "Ajax Amsterdam": {
+      "p": [],
+      "n": "UEFA Konferans Ligi: 5 maçta 3G 0B 2M, 9 puan (10. sıra).",
+      "s": "ESPN Public JSON (UEFA Konferans Ligi)"
+    },
+    "Monaco": {
+      "p": [],
+      "n": "UEFA Konferans Ligi: 5 maçta 4G 1B 0M, 13 puan (1. sıra).",
+      "s": "ESPN Public JSON (UEFA Konferans Ligi)"
+    },
+    "Lincoln Red Imps": {
+      "p": [],
+      "n": "UEFA Konferans Ligi: 5 maçta 1G 0B 4M, 3 puan (34. sıra).",
+      "s": "ESPN Public JSON (UEFA Konferans Ligi)"
+    },
+    "Atalanta": {
+      "p": [],
+      "n": "UEFA Konferans Ligi: 5 maçta 3G 1B 1M, 10 puan (6. sıra).",
+      "s": "ESPN Public JSON (UEFA Konferans Ligi)"
+    },
+    "Mjällby AIF": {
+      "p": [],
+      "n": "UEFA Konferans Ligi: 5 maçta 2G 1B 2M, 7 puan (20. sıra).",
+      "s": "ESPN Public JSON (UEFA Konferans Ligi)"
+    },
+    "Borac Banja Luka": {
+      "p": [],
+      "n": "UEFA Konferans Ligi: 5 maçta 1G 0B 4M, 3 puan (30. sıra).",
+      "s": "ESPN Public JSON (UEFA Konferans Ligi)"
+    },
+    "Riga FC": {
+      "p": [],
+      "n": "UEFA Konferans Ligi: 5 maçta 0G 3B 2M, 3 puan (33. sıra).",
+      "s": "ESPN Public JSON (UEFA Konferans Ligi)"
+    },
+    "Braga": {
+      "p": [],
+      "n": "UEFA Konferans Ligi: 5 maçta 2G 1B 2M, 7 puan (19. sıra).",
+      "s": "ESPN Public JSON (UEFA Konferans Ligi)"
+    },
+    "Egnatia": {
+      "p": [],
+      "n": "UEFA Konferans Ligi: 5 maçta 2G 2B 1M, 8 puan (17. sıra).",
+      "s": "ESPN Public JSON (UEFA Konferans Ligi)"
+    },
+    "CSKA Sofia": {
+      "p": [],
+      "n": "UEFA Konferans Ligi: 5 maçta 1G 1B 3M, 4 puan (26. sıra).",
+      "s": "ESPN Public JSON (UEFA Konferans Ligi)"
+    },
+    "FC Thun": {
+      "p": [],
+      "n": "UEFA Konferans Ligi: 5 maçta 1G 0B 4M, 3 puan (31. sıra).",
+      "s": "ESPN Public JSON (UEFA Konferans Ligi)"
+    },
+    "FC Lugano": {
+      "p": [],
+      "n": "UEFA Konferans Ligi: 5 maçta 3G 1B 1M, 10 puan (7. sıra).",
+      "s": "ESPN Public JSON (UEFA Konferans Ligi)"
+    },
+    "Sint-Truidense": {
+      "p": [],
+      "n": "UEFA Konferans Ligi: 5 maçta 4G 1B 0M, 13 puan (2. sıra).",
+      "s": "ESPN Public JSON (UEFA Konferans Ligi)"
+    },
+    "FC Midtjylland": {
+      "p": [],
+      "n": "UEFA Konferans Ligi: 5 maçta 2G 1B 2M, 7 puan (21. sıra).",
+      "s": "ESPN Public JSON (UEFA Konferans Ligi)"
+    },
+    "Hajduk Split": {
+      "p": [],
+      "n": "UEFA Konferans Ligi: 5 maçta 2G 0B 3M, 6 puan (22. sıra).",
+      "s": "ESPN Public JSON (UEFA Konferans Ligi)"
+    },
+    "FC Nordsjælland": {
+      "p": [],
+      "n": "UEFA Konferans Ligi: 5 maçta 2G 2B 1M, 8 puan (13. sıra).",
+      "s": "ESPN Public JSON (UEFA Konferans Ligi)"
+    },
+    "KuPS Kuopio": {
+      "p": [],
+      "n": "UEFA Konferans Ligi: 5 maçta 0G 1B 4M, 1 puan (36. sıra).",
+      "s": "ESPN Public JSON (UEFA Konferans Ligi)"
+    },
+    "FC Twente": {
+      "p": [],
+      "n": "UEFA Konferans Ligi: 5 maçta 3G 0B 2M, 9 puan (12. sıra).",
+      "s": "ESPN Public JSON (UEFA Konferans Ligi)"
+    },
+    "Kairat Almaty": {
+      "p": [],
+      "n": "UEFA Konferans Ligi: 5 maçta 1G 2B 2M, 5 puan (24. sıra).",
+      "s": "ESPN Public JSON (UEFA Konferans Ligi)"
+    },
+    "Inter D'Escaldes": {
+      "p": [],
+      "n": "UEFA Konferans Ligi: 5 maçta 1G 0B 4M, 3 puan (32. sıra).",
+      "s": "ESPN Public JSON (UEFA Konferans Ligi)"
+    },
+    "AGF": {
+      "p": [],
+      "n": "UEFA Konferans Ligi: 5 maçta 2G 2B 1M, 8 puan (14. sıra).",
+      "s": "ESPN Public JSON (UEFA Konferans Ligi)"
+    },
+    "Jablonec": {
+      "p": [],
+      "n": "UEFA Konferans Ligi: 5 maçta 1G 2B 2M, 5 puan (23. sıra).",
+      "s": "ESPN Public JSON (UEFA Konferans Ligi)"
+    },
+    "Iberia 1999": {
+      "p": [],
+      "n": "UEFA Konferans Ligi: 5 maçta 1G 1B 3M, 4 puan (27. sıra).",
+      "s": "ESPN Public JSON (UEFA Konferans Ligi)"
+    },
+    "KAA Gent": {
+      "p": [],
+      "n": "UEFA Konferans Ligi: 5 maçta 2G 2B 1M, 8 puan (18. sıra).",
+      "s": "ESPN Public JSON (UEFA Konferans Ligi)"
+    },
+    "SK Brann": {
+      "p": [],
+      "n": "UEFA Konferans Ligi: 5 maçta 3G 1B 1M, 10 puan (9. sıra).",
+      "s": "ESPN Public JSON (UEFA Konferans Ligi)"
+    },
+    "Kauno Zalgiris": {
+      "p": [],
+      "n": "UEFA Konferans Ligi: 5 maçta 1G 0B 4M, 3 puan (35. sıra).",
+      "s": "ESPN Public JSON (UEFA Konferans Ligi)"
+    },
+    "Pafos": {
+      "p": [],
+      "n": "UEFA Konferans Ligi: 5 maçta 1G 1B 3M, 4 puan (29. sıra).",
+      "s": "ESPN Public JSON (UEFA Konferans Ligi)"
+    },
+    "Heart of Midlothian": {
+      "p": [],
+      "n": "UEFA Konferans Ligi: 5 maçta 1G 1B 3M, 4 puan (28. sıra).",
+      "s": "ESPN Public JSON (UEFA Konferans Ligi)"
+    },
+    "Panathinaikos": {
+      "p": [],
+      "n": "UEFA Konferans Ligi: 5 maçta 3G 0B 2M, 9 puan (11. sıra).",
+      "s": "ESPN Public JSON (UEFA Konferans Ligi)"
+    },
+    "Red Star Belgrade": {
+      "p": [],
+      "n": "UEFA Konferans Ligi: 5 maçta 2G 2B 1M, 8 puan (16. sıra).",
+      "s": "ESPN Public JSON (UEFA Konferans Ligi)"
+    },
+    "Universitatea Craiova": {
+      "p": [],
+      "n": "UEFA Konferans Ligi: 5 maçta 3G 1B 1M, 10 puan (8. sıra).",
+      "s": "ESPN Public JSON (UEFA Konferans Ligi)"
+    },
+    "F.C. København": {
+      "p": [],
+      "n": "UEFA Konferans Ligi: 5 maçta 2G 2B 1M, 8 puan (15. sıra).",
+      "s": "ESPN Public JSON (UEFA Konferans Ligi)"
+    },
+    "Udinese": {
+      "p": [],
+      "n": "Serie A: 15 maçta 2G 3B 10M, 9 puan (19. sıra).",
+      "s": "ESPN Public JSON (Serie A)"
+    },
+    "Frosinone": {
+      "p": [],
+      "n": "Serie A: 15 maçta 8G 3B 4M, 27 puan (6. sıra).",
+      "s": "ESPN Public JSON (Serie A)"
+    },
+    "Cagliari": {
+      "p": [],
+      "n": "Serie A: 15 maçta 5G 2B 8M, 17 puan (12. sıra).",
+      "s": "ESPN Public JSON (Serie A)"
+    },
+    "Venezia": {
+      "p": [],
+      "n": "Serie A: 15 maçta 3G 2B 10M, 11 puan (18. sıra).",
+      "s": "ESPN Public JSON (Serie A)"
+    },
+    "Lecce": {
+      "p": [],
+      "n": "Serie A: 15 maçta 4G 1B 10M, 13 puan (15. sıra).",
+      "s": "ESPN Public JSON (Serie A)"
+    },
+    "Sassuolo": {
+      "p": [],
+      "n": "Serie A: 15 maçta 3G 3B 9M, 12 puan (17. sıra).",
+      "s": "ESPN Public JSON (Serie A)"
+    },
+    "Bologna": {
+      "p": [],
+      "n": "Serie A: 15 maçta 6G 4B 5M, 22 puan (8. sıra).",
+      "s": "ESPN Public JSON (Serie A)"
+    },
+    "Lazio": {
+      "p": [],
+      "n": "Serie A: 14 maçta 11G 3B 0M, 36 puan (1. sıra).",
+      "s": "ESPN Public JSON (Serie A)"
+    },
+    "Roma": {
+      "p": [],
+      "n": "Serie A: 14 maçta 10G 3B 1M, 33 puan (2. sıra).",
+      "s": "ESPN Public JSON (Serie A)"
+    },
+    "Torino": {
+      "p": [],
+      "n": "Serie A: 14 maçta 4G 3B 7M, 15 puan (13. sıra).",
+      "s": "ESPN Public JSON (Serie A)"
+    },
+    "Parma": {
+      "p": [],
+      "n": "Serie A: 14 maçta 2G 2B 10M, 8 puan (20. sıra).",
+      "s": "ESPN Public JSON (Serie A)"
+    },
+    "Fiorentina": {
+      "p": [],
+      "n": "Serie A: 14 maçta 3G 3B 8M, 12 puan (16. sıra).",
+      "s": "ESPN Public JSON (Serie A)"
+    },
+    "Napoli": {
+      "p": [],
+      "n": "Serie A: 14 maçta 5G 4B 5M, 19 puan (9. sıra).",
+      "s": "ESPN Public JSON (Serie A)"
+    },
+    "Genoa": {
+      "p": [],
+      "n": "Serie A: 14 maçta 5G 2B 7M, 17 puan (11. sıra).",
+      "s": "ESPN Public JSON (Serie A)"
+    },
+    "Monza": {
+      "p": [],
+      "n": "Serie A: 14 maçta 4G 1B 9M, 13 puan (14. sıra).",
+      "s": "ESPN Public JSON (Serie A)"
+    },
+    "AJ Auxerre": {
+      "p": [],
+      "n": "Ligue 1: 14 maçta 3G 4B 7M, 13 puan (16. sıra).",
+      "s": "ESPN Public JSON (Ligue 1)"
+    },
+    "Toulouse": {
+      "p": [],
+      "n": "Ligue 1: 14 maçta 4G 6B 4M, 18 puan (12. sıra).",
+      "s": "ESPN Public JSON (Ligue 1)"
+    },
+    "PSG": {
+      "p": [],
+      "n": "Ligue 1: 14 maçta 11G 2B 1M, 35 puan (1. sıra).",
+      "s": "ESPN Public JSON (Ligue 1)"
+    },
+    "Paris FC": {
+      "p": [],
+      "n": "Ligue 1: 14 maçta 7G 3B 4M, 24 puan (3. sıra).",
+      "s": "ESPN Public JSON (Ligue 1)"
+    },
+    "Angers": {
+      "p": [],
+      "n": "Ligue 1: 14 maçta 3G 2B 9M, 11 puan (17. sıra).",
+      "s": "ESPN Public JSON (Ligue 1)"
+    },
+    "Strasbourg": {
+      "p": [],
+      "n": "Ligue 1: 14 maçta 4G 1B 9M, 13 puan (15. sıra).",
+      "s": "ESPN Public JSON (Ligue 1)"
+    },
+    "Brest": {
+      "p": [],
+      "n": "Ligue 1: 14 maçta 6G 3B 5M, 21 puan (7. sıra).",
+      "s": "ESPN Public JSON (Ligue 1)"
+    },
+    "Troyes": {
+      "p": [],
+      "n": "Ligue 1: 14 maçta 4G 2B 8M, 14 puan (14. sıra).",
+      "s": "ESPN Public JSON (Ligue 1)"
+    },
+    "Le Havre AC": {
+      "p": [],
+      "n": "Ligue 1: 14 maçta 2G 2B 10M, 8 puan (18. sıra).",
+      "s": "ESPN Public JSON (Ligue 1)"
+    },
+    "Le Mans": {
+      "p": [],
+      "n": "Ligue 1: 14 maçta 3G 6B 5M, 15 puan (13. sıra).",
+      "s": "ESPN Public JSON (Ligue 1)"
+    },
+    "Nice": {
+      "p": [],
+      "n": "Ligue 1: 14 maçta 6G 2B 6M, 20 puan (9. sıra).",
+      "s": "ESPN Public JSON (Ligue 1)"
+    },
+    "Lorient": {
+      "p": [],
+      "n": "Ligue 1: 13 maçta 5G 4B 4M, 19 puan (11. sıra).",
+      "s": "ESPN Public JSON (Ligue 1)"
     }
   },
   "R": {
@@ -5887,9 +8887,9 @@
       49
     ],
     "espn-nba-401910093": [
-      48,
+      43,
       0,
-      52
+      57
     ],
     "espn-nba-401910094": [
       54,
@@ -5897,14 +8897,14 @@
       46
     ],
     "espn-nba-401910095": [
-      33,
+      25,
       0,
-      67
+      75
     ],
     "espn-nba-401910096": [
-      44,
+      50,
       0,
-      56
+      50
     ],
     "espn-nba-401910097": [
       57,
@@ -5912,9 +8912,9 @@
       43
     ],
     "espn-nba-401910098": [
-      21,
+      22,
       0,
-      79
+      78
     ],
     "espn-nba-401910099": [
       60,
@@ -5937,14 +8937,14 @@
       16
     ],
     "espn-nba-401910103": [
-      42,
+      43,
       0,
-      58
+      57
     ],
     "espn-nba-401910104": [
-      25,
+      30,
       0,
-      75
+      70
     ],
     "espn-nba-401910105": [
       82,
@@ -5952,9 +8952,9 @@
       18
     ],
     "espn-nba-401910107": [
-      89,
+      90,
       0,
-      11
+      10
     ],
     "espn-nba-401910108": [
       33,
@@ -6027,9 +9027,9 @@
       43
     ],
     "espn-nba-401910118": [
-      51,
+      57,
       0,
-      49
+      43
     ],
     "espn-nba-401910119": [
       79,
@@ -6084,6 +9084,281 @@
     "espn-nba-401910129": [
       66,
       0,
+      34
+    ],
+    "espn-uel-401915511": [
+      37,
+      22,
+      41
+    ],
+    "espn-uel-401915500": [
+      11,
+      12,
+      77
+    ],
+    "espn-uel-401915494": [
+      85,
+      11,
+      4
+    ],
+    "espn-uel-401915499": [
+      2,
+      6,
+      92
+    ],
+    "espn-uel-401915496": [
+      21,
+      20,
+      59
+    ],
+    "espn-uel-401915495": [
+      35,
+      37,
+      28
+    ],
+    "espn-uel-401915487": [
+      22,
+      29,
+      49
+    ],
+    "espn-uel-401915498": [
+      33,
+      17,
+      50
+    ],
+    "espn-uel-401915497": [
+      46,
+      31,
+      23
+    ],
+    "espn-uel-401915493": [
+      68,
+      19,
+      13
+    ],
+    "espn-uel-401915488": [
+      73,
+      15,
+      12
+    ],
+    "n1": [
+      58,
+      22,
+      20
+    ],
+    "espn-uel-401915491": [
+      83,
+      10,
+      7
+    ],
+    "espn-uel-401915486": [
+      4,
+      8,
+      88
+    ],
+    "espn-uel-401915510": [
+      68,
+      20,
+      12
+    ],
+    "espn-uel-401915485": [
+      14,
+      18,
+      68
+    ],
+    "espn-uel-401915489": [
+      47,
+      26,
+      27
+    ],
+    "espn-uel-401915490": [
+      77,
+      12,
+      11
+    ],
+    "espn-uecl-401915731": [
+      85,
+      9,
+      6
+    ],
+    "espn-uecl-401915627": [
+      91,
+      7,
+      2
+    ],
+    "espn-uecl-401915626": [
+      49,
+      28,
+      23
+    ],
+    "espn-uecl-401915623": [
+      56,
+      25,
+      19
+    ],
+    "espn-uecl-401915614": [
+      46,
+      31,
+      23
+    ],
+    "espn-uecl-401915615": [
+      53,
+      25,
+      22
+    ],
+    "espn-uecl-401915625": [
+      31,
+      25,
+      44
+    ],
+    "espn-uecl-401915730": [
+      71,
+      19,
+      10
+    ],
+    "espn-uecl-401915729": [
+      90,
+      7,
+      3
+    ],
+    "espn-uecl-401915624": [
+      82,
+      13,
+      5
+    ],
+    "espn-uecl-401915619": [
+      8,
+      20,
+      72
+    ],
+    "espn-uecl-401915621": [
+      43,
+      38,
+      19
+    ],
+    "espn-uecl-401915618": [
+      31,
+      29,
+      40
+    ],
+    "espn-uecl-401915620": [
+      7,
+      11,
+      82
+    ],
+    "espn-uecl-401915617": [
+      30,
+      28,
+      42
+    ],
+    "espn-uecl-401915616": [
+      19,
+      20,
+      61
+    ],
+    "espn-uecl-401915622": [
+      17,
+      21,
+      62
+    ],
+    "espn-uecl-401915613": [
+      50,
+      24,
+      26
+    ],
+    "espn-seriea-401874775": [
+      12,
+      13,
+      75
+    ],
+    "espn-seriea-401874820": [
+      41,
+      36,
+      23
+    ],
+    "espn-seriea-401874982": [
+      40,
+      25,
+      35
+    ],
+    "espn-seriea-401874821": [
+      54,
+      27,
+      19
+    ],
+    "espn-seriea-401875007": [
+      35,
+      24,
+      41
+    ],
+    "espn-seriea-401874766": [
+      79,
+      12,
+      9
+    ],
+    "espn-seriea-401874761": [
+      22,
+      24,
+      54
+    ],
+    "espn-seriea-401875028": [
+      29,
+      25,
+      46
+    ],
+    "espn-seriea-401875032": [
+      57,
+      21,
+      22
+    ],
+    "espn-seriea-401874783": [
+      71,
+      17,
+      12
+    ],
+    "espn-ligue1-401876375": [
+      22,
+      22,
+      56
+    ],
+    "espn-ligue1-401876370": [
+      57,
+      24,
+      19
+    ],
+    "espn-ligue1-401876376": [
+      25,
+      22,
+      53
+    ],
+    "espn-ligue1-401876374": [
+      71,
+      18,
+      11
+    ],
+    "espn-ligue1-401876373": [
+      30,
+      25,
+      45
+    ],
+    "espn-ligue1-401876371": [
+      40,
+      23,
+      37
+    ],
+    "espn-ligue1-401876372": [
+      28,
+      38,
+      34
+    ],
+    "espn-ligue1-401876369": [
+      34,
+      22,
+      44
+    ],
+    "espn-ligue1-401876368": [
+      40,
+      26,
       34
     ]
   },
@@ -6251,7 +9526,15 @@
     "espn-nba-401910097": 58,
     "espn-nba-401910099": 58,
     "espn-nba-401910128": 95,
-    "espn-nba-401910127": 88
+    "espn-nba-401910127": 88,
+    "espn-uecl-401915627": 91,
+    "espn-uecl-401915729": 90,
+    "espn-uecl-401915731": 85,
+    "espn-uecl-401915624": 82,
+    "espn-uecl-401915620": 82,
+    "espn-uecl-401915623": 81,
+    "espn-seriea-401875032": 78,
+    "espn-seriea-401874783": 71
   },
   "NOTE": {
     "f1": "Fenerbahçe’yi %65 favori gördüm ama LASK evinde iki gol atıp 2-2 kaldı. Fenerbahçe’nin bir önceki lig maçı da 2-2 bitmişti. Sıralama ve forma baktım, takımın deplasmandaki savunma açıklarını hafife aldım. Aynı maçta 1.5 üst fikri tutardı, sadece sonuç bahsi tutmadı.",
@@ -6261,7 +9544,1916 @@
     "k4": "Lakers evinde favoriydi ama 1 sayı farkla kaybetti (119–120). Bir sonraki kuponda NBA bahsi sayısını azaltacağım."
   },
   "meta": {
-    "updatedAt": "2026-12-13T01:07:26.711Z",
+    "updatedAt": "2026-12-13T02:52:00.817Z",
     "source": "ESPN Public JSON"
+  },
+  "STANDINGS": {
+    "tr": {
+      "label": "Süper Lig",
+      "rows": [
+        [
+          "Galatasaray",
+          12,
+          2,
+          1,
+          18,
+          38
+        ],
+        [
+          "Trabzonspor",
+          11,
+          1,
+          2,
+          23,
+          34
+        ],
+        [
+          "Amed SK",
+          9,
+          3,
+          3,
+          16,
+          30
+        ],
+        [
+          "Beşiktaş",
+          9,
+          2,
+          3,
+          17,
+          29
+        ],
+        [
+          "Kasımpaşa",
+          7,
+          6,
+          2,
+          7,
+          27
+        ],
+        [
+          "Fenerbahçe",
+          7,
+          3,
+          4,
+          22,
+          24
+        ],
+        [
+          "Başakşehir",
+          7,
+          3,
+          4,
+          8,
+          24
+        ],
+        [
+          "Kocaelispor",
+          7,
+          3,
+          4,
+          5,
+          24
+        ],
+        [
+          "Çaykur Rizespor",
+          6,
+          2,
+          6,
+          -1,
+          20
+        ],
+        [
+          "Göztepe",
+          5,
+          4,
+          5,
+          3,
+          19
+        ],
+        [
+          "Çorum FK",
+          5,
+          1,
+          9,
+          -10,
+          16
+        ],
+        [
+          "Gençlerbirliği",
+          4,
+          3,
+          7,
+          -10,
+          15
+        ],
+        [
+          "Erzurumspor FK",
+          4,
+          3,
+          8,
+          -12,
+          15
+        ],
+        [
+          "Konyaspor",
+          4,
+          2,
+          8,
+          -7,
+          14
+        ],
+        [
+          "Alanyaspor",
+          3,
+          4,
+          8,
+          -12,
+          13
+        ],
+        [
+          "Samsunspor",
+          4,
+          1,
+          10,
+          -17,
+          13
+        ],
+        [
+          "Gaziantep FK",
+          2,
+          2,
+          10,
+          -14,
+          8
+        ],
+        [
+          "Eyüpspor",
+          1,
+          1,
+          13,
+          -36,
+          4
+        ]
+      ]
+    },
+    "ucl": {
+      "label": "Şampiyonlar Ligi",
+      "rows": [
+        [
+          "Real Madrid",
+          6,
+          0,
+          0,
+          12,
+          18
+        ],
+        [
+          "Barcelona",
+          5,
+          0,
+          1,
+          12,
+          15
+        ],
+        [
+          "PSG",
+          4,
+          2,
+          0,
+          15,
+          14
+        ],
+        [
+          "Como",
+          4,
+          1,
+          1,
+          14,
+          13
+        ],
+        [
+          "Real Betis",
+          4,
+          1,
+          1,
+          4,
+          13
+        ],
+        [
+          "Borussia Dortmund",
+          4,
+          1,
+          1,
+          3,
+          13
+        ],
+        [
+          "Liverpool",
+          4,
+          0,
+          2,
+          6,
+          12
+        ],
+        [
+          "Sporting",
+          3,
+          2,
+          1,
+          4,
+          11
+        ],
+        [
+          "Arsenal",
+          3,
+          2,
+          1,
+          3,
+          11
+        ],
+        [
+          "Aston Villa",
+          3,
+          1,
+          2,
+          5,
+          10
+        ],
+        [
+          "Manchester City",
+          3,
+          1,
+          2,
+          4,
+          10
+        ],
+        [
+          "Galatasaray",
+          3,
+          1,
+          2,
+          0,
+          10
+        ],
+        [
+          "Inter",
+          3,
+          0,
+          3,
+          3,
+          9
+        ],
+        [
+          "Porto",
+          3,
+          0,
+          3,
+          1,
+          9
+        ],
+        [
+          "Club Brugge",
+          3,
+          0,
+          3,
+          0,
+          9
+        ],
+        [
+          "Villarreal",
+          3,
+          0,
+          3,
+          -3,
+          9
+        ],
+        [
+          "Fenerbahçe",
+          2,
+          3,
+          1,
+          -4,
+          9
+        ],
+        [
+          "Bayern Münih",
+          2,
+          2,
+          2,
+          4,
+          8
+        ],
+        [
+          "Atlético Madrid",
+          2,
+          2,
+          2,
+          1,
+          8
+        ],
+        [
+          "Manchester United",
+          2,
+          2,
+          2,
+          0,
+          8
+        ],
+        [
+          "Shakhtar Donetsk",
+          2,
+          1,
+          3,
+          2,
+          7
+        ],
+        [
+          "LASK Linz",
+          2,
+          1,
+          3,
+          0,
+          7
+        ],
+        [
+          "VfB Stuttgart",
+          2,
+          1,
+          3,
+          0,
+          7
+        ],
+        [
+          "Viking FK",
+          2,
+          1,
+          3,
+          -2,
+          7
+        ],
+        [
+          "Napoli",
+          2,
+          1,
+          3,
+          -4,
+          7
+        ],
+        [
+          "RB Leipzig",
+          2,
+          1,
+          3,
+          -4,
+          7
+        ],
+        [
+          "Lille",
+          2,
+          1,
+          3,
+          -4,
+          7
+        ],
+        [
+          "Bodo/Glimt",
+          2,
+          1,
+          3,
+          -8,
+          7
+        ],
+        [
+          "Roma",
+          1,
+          3,
+          2,
+          2,
+          6
+        ],
+        [
+          "Lens",
+          2,
+          0,
+          4,
+          -10,
+          6
+        ],
+        [
+          "PSV Eindhoven",
+          1,
+          2,
+          3,
+          -5,
+          5
+        ],
+        [
+          "Slavia Prague",
+          1,
+          1,
+          4,
+          -3,
+          4
+        ],
+        [
+          "AEK Athens",
+          1,
+          1,
+          4,
+          -7,
+          4
+        ],
+        [
+          "Feyenoord Rotterdam",
+          1,
+          0,
+          5,
+          -9,
+          3
+        ],
+        [
+          "Sabah FK",
+          1,
+          0,
+          5,
+          -11,
+          3
+        ],
+        [
+          "Slovan Bratislava",
+          0,
+          0,
+          6,
+          -21,
+          0
+        ]
+      ]
+    },
+    "uel": {
+      "label": "UEFA Avrupa Ligi",
+      "rows": [
+        [
+          "Juventus",
+          5,
+          1,
+          0,
+          14,
+          16
+        ],
+        [
+          "Bayer Leverkusen",
+          5,
+          0,
+          1,
+          13,
+          15
+        ],
+        [
+          "Benfica",
+          5,
+          0,
+          1,
+          11,
+          15
+        ],
+        [
+          "AFC Bournemouth",
+          5,
+          0,
+          1,
+          9,
+          15
+        ],
+        [
+          "Ferencvaros",
+          4,
+          1,
+          1,
+          7,
+          13
+        ],
+        [
+          "NEC Nijmegen",
+          4,
+          1,
+          1,
+          2,
+          13
+        ],
+        [
+          "Union St.-Gilloise",
+          3,
+          3,
+          0,
+          8,
+          12
+        ],
+        [
+          "AZ Alkmaar",
+          4,
+          0,
+          2,
+          6,
+          12
+        ],
+        [
+          "Olympiacos",
+          3,
+          2,
+          1,
+          1,
+          11
+        ],
+        [
+          "TSG Hoffenheim",
+          3,
+          1,
+          2,
+          5,
+          10
+        ],
+        [
+          "Beşiktaş",
+          3,
+          1,
+          2,
+          0,
+          10
+        ],
+        [
+          "RB Salzburg",
+          3,
+          1,
+          2,
+          -2,
+          10
+        ],
+        [
+          "Crystal Palace",
+          2,
+          3,
+          1,
+          4,
+          9
+        ],
+        [
+          "Milan",
+          3,
+          0,
+          3,
+          2,
+          9
+        ],
+        [
+          "Anderlecht",
+          3,
+          0,
+          3,
+          2,
+          9
+        ],
+        [
+          "Viktoria Plzen",
+          3,
+          0,
+          3,
+          1,
+          9
+        ],
+        [
+          "Stade Rennais",
+          2,
+          3,
+          1,
+          0,
+          9
+        ],
+        [
+          "Lyon",
+          2,
+          3,
+          1,
+          -1,
+          9
+        ],
+        [
+          "Celtic",
+          3,
+          0,
+          3,
+          -3,
+          9
+        ],
+        [
+          "Real Sociedad",
+          2,
+          2,
+          2,
+          5,
+          8
+        ],
+        [
+          "Levski Sofia",
+          2,
+          2,
+          2,
+          0,
+          8
+        ],
+        [
+          "Sunderland",
+          2,
+          2,
+          2,
+          -3,
+          8
+        ],
+        [
+          "Dinamo Zagreb",
+          2,
+          1,
+          3,
+          -2,
+          7
+        ],
+        [
+          "Marseille",
+          2,
+          1,
+          3,
+          -3,
+          7
+        ],
+        [
+          "Torreense",
+          2,
+          0,
+          4,
+          -4,
+          6
+        ],
+        [
+          "NK Celje",
+          1,
+          3,
+          2,
+          -4,
+          6
+        ],
+        [
+          "Omonia Nicosia",
+          2,
+          0,
+          4,
+          -5,
+          6
+        ],
+        [
+          "OFI Crete",
+          2,
+          0,
+          4,
+          -6,
+          6
+        ],
+        [
+          "Jagiellonia Bialystok",
+          1,
+          2,
+          3,
+          -3,
+          5
+        ],
+        [
+          "Lech Poznan",
+          1,
+          2,
+          3,
+          -9,
+          5
+        ],
+        [
+          "Sparta Prague",
+          1,
+          1,
+          4,
+          -3,
+          4
+        ],
+        [
+          "Celta Vigo",
+          1,
+          1,
+          4,
+          -3,
+          4
+        ],
+        [
+          "SK Sturm Graz",
+          1,
+          1,
+          4,
+          -6,
+          4
+        ],
+        [
+          "Lillestrom",
+          0,
+          3,
+          3,
+          -8,
+          3
+        ],
+        [
+          "Hapoel Be'er",
+          0,
+          1,
+          5,
+          -12,
+          1
+        ],
+        [
+          "Ararat-Armenia",
+          0,
+          0,
+          6,
+          -13,
+          0
+        ]
+      ]
+    },
+    "uecl": {
+      "label": "UEFA Konferans Ligi",
+      "rows": [
+        [
+          "Monaco",
+          4,
+          1,
+          0,
+          7,
+          13
+        ],
+        [
+          "Sint-Truidense",
+          4,
+          1,
+          0,
+          7,
+          13
+        ],
+        [
+          "Trabzonspor",
+          4,
+          0,
+          1,
+          6,
+          12
+        ],
+        [
+          "SC Freiburg",
+          4,
+          0,
+          1,
+          1,
+          12
+        ],
+        [
+          "Brighton & Hove Albion",
+          3,
+          2,
+          0,
+          9,
+          11
+        ],
+        [
+          "Atalanta",
+          3,
+          1,
+          1,
+          6,
+          10
+        ],
+        [
+          "FC Lugano",
+          3,
+          1,
+          1,
+          5,
+          10
+        ],
+        [
+          "Universitatea Craiova",
+          3,
+          1,
+          1,
+          3,
+          10
+        ],
+        [
+          "SK Brann",
+          3,
+          1,
+          1,
+          2,
+          10
+        ],
+        [
+          "Ajax Amsterdam",
+          3,
+          0,
+          2,
+          8,
+          9
+        ],
+        [
+          "Panathinaikos",
+          3,
+          0,
+          2,
+          4,
+          9
+        ],
+        [
+          "FC Twente",
+          3,
+          0,
+          2,
+          4,
+          9
+        ],
+        [
+          "FC Nordsjælland",
+          2,
+          2,
+          1,
+          3,
+          8
+        ],
+        [
+          "AGF",
+          2,
+          2,
+          1,
+          3,
+          8
+        ],
+        [
+          "F.C. København",
+          2,
+          2,
+          1,
+          2,
+          8
+        ],
+        [
+          "Red Star Belgrade",
+          2,
+          2,
+          1,
+          1,
+          8
+        ],
+        [
+          "Egnatia",
+          2,
+          2,
+          1,
+          1,
+          8
+        ],
+        [
+          "KAA Gent",
+          2,
+          2,
+          1,
+          0,
+          8
+        ],
+        [
+          "Braga",
+          2,
+          1,
+          2,
+          2,
+          7
+        ],
+        [
+          "Mjällby AIF",
+          2,
+          1,
+          2,
+          2,
+          7
+        ],
+        [
+          "FC Midtjylland",
+          2,
+          1,
+          2,
+          0,
+          7
+        ],
+        [
+          "Hajduk Split",
+          2,
+          0,
+          3,
+          -5,
+          6
+        ],
+        [
+          "Jablonec",
+          1,
+          2,
+          2,
+          -1,
+          5
+        ],
+        [
+          "Kairat Almaty",
+          1,
+          2,
+          2,
+          -6,
+          5
+        ],
+        [
+          "Getafe",
+          1,
+          1,
+          3,
+          -2,
+          4
+        ],
+        [
+          "CSKA Sofia",
+          1,
+          1,
+          3,
+          -2,
+          4
+        ],
+        [
+          "Iberia 1999",
+          1,
+          1,
+          3,
+          -3,
+          4
+        ],
+        [
+          "Heart of Midlothian",
+          1,
+          1,
+          3,
+          -4,
+          4
+        ],
+        [
+          "Pafos",
+          1,
+          1,
+          3,
+          -5,
+          4
+        ],
+        [
+          "Borac Banja Luka",
+          1,
+          0,
+          4,
+          -3,
+          3
+        ],
+        [
+          "FC Thun",
+          1,
+          0,
+          4,
+          -5,
+          3
+        ],
+        [
+          "Inter D'Escaldes",
+          1,
+          0,
+          4,
+          -6,
+          3
+        ],
+        [
+          "Riga FC",
+          0,
+          3,
+          2,
+          -7,
+          3
+        ],
+        [
+          "Lincoln Red Imps",
+          1,
+          0,
+          4,
+          -8,
+          3
+        ],
+        [
+          "Kauno Zalgiris",
+          1,
+          0,
+          4,
+          -10,
+          3
+        ],
+        [
+          "KuPS Kuopio",
+          0,
+          1,
+          4,
+          -9,
+          1
+        ]
+      ]
+    },
+    "epl": {
+      "label": "Premier Lig",
+      "rows": [
+        [
+          "Arsenal",
+          9,
+          4,
+          1,
+          10,
+          31
+        ],
+        [
+          "Manchester City",
+          8,
+          4,
+          3,
+          10,
+          28
+        ],
+        [
+          "Liverpool",
+          7,
+          5,
+          3,
+          6,
+          26
+        ],
+        [
+          "Brentford",
+          6,
+          7,
+          2,
+          15,
+          25
+        ],
+        [
+          "Brighton & Hove Albion",
+          7,
+          3,
+          4,
+          16,
+          24
+        ],
+        [
+          "Leeds United",
+          6,
+          6,
+          3,
+          7,
+          24
+        ],
+        [
+          "Chelsea",
+          7,
+          2,
+          6,
+          3,
+          23
+        ],
+        [
+          "AFC Bournemouth",
+          6,
+          4,
+          4,
+          3,
+          22
+        ],
+        [
+          "Newcastle United",
+          6,
+          4,
+          5,
+          1,
+          22
+        ],
+        [
+          "Hull City",
+          5,
+          6,
+          3,
+          5,
+          21
+        ],
+        [
+          "Tottenham Hotspur",
+          5,
+          5,
+          4,
+          3,
+          20
+        ],
+        [
+          "Aston Villa",
+          4,
+          7,
+          3,
+          -2,
+          19
+        ],
+        [
+          "Everton",
+          4,
+          6,
+          4,
+          -3,
+          18
+        ],
+        [
+          "Coventry City",
+          5,
+          0,
+          9,
+          -11,
+          15
+        ],
+        [
+          "Nottingham Forest",
+          3,
+          5,
+          6,
+          -5,
+          14
+        ],
+        [
+          "Fulham",
+          2,
+          7,
+          6,
+          -5,
+          13
+        ],
+        [
+          "Sunderland",
+          3,
+          3,
+          8,
+          -11,
+          12
+        ],
+        [
+          "Ipswich Town",
+          3,
+          3,
+          9,
+          -13,
+          12
+        ],
+        [
+          "Manchester United",
+          2,
+          5,
+          7,
+          -12,
+          11
+        ],
+        [
+          "Crystal Palace",
+          2,
+          2,
+          10,
+          -17,
+          8
+        ]
+      ]
+    },
+    "laliga": {
+      "label": "La Liga",
+      "rows": [
+        [
+          "Barcelona",
+          16,
+          0,
+          1,
+          50,
+          48
+        ],
+        [
+          "Real Madrid",
+          12,
+          1,
+          3,
+          25,
+          37
+        ],
+        [
+          "Atlético Madrid",
+          11,
+          1,
+          4,
+          15,
+          34
+        ],
+        [
+          "Real Betis",
+          9,
+          4,
+          3,
+          5,
+          31
+        ],
+        [
+          "Sevilla",
+          7,
+          5,
+          4,
+          5,
+          26
+        ],
+        [
+          "Villarreal",
+          7,
+          3,
+          6,
+          6,
+          24
+        ],
+        [
+          "Athletic Club",
+          6,
+          5,
+          4,
+          9,
+          23
+        ],
+        [
+          "Real Sociedad",
+          7,
+          1,
+          8,
+          -8,
+          22
+        ],
+        [
+          "Alavés",
+          5,
+          6,
+          5,
+          1,
+          21
+        ],
+        [
+          "Racing Santander",
+          6,
+          3,
+          7,
+          -11,
+          21
+        ],
+        [
+          "Osasuna",
+          5,
+          4,
+          6,
+          -8,
+          19
+        ],
+        [
+          "Deportivo",
+          4,
+          6,
+          5,
+          -4,
+          18
+        ],
+        [
+          "Rayo Vallecano",
+          5,
+          3,
+          8,
+          -12,
+          18
+        ],
+        [
+          "Espanyol",
+          4,
+          5,
+          6,
+          0,
+          17
+        ],
+        [
+          "Valencia",
+          4,
+          4,
+          7,
+          -8,
+          16
+        ],
+        [
+          "Celta Vigo",
+          2,
+          7,
+          6,
+          -5,
+          13
+        ],
+        [
+          "Levante",
+          2,
+          7,
+          7,
+          -8,
+          13
+        ],
+        [
+          "Getafe",
+          3,
+          4,
+          8,
+          -16,
+          13
+        ],
+        [
+          "Elche",
+          2,
+          6,
+          8,
+          -9,
+          12
+        ],
+        [
+          "Málaga",
+          0,
+          5,
+          11,
+          -27,
+          5
+        ]
+      ]
+    },
+    "buli": {
+      "label": "Bundesliga",
+      "rows": [
+        [
+          "Borussia Dortmund",
+          9,
+          3,
+          1,
+          12,
+          30
+        ],
+        [
+          "Bayern Münih",
+          7,
+          5,
+          0,
+          21,
+          26
+        ],
+        [
+          "Bayer Leverkusen",
+          8,
+          1,
+          3,
+          10,
+          25
+        ],
+        [
+          "SC Freiburg",
+          7,
+          3,
+          2,
+          11,
+          24
+        ],
+        [
+          "RB Leipzig",
+          7,
+          1,
+          5,
+          13,
+          22
+        ],
+        [
+          "Eintracht Frankfurt",
+          5,
+          5,
+          3,
+          -3,
+          20
+        ],
+        [
+          "Werder Bremen",
+          5,
+          4,
+          3,
+          5,
+          19
+        ],
+        [
+          "SV Elversberg",
+          6,
+          1,
+          6,
+          -1,
+          19
+        ],
+        [
+          "FC Augsburg",
+          5,
+          3,
+          5,
+          6,
+          18
+        ],
+        [
+          "VfB Stuttgart",
+          5,
+          2,
+          6,
+          -2,
+          17
+        ],
+        [
+          "FC Cologne",
+          4,
+          4,
+          5,
+          2,
+          16
+        ],
+        [
+          "Mainz",
+          5,
+          1,
+          6,
+          0,
+          16
+        ],
+        [
+          "Hamburg SV",
+          5,
+          1,
+          7,
+          -15,
+          16
+        ],
+        [
+          "SC Paderborn 07",
+          3,
+          4,
+          6,
+          -4,
+          13
+        ],
+        [
+          "TSG Hoffenheim",
+          4,
+          1,
+          7,
+          -6,
+          13
+        ],
+        [
+          "Schalke 04",
+          2,
+          4,
+          7,
+          -12,
+          10
+        ],
+        [
+          "1. FC Union Berlin",
+          1,
+          4,
+          8,
+          -21,
+          7
+        ],
+        [
+          "Borussia Mönchengladbach",
+          1,
+          3,
+          9,
+          -16,
+          6
+        ]
+      ]
+    },
+    "seriea": {
+      "label": "Serie A",
+      "rows": [
+        [
+          "Lazio",
+          11,
+          3,
+          0,
+          20,
+          36
+        ],
+        [
+          "Roma",
+          10,
+          3,
+          1,
+          28,
+          33
+        ],
+        [
+          "Inter",
+          10,
+          3,
+          1,
+          19,
+          33
+        ],
+        [
+          "Milan",
+          10,
+          3,
+          1,
+          16,
+          33
+        ],
+        [
+          "Como",
+          10,
+          2,
+          3,
+          12,
+          32
+        ],
+        [
+          "Frosinone",
+          8,
+          3,
+          4,
+          9,
+          27
+        ],
+        [
+          "Juventus",
+          7,
+          3,
+          4,
+          8,
+          24
+        ],
+        [
+          "Bologna",
+          6,
+          4,
+          5,
+          2,
+          22
+        ],
+        [
+          "Napoli",
+          5,
+          4,
+          5,
+          4,
+          19
+        ],
+        [
+          "Atalanta",
+          5,
+          4,
+          5,
+          -2,
+          19
+        ],
+        [
+          "Genoa",
+          5,
+          2,
+          7,
+          -7,
+          17
+        ],
+        [
+          "Cagliari",
+          5,
+          2,
+          8,
+          -10,
+          17
+        ],
+        [
+          "Torino",
+          4,
+          3,
+          7,
+          -4,
+          15
+        ],
+        [
+          "Monza",
+          4,
+          1,
+          9,
+          -7,
+          13
+        ],
+        [
+          "Lecce",
+          4,
+          1,
+          10,
+          -14,
+          13
+        ],
+        [
+          "Fiorentina",
+          3,
+          3,
+          8,
+          -10,
+          12
+        ],
+        [
+          "Sassuolo",
+          3,
+          3,
+          9,
+          -15,
+          12
+        ],
+        [
+          "Venezia",
+          3,
+          2,
+          10,
+          -16,
+          11
+        ],
+        [
+          "Udinese",
+          2,
+          3,
+          10,
+          -17,
+          9
+        ],
+        [
+          "Parma",
+          2,
+          2,
+          10,
+          -16,
+          8
+        ]
+      ]
+    },
+    "ligue1": {
+      "label": "Ligue 1",
+      "rows": [
+        [
+          "PSG",
+          11,
+          2,
+          1,
+          19,
+          35
+        ],
+        [
+          "Marseille",
+          8,
+          0,
+          5,
+          10,
+          24
+        ],
+        [
+          "Paris FC",
+          7,
+          3,
+          4,
+          8,
+          24
+        ],
+        [
+          "Lyon",
+          7,
+          2,
+          4,
+          6,
+          23
+        ],
+        [
+          "Monaco",
+          6,
+          5,
+          2,
+          5,
+          23
+        ],
+        [
+          "Lille",
+          6,
+          4,
+          3,
+          5,
+          22
+        ],
+        [
+          "Brest",
+          6,
+          3,
+          5,
+          6,
+          21
+        ],
+        [
+          "Lens",
+          6,
+          2,
+          6,
+          5,
+          20
+        ],
+        [
+          "Nice",
+          6,
+          2,
+          6,
+          3,
+          20
+        ],
+        [
+          "Stade Rennais",
+          6,
+          2,
+          5,
+          0,
+          20
+        ],
+        [
+          "Lorient",
+          5,
+          4,
+          4,
+          1,
+          19
+        ],
+        [
+          "Toulouse",
+          4,
+          6,
+          4,
+          0,
+          18
+        ],
+        [
+          "Le Mans",
+          3,
+          6,
+          5,
+          -7,
+          15
+        ],
+        [
+          "Troyes",
+          4,
+          2,
+          8,
+          -11,
+          14
+        ],
+        [
+          "Strasbourg",
+          4,
+          1,
+          9,
+          -6,
+          13
+        ],
+        [
+          "AJ Auxerre",
+          3,
+          4,
+          7,
+          -13,
+          13
+        ],
+        [
+          "Angers",
+          3,
+          2,
+          9,
+          -17,
+          11
+        ],
+        [
+          "Le Havre AC",
+          2,
+          2,
+          10,
+          -14,
+          8
+        ]
+      ]
+    }
+  },
+  "NOTIFIED": {
+    "f1": {
+      "res": "m",
+      "at": "2026-12-13T02:52:00.526Z"
+    },
+    "f2": {
+      "res": "t",
+      "at": "2026-12-13T02:52:00.526Z"
+    },
+    "n1": {
+      "res": "t",
+      "at": "2026-12-13T02:52:00.526Z"
+    },
+    "s4": {
+      "res": "t",
+      "at": "2026-12-13T02:52:00.526Z"
+    },
+    "s1": {
+      "res": "t",
+      "at": "2026-12-13T02:52:00.526Z"
+    },
+    "h1": {
+      "res": "m",
+      "at": "2026-12-13T02:52:00.526Z"
+    },
+    "l1": {
+      "res": "t",
+      "at": "2026-12-13T02:52:00.526Z"
+    },
+    "s2": {
+      "res": "t",
+      "at": "2026-12-13T02:52:00.526Z"
+    },
+    "d1": {
+      "res": "t",
+      "at": "2026-12-13T02:52:00.526Z"
+    },
+    "p1": {
+      "res": "t",
+      "at": "2026-12-13T02:52:00.526Z"
+    },
+    "a1": {
+      "res": "t",
+      "at": "2026-12-13T02:52:00.526Z"
+    },
+    "a2": {
+      "res": "t",
+      "at": "2026-12-13T02:52:00.526Z"
+    },
+    "b1": {
+      "res": "t",
+      "at": "2026-12-13T02:52:00.526Z"
+    },
+    "k1": {
+      "res": "m",
+      "at": "2026-12-13T02:52:00.527Z"
+    },
+    "k2": {
+      "res": "t",
+      "at": "2026-12-13T02:52:00.527Z"
+    },
+    "k3": {
+      "res": "m",
+      "at": "2026-12-13T02:52:00.527Z"
+    },
+    "k4": {
+      "res": "m",
+      "at": "2026-12-13T02:52:00.527Z"
+    },
+    "k5": {
+      "res": "t",
+      "at": "2026-12-13T02:52:00.527Z"
+    },
+    "espn-nba-401910090": {
+      "res": "t",
+      "at": "2026-12-13T02:52:00.527Z"
+    },
+    "t1": {
+      "res": "t",
+      "at": "2026-12-13T02:52:00.527Z"
+    },
+    "t2": {
+      "res": "t",
+      "at": "2026-12-13T02:52:00.527Z"
+    }
   }
 }
