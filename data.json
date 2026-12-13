@@ -720,8 +720,8 @@
           ],
           "v": "Dengeli maç. Başakşehir 7 galibiyetle 6. sırada ama 22 gol yedi. Rizespor 9. sırada, averajı −1.",
           "fm": [
-            "DWWWL",
-            "WWWWD"
+            "WWWLW",
+            "WWWDL"
           ],
           "fnote": "Çaykur Rizespor 14 maçta 6G 2B 6M (20 puan, 9. sıra). Başakşehir 14 maçta 7G 3B 4M (24 puan, 6. sıra).",
           "bf": [
@@ -733,7 +733,8 @@
               "2.5 üst",
               "Orta"
             ]
-          ]
+          ],
+          "fin": "2–0"
         },
         {
           "id": "s7",
@@ -768,8 +769,8 @@
           ],
           "v": "Göztepe 24 gol attı. Konyaspor 14. sırada, sadece 12 gol attı.",
           "fm": [
-            "WLWLD",
-            "LLLWW"
+            "LWLDW",
+            "LLWWL"
           ],
           "fnote": "Göztepe 14 maçta 5G 4B 5M (19 puan, 10. sıra). Konyaspor 14 maçta 4G 2B 8M (14 puan, 14. sıra).",
           "bf": [
@@ -781,7 +782,8 @@
               "1X (Göztepe kazanır ya da berabere)",
               "Yüksek"
             ]
-          ]
+          ],
+          "fin": "3–1"
         },
         {
           "id": "s8",
@@ -810,9 +812,9 @@
             }
           ],
           "pr": [
-            37,
+            38,
             24,
-            39
+            38
           ],
           "v": "Dengeli maç. Fenerbahçe’de Asensio sakat ve teknik direktör Belözoğlu cezalı. Trabzonspor ligin en iyi savunması (8 gol yedi) ve son 5 maçını kazandı.",
           "c": 1,
@@ -1161,7 +1163,8 @@
               "3.5 alt",
               "Düşük"
             ]
-          ]
+          ],
+          "fin": "4–1"
         },
         {
           "id": "espn-ucl-401915282",
@@ -1632,7 +1635,8 @@
               "3.5 alt",
               "Düşük"
             ]
-          ]
+          ],
+          "fin": "2–1"
         },
         {
           "id": "espn-epl-401878741",
@@ -1677,7 +1681,8 @@
               "3.5 alt",
               "Düşük"
             ]
-          ]
+          ],
+          "fin": "2–2"
         },
         {
           "id": "espn-epl-401879208",
@@ -1686,9 +1691,9 @@
           "h": "Coventry City",
           "a": "Aston Villa",
           "pr": [
-            27,
+            28,
             24,
-            49
+            48
           ],
           "v": "Dengeli eşleşme, önde görünen taraf: Aston Villa (%48).",
           "c": 2,
@@ -1961,7 +1966,8 @@
               "2.5 üst",
               "Düşük"
             ]
-          ]
+          ],
+          "fin": "2–2"
         },
         {
           "id": "espn-laliga-401882774",
@@ -2011,9 +2017,9 @@
           "h": "Real Sociedad",
           "a": "Getafe",
           "pr": [
-            61,
+            60,
             23,
-            16
+            17
           ],
           "v": "Dengeli eşleşme, önde görünen taraf: Real Sociedad (%61).",
           "c": 3,
@@ -2383,7 +2389,8 @@
               "2.5 üst",
               "Orta"
             ]
-          ]
+          ],
+          "fin": "1–4"
         },
         {
           "id": "espn-buli-401884707",
@@ -2392,9 +2399,9 @@
           "h": "TSG Hoffenheim",
           "a": "Bayern Münih",
           "pr": [
-            13,
+            14,
             15,
-            72
+            71
           ],
           "v": "Bayern Münih deplasmanda favori. Beklenen gol: 0.89 – 3.20.",
           "c": 3,
@@ -4398,7 +4405,8 @@
               "Karşılıklı gol var",
               "Düşük"
             ]
-          ]
+          ],
+          "fin": "3–3"
         },
         {
           "id": "espn-seriea-401874761",
@@ -4407,9 +4415,9 @@
           "h": "Parma",
           "a": "Fiorentina",
           "pr": [
-            23,
+            22,
             24,
-            53
+            54
           ],
           "v": "Dengeli eşleşme, önde görünen taraf: Fiorentina (%54).",
           "c": 2,
@@ -4907,7 +4915,8 @@
               "3.5 alt",
               "Düşük"
             ]
-          ]
+          ],
+          "fin": "2–0"
         },
         {
           "id": "espn-ligue1-401876369",
@@ -4916,9 +4925,9 @@
           "h": "Stade Rennais",
           "a": "Monaco",
           "pr": [
-            35,
+            34,
             22,
-            43
+            44
           ],
           "v": "Dengeli eşleşme, önde görünen taraf: Monaco (%44).",
           "c": 1,
@@ -5996,9 +6005,9 @@
           "h": "San Antonio Spurs",
           "a": "LA Clippers",
           "pr": [
-            84,
+            85,
             0,
-            16
+            15
           ],
           "bn": [
             [
@@ -7220,10 +7229,10 @@
       "13T16:00",
       "Çaykur Rizespor",
       "Başakşehir",
-      20,
+      23,
       24,
-      43,
-      50,
+      47,
+      47,
       [
         35,
         21,
@@ -7235,10 +7244,10 @@
       "13T16:00",
       "Göztepe",
       "Konyaspor",
-      19,
+      22,
       14,
-      36,
-      29,
+      40,
+      27,
       [
         60,
         23,
@@ -7255,9 +7264,9 @@
       50,
       79,
       [
-        37,
+        38,
         24,
-        39
+        38
       ],
       "Dengeli maç. Fenerbahçe’de Asensio sakat ve teknik direktör Belözoğlu cezalı. Trabzonspor ligin en iyi savunması (8 gol yedi) ve son 5 maçını kazandı."
     ],
@@ -7338,25 +7347,25 @@
       "Başakşehir",
       7,
       3,
-      4,
-      8,
+      5,
+      6,
       24
     ],
     [
       "Çaykur Rizespor",
-      6,
+      7,
       2,
       6,
-      -1,
-      20
+      1,
+      23
     ],
     [
       "Göztepe",
-      5,
+      6,
       4,
       5,
-      3,
-      19
+      5,
+      22
     ],
     [
       "Çorum FK",
@@ -7386,8 +7395,8 @@
       "Konyaspor",
       4,
       2,
-      8,
-      -7,
+      9,
+      -9,
       14
     ],
     [
@@ -7458,7 +7467,7 @@
         ]
       ],
       "n": "Teknik direktör Emre Belözoğlu sarı kart cezasıyla Trabzonspor maçında kulübede olamayacak. Nathan Aké baldır kası sakatlığı yaşıyor, ancak haber 25 gün öncesine ait, güncel durumu doğrulayamadım. | Süper Lig: 14 maçta 7G 3B 4M, averaj +22, 24 puan (7. sıra).",
-      "s": "Sporkolik, Doğayıdınle (14. hafta), Mackolik, beIN SPORTS, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
+      "s": "Sporkolik, Doğayıdınle (14. hafta), Mackolik, beIN SPORTS, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
     },
     "Trabzonspor": {
       "p": [
@@ -7476,7 +7485,7 @@
         ]
       ],
       "n": "Ligin en iyi savunması: 14 maçta 8 gol yedi. Salah’ın gol sayısı kaynaklarda 9 ve 10 diye farklı görünüyor. Sarı kart cezası riski olan oyuncular var, isimlerini doğrulayamadım. | Süper Lig: 14 maçta 11G 1B 2M, averaj +23, 34 puan (2. sıra).",
-      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
+      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
     },
     "Galatasaray": {
       "p": [
@@ -7494,7 +7503,7 @@
         ]
       ],
       "n": "Kart ve sakatlık bilgisi doğrulanamadı. | Süper Lig: 15 maçta 12G 2B 1M, averaj +18, 38 puan (1. sıra).",
-      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
+      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
     },
     "Beşiktaş": {
       "p": [
@@ -7518,7 +7527,7 @@
         ]
       ],
       "n": "Vlahović’in gol sayısı kaynaklarda 12 ve 13 diye farklı. Avrupa Ligi’nde Rashica da kadroda yok. | Süper Lig: 14 maçta 9G 2B 3M, averaj +17, 29 puan (4. sıra).",
-      "s": "Mackolik, Ajansspor, Sporkolik, Doğayıdınle, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
+      "s": "Mackolik, Ajansspor, Sporkolik, Doğayıdınle, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
     },
     "Manchester City": {
       "p": [
@@ -7623,7 +7632,7 @@
     },
     "Başakşehir": {
       "p": [],
-      "n": "Süper Lig güncel durum: 14 maçta 7G 3B 4M, averaj +8, 24 puan (8. sıra). 30 gol attı, 22 gol yedi. Son 5 maç: G-G-G-G-B.",
+      "n": "Süper Lig güncel durum: 15 maçta 7G 3B 5M, averaj +6, 24 puan (8. sıra). 30 gol attı, 24 gol yedi. Son 5 maç: G-G-G-G-B.",
       "s": "ESPN Public JSON (Süper Lig)"
     },
     "Kasımpaşa": {
@@ -7633,17 +7642,17 @@
     },
     "Kocaelispor": {
       "p": [],
-      "n": "Süper Lig güncel durum: 15 maçta 8G 3B 4M, averaj +6, 27 puan (6. sıra). 20 gol attı, 14 gol yedi. Son 5 maç: B-G-B-G-B.",
+      "n": "Süper Lig güncel durum: 15 maçta 8G 3B 4M, averaj +6, 27 puan (6. sıra). 20 gol attı, 14 gol yedi. Son 5 maç: G-B-G-B-G.",
       "s": "ESPN Public JSON (Süper Lig)"
     },
     "Çaykur Rizespor": {
       "p": [],
-      "n": "Süper Lig güncel durum: 14 maçta 6G 2B 6M, averaj -1, 20 puan (9. sıra). 20 gol attı, 21 gol yedi. Son 5 maç: B-G-G-G-M.",
+      "n": "Süper Lig güncel durum: 15 maçta 7G 2B 6M, averaj +1, 23 puan (9. sıra). 22 gol attı, 21 gol yedi. Son 5 maç: B-G-G-G-M.",
       "s": "ESPN Public JSON (Süper Lig)"
     },
     "Göztepe": {
       "p": [],
-      "n": "Süper Lig güncel durum: 14 maçta 5G 4B 5M, averaj +3, 19 puan (10. sıra). 24 gol attı, 21 gol yedi. Son 5 maç: G-M-G-M-B.",
+      "n": "Süper Lig güncel durum: 15 maçta 6G 4B 5M, averaj +5, 22 puan (10. sıra). 27 gol attı, 22 gol yedi. Son 5 maç: G-M-G-M-B.",
       "s": "ESPN Public JSON (Süper Lig)"
     },
     "Çorum FK": {
@@ -7653,7 +7662,7 @@
     },
     "Gençlerbirliği": {
       "p": [],
-      "n": "Süper Lig güncel durum: 15 maçta 4G 3B 8M, averaj -11, 15 puan (12. sıra). 15 gol attı, 26 gol yedi. Son 5 maç: G-M-G-M-B.",
+      "n": "Süper Lig güncel durum: 15 maçta 4G 3B 8M, averaj -11, 15 puan (12. sıra). 15 gol attı, 26 gol yedi. Son 5 maç: M-G-M-B-M.",
       "s": "ESPN Public JSON (Süper Lig)"
     },
     "Erzurumspor FK": {
@@ -7663,7 +7672,7 @@
     },
     "Konyaspor": {
       "p": [],
-      "n": "Süper Lig güncel durum: 14 maçta 4G 2B 8M, averaj -7, 14 puan (14. sıra). 12 gol attı, 19 gol yedi. Son 5 maç: M-M-M-G-G.",
+      "n": "Süper Lig güncel durum: 15 maçta 4G 2B 9M, averaj -9, 14 puan (14. sıra). 13 gol attı, 22 gol yedi. Son 5 maç: M-M-M-G-G.",
       "s": "ESPN Public JSON (Süper Lig)"
     },
     "Alanyaspor": {
@@ -8550,7 +8559,10 @@
     "espn-nba-401910095": "t",
     "m1": "m",
     "m2": "m",
-    "m3": "t"
+    "m3": "t",
+    "ars1": "t",
+    "s7": "t",
+    "s6": "m"
   },
   "PR": {
     "f1": [
@@ -8624,9 +8636,9 @@
       17
     ],
     "s8": [
-      37,
+      38,
       24,
-      39
+      38
     ],
     "s9": [
       9,
@@ -8709,9 +8721,9 @@
       41
     ],
     "espn-epl-401879208": [
-      27,
+      28,
       24,
-      49
+      48
     ],
     "espn-epl-401879207": [
       37,
@@ -8759,9 +8771,9 @@
       51
     ],
     "espn-laliga-401882768": [
-      61,
+      60,
       23,
-      16
+      17
     ],
     "rm1": [
       85,
@@ -8809,9 +8821,9 @@
       53
     ],
     "espn-buli-401884707": [
-      13,
+      14,
       15,
-      72
+      71
     ],
     "espn-buli-401884702": [
       33,
@@ -8949,9 +8961,9 @@
       83
     ],
     "espn-nba-401910102": [
-      84,
+      85,
       0,
-      16
+      15
     ],
     "espn-nba-401910103": [
       42,
@@ -9314,9 +9326,9 @@
       9
     ],
     "espn-seriea-401874761": [
-      23,
+      22,
       24,
-      53
+      54
     ],
     "espn-seriea-401875028": [
       30,
@@ -9369,9 +9381,9 @@
       35
     ],
     "espn-ligue1-401876369": [
-      35,
+      34,
       22,
-      43
+      44
     ],
     "espn-ligue1-401876368": [
       40,
@@ -9390,10 +9402,10 @@
     "Galatasaray": "WDWDW",
     "Kocaelispor": "WDWDW",
     "Gençlerbirliği": "LWLDL",
-    "Çaykur Rizespor": "DWWWL",
-    "Başakşehir": "WWWWD",
-    "Göztepe": "WLWLD",
-    "Konyaspor": "LLLWW",
+    "Çaykur Rizespor": "WWWLW",
+    "Başakşehir": "WWWDL",
+    "Göztepe": "LWLDW",
+    "Konyaspor": "LLWWL",
     "Fenerbahçe": "DWWDD",
     "Trabzonspor": "WWWWW",
     "Gaziantep FK": "LLLLL",
@@ -9422,7 +9434,7 @@
     ],
     "Başakşehir": [
       30,
-      22
+      24
     ],
     "Kasımpaşa": [
       23,
@@ -9433,12 +9445,12 @@
       14
     ],
     "Çaykur Rizespor": [
-      20,
+      22,
       21
     ],
     "Göztepe": [
-      24,
-      21
+      27,
+      22
     ],
     "Çorum FK": [
       23,
@@ -9453,8 +9465,8 @@
       24
     ],
     "Konyaspor": [
-      12,
-      19
+      13,
+      22
     ],
     "Alanyaspor": [
       13,
@@ -9561,7 +9573,7 @@
     "k4": "Lakers evinde favoriydi ama 1 sayı farkla kaybetti (119–120). Bir sonraki kuponda NBA bahsi sayısını azaltacağım."
   },
   "meta": {
-    "updatedAt": "2026-12-13T14:01:36.354Z",
+    "updatedAt": "2026-12-13T16:35:13.116Z",
     "source": "ESPN Public JSON"
   },
   "STANDINGS": {
@@ -9628,25 +9640,25 @@
           "Başakşehir",
           7,
           3,
-          4,
-          8,
+          5,
+          6,
           24
         ],
         [
           "Çaykur Rizespor",
-          6,
+          7,
           2,
           6,
-          -1,
-          20
+          1,
+          23
         ],
         [
           "Göztepe",
-          5,
+          6,
           4,
           5,
-          3,
-          19
+          5,
+          22
         ],
         [
           "Çorum FK",
@@ -9676,8 +9688,8 @@
           "Konyaspor",
           4,
           2,
-          8,
-          -7,
+          9,
+          -9,
           14
         ],
         [
@@ -10598,11 +10610,11 @@
       "rows": [
         [
           "Arsenal",
-          9,
+          10,
           4,
           1,
-          10,
-          31
+          13,
+          34
         ],
         [
           "Manchester City",
@@ -10611,6 +10623,14 @@
           3,
           10,
           28
+        ],
+        [
+          "Brighton & Hove Albion",
+          8,
+          3,
+          4,
+          17,
+          27
         ],
         [
           "Liverpool",
@@ -10629,14 +10649,6 @@
           25
         ],
         [
-          "Brighton & Hove Albion",
-          7,
-          3,
-          4,
-          16,
-          24
-        ],
-        [
           "Leeds United",
           6,
           6,
@@ -10653,19 +10665,19 @@
           23
         ],
         [
-          "AFC Bournemouth",
-          6,
-          4,
-          4,
-          3,
-          22
-        ],
-        [
           "Newcastle United",
           6,
           4,
           5,
           1,
+          22
+        ],
+        [
+          "AFC Bournemouth",
+          6,
+          4,
+          5,
+          0,
           22
         ],
         [
@@ -10696,9 +10708,17 @@
           "Everton",
           4,
           6,
-          4,
-          -3,
+          5,
+          -4,
           18
+        ],
+        [
+          "Nottingham Forest",
+          3,
+          6,
+          6,
+          -5,
+          15
         ],
         [
           "Coventry City",
@@ -10707,14 +10727,6 @@
           9,
           -11,
           15
-        ],
-        [
-          "Nottingham Forest",
-          3,
-          5,
-          6,
-          -5,
-          14
         ],
         [
           "Fulham",
@@ -10727,10 +10739,10 @@
         [
           "Sunderland",
           3,
-          3,
+          4,
           8,
           -11,
-          12
+          13
         ],
         [
           "Ipswich Town",
@@ -10780,10 +10792,10 @@
         [
           "Atlético Madrid",
           11,
-          1,
+          2,
           4,
           15,
-          34
+          35
         ],
         [
           "Real Betis",
@@ -10876,10 +10888,10 @@
         [
           "Valencia",
           4,
-          4,
+          5,
           7,
           -8,
-          16
+          17
         ],
         [
           "Celta Vigo",
@@ -10935,6 +10947,14 @@
           30
         ],
         [
+          "SC Freiburg",
+          8,
+          3,
+          2,
+          14,
+          27
+        ],
+        [
           "Bayern Münih",
           7,
           5,
@@ -10949,14 +10969,6 @@
           3,
           10,
           25
-        ],
-        [
-          "SC Freiburg",
-          7,
-          3,
-          2,
-          11,
-          24
         ],
         [
           "RB Leipzig",
@@ -11018,8 +11030,8 @@
           "Mainz",
           5,
           1,
-          6,
-          0,
+          7,
+          -3,
           16
         ],
         [
@@ -11086,10 +11098,10 @@
         [
           "Inter",
           10,
-          3,
+          4,
           1,
           19,
-          33
+          34
         ],
         [
           "Milan",
@@ -11174,10 +11186,10 @@
         [
           "Torino",
           4,
-          3,
+          4,
           7,
           -4,
-          15
+          16
         ],
         [
           "Monza",
@@ -11284,8 +11296,16 @@
           "Lille",
           6,
           4,
+          4,
           3,
-          5,
+          22
+        ],
+        [
+          "Lorient",
+          6,
+          4,
+          4,
+          3,
           22
         ],
         [
@@ -11319,14 +11339,6 @@
           5,
           0,
           20
-        ],
-        [
-          "Lorient",
-          5,
-          4,
-          4,
-          1,
-          19
         ],
         [
           "Toulouse",
@@ -11491,6 +11503,18 @@
     "m3": {
       "res": "t",
       "at": "2026-12-13T14:01:36.354Z"
+    },
+    "ars1": {
+      "res": "t",
+      "at": "2026-12-13T16:35:13.115Z"
+    },
+    "s7": {
+      "res": "t",
+      "at": "2026-12-13T16:35:13.115Z"
+    },
+    "s6": {
+      "res": "m",
+      "at": "2026-12-13T16:35:13.115Z"
     }
   }
 }
