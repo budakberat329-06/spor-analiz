@@ -102,6 +102,36 @@ async function fetchJson(url) {
   return res.json();
 }
 
+async function sendNtfyNotification({ title, message, tags = 'soccer', priority = 'default' }) {
+  const topic = (process.env.NTFY_TOPIC || '').trim();
+  if (!topic) {
+    console.log('NTFY_TOPIC tanımlı değil, bildirim atlandı.');
+    return false;
+  }
+  try {
+    const res = await fetch(`https://ntfy.sh/${encodeURIComponent(topic)}`, {
+      method: 'POST',
+      headers: {
+        'Title': title,
+        'Priority': priority,
+        'Tags': tags,
+        'Content-Type': 'text/plain; charset=utf-8'
+      },
+      body: message,
+      signal: AbortSignal.timeout(10000)
+    });
+    if (!res.ok) {
+      console.error(`ntfy bildirim hatası: HTTP ${res.status}`);
+      return false;
+    }
+    console.log(`ntfy bildirimi gönderildi -> ${title}`);
+    return true;
+  } catch (err) {
+    console.error('ntfy bağlantı hatası:', err.message);
+    return false;
+  }
+}
+
 async function fetchScoreboardRange(sportPath, dayOffsets) {
   const seen = new Map();
   const results = await Promise.allSettled(
@@ -562,10 +592,11 @@ async function main() {
           v: { n: 'Voleybol', ic: '🏐', c: '#ff5fa2', c2: '#a21a5d', ct: 'Voleybol kuponu', pk: [], ms: [] },
           m: { n: 'MMA', ic: '🥊', c: '#ff4d4d', c2: '#9b1313', ct: 'MMA kuponu', pk: [], ms: [] }
         },
-        SL: [], ST: [], STANDINGS: {}, TEAMS: {}, R: {}, PR: {}, FMT: {}, GFA: {}, PP: {}, NOTE: {}
+        SL: [], ST: [], STANDINGS: {}, TEAMS: {}, R: {}, PR: {}, FMT: {}, GFA: {}, PP: {}, NOTE: {}, NOTIFIED: {}
       };
 
   if (!data.STANDINGS) data.STANDINGS = {};
+  if (!data.NOTIFIED) data.NOTIFIED = {};
 
   const dayRange = [-2, -1, 0, 1, 2, 3, 4];
 
@@ -903,14 +934,18 @@ async function main() {
   addTopPicks('b', candidateNbaPicks, 3);
   addTopPicks('m', candidateMmaPicks, 3);
 
-  // 7) Biten maçların skorlarına göre R[id] sonuçlarını hesapla
+  // 7) Biten maçların skorlarına göre R[id] sonuçlarını hesapla ve yeni sonuçlananları topla
   const allMatchesById = {};
   Object.keys(data.D).forEach((sp) => {
     data.D[sp].ms.forEach((m) => { allMatchesById[m.id] = m; });
   });
 
+  const isFirstNotificationRun = Object.keys(data.NOTIFIED).length === 0;
+  const newlySettled = [];
+
   let scoredCount = 0;
   Object.keys(data.D).forEach((sp) => {
+    const sportName = data.D[sp].n || sp;
     data.D[sp].pk.forEach((p) => {
       const m = allMatchesById[p.id];
       if (!m || !m.fin) return;
@@ -918,9 +953,38 @@ async function main() {
       if (res === 't' || res === 'm') {
         data.R[p.id] = res;
         scoredCount++;
+        if (!data.NOTIFIED[p.id]) {
+          data.NOTIFIED[p.id] = { res, at: new Date().toISOString() };
+          if (!isFirstNotificationRun) {
+            newlySettled.push({ sportName, match: m, pick: p, res });
+          }
+        }
       }
     });
   });
+
+  // 8) Yeni sonuçlanan kupon maçları için ntfy.sh bildirimi gönder
+  if (newlySettled.length > 0) {
+    const won = newlySettled.filter((x) => x.res === 't').length;
+    const lost = newlySettled.filter((x) => x.res === 'm').length;
+    const lines = newlySettled.map((x) => {
+      const icon = x.res === 't' ? '✅ TUTTU' : '❌ TUTMADI';
+      return `${icon} | ${x.match.h} ${x.match.fin} ${x.match.a} (${x.pick.p})`;
+    });
+    await sendNtfyNotification({
+      title: `Spor Analiz: ${won} Tuttu, ${lost} Tutmadı`,
+      message: lines.join('\n'),
+      tags: won > 0 ? 'white_check_mark,soccer' : 'x,soccer',
+      priority: 'high'
+    });
+  } else if (String(process.env.NTFY_TEST || '').toLowerCase() === 'evet') {
+    await sendNtfyNotification({
+      title: 'Spor Analiz · Test Bildirimi',
+      message: `Bildirim hattı aktif! Toplam ${scoredCount} sonuçlanmış tahmin izleniyor.`,
+      tags: 'bell,rocket',
+      priority: 'default'
+    });
+  }
 
   data.meta = {
     updatedAt: new Date().toISOString(),
@@ -930,7 +994,7 @@ async function main() {
   fs.writeFileSync(DATA_PATH, JSON.stringify(data, null, 2), 'utf8');
   console.log(
     `Senkronizasyon tamamlandı -> Güncellenen maç: ${updatedMatches}, Yeni maç: ${addedMatches}, ` +
-    `Süper Lig takım: ${data.ST.length}, Değerlendirilen kupon tahmini: ${scoredCount}`
+    `Süper Lig takım: ${data.ST.length}, Değerlendirilen kupon tahmini: ${scoredCount}, Yeni bildirim: ${newlySettled.length}`
   );
 }
 
