@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '0 * * * *'
   workflow_dispatch:
+    inputs:
+      send_test:
+        description: 'Telefonuma test bildirimi gönder (evet / hayır)'
+        required: false
+        default: 'hayır'
 
 permissions:
   contents: write
@@ -25,6 +30,9 @@ jobs:
           node-version: '22'
 
       - name: Run data sync script
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NTFY_TEST: ${{ github.event.inputs.send_test }}
         run: node update-data.js
 
       - name: Commit and push updated data.json
