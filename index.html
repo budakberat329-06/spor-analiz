@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Spor Analiz</title>
-<meta name="description" content="Futbol, basketbol, tenis, voleybol ve MMA için maç analizleri, kişisel kupon oluşturucu, puan durumu ve bütçe takibi.">
+<meta name="description" content="Futbol, basketbol, tenis, voleybol ve MMA için istatistiksel maç analizleri, kupon güç skoru, kalibrasyon karnesi ve puan durumu.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -51,7 +51,6 @@ body{
   padding-top:env(safe-area-inset-top,0px);
   padding-bottom:calc(var(--nav-h) + env(safe-area-inset-bottom,0px) + 22px);
 }
-/* Üst Uygulama Çubuğu */
 .appbar{
   position:sticky;top:0;z-index:20;
   background:color-mix(in srgb,var(--bg) 88%,transparent);
@@ -59,7 +58,7 @@ body{
   border-bottom:1px solid var(--line);
 }
 .appbar-in{
-  max-width:620px;margin:0 auto;padding:12px 14px 10px;
+  max-width:620px;margin:0 auto;padding:12px 14px 8px;
   display:flex;align-items:center;justify-content:space-between;gap:10px;
 }
 .brand{display:flex;align-items:center;gap:8px}
@@ -76,7 +75,7 @@ h1 span{color:var(--neon)}
 }
 .tbtn:hover{border-color:var(--neon)}.tbtn:active{transform:scale(.95)}
 .tbtn.install{background:var(--neon);color:#02140d;border-color:var(--neon)}
-.tbtn.spin svg,.tbtn.spin span{display:inline-block;animation:rot .8s linear infinite}
+.tbtn.spin span{display:inline-block;animation:rot .8s linear infinite}
 @keyframes rot{to{transform:rotate(360deg)}}
 
 main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
@@ -84,10 +83,8 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
 @keyframes pulse{50%{opacity:.4}}
 @keyframes pop{0%{transform:rotate(-7deg) scale(2.1);opacity:0}100%{transform:rotate(-7deg) scale(1);opacity:1}}
 @keyframes grow{from{transform:scaleX(0)}}
-@keyframes grow2{from{transform:scaleY(0)}}
 @keyframes spin{from{transform:rotate(-120deg) scale(.6);opacity:0}}
 
-/* Alt Gezinme Çubuğu */
 .bnav{
   position:fixed;left:0;right:0;bottom:0;z-index:30;
   background:color-mix(in srgb,var(--surf) 92%,transparent);
@@ -115,7 +112,6 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
   background:var(--neon);color:#02140d;font:900 10.5px/17px inherit;text-align:center;
 }
 
-/* Segmented Control (Sekme Hapları) */
 .seg{
   display:flex;gap:4px;padding:4px;border-radius:14px;
   background:var(--card);border:1px solid var(--line);margin-bottom:14px;
@@ -132,7 +128,6 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
 }
 .seg button.on .cnt{background:rgba(0,0,0,.2);color:#02140d}
 
-/* Ortak Başlıklar ve Kartlar */
 .back{display:inline-flex;align-items:center;gap:6px;color:var(--neon);font-weight:800;font-size:13.5px;margin-bottom:12px;cursor:pointer}
 .hd{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:900;margin-bottom:14px}
 .hd span{font-size:26px}
@@ -140,9 +135,19 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
 .dc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;margin-bottom:12px;animation:up .35s both}
 .info{background:var(--card);border:1px dashed var(--neon);border-radius:16px;padding:16px;font-size:13.5px;color:var(--ink);margin-bottom:12px}
 .warn{margin-bottom:12px;padding:12px;border-radius:14px;background:rgba(255,184,56,.12);border:1px solid rgba(255,184,56,.4);font-size:13px}
+.weak-box{
+  margin-top:12px;padding:12px;border-radius:14px;
+  background:rgba(255,77,99,.1);border:1px solid rgba(255,77,99,.38);font-size:13px;
+}
+.weak-box b{color:var(--red)}
 .foot{color:var(--mute);font-size:11.5px;margin-top:16px;text-align:center}
+.legal-box{
+  margin-top:18px;padding:12px 14px;border-radius:14px;
+  background:var(--card);border:1px solid var(--line);
+  color:var(--mute);font-size:11.5px;line-height:1.5;text-align:center;
+}
+.legal-box b{color:var(--ink)}
 
-/* Kompakt Maç Satırı (Mackolik / SofaScore Tarzı) */
 .mrow{
   background:var(--card);border:1px solid var(--line);border-radius:16px;
   padding:11px 12px;margin-bottom:9px;display:flex;align-items:center;gap:10px;
@@ -165,20 +170,18 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
 .add-pk{
   padding:7px 10px;border-radius:11px;border:1px solid var(--line);
   background:var(--card2);color:var(--ink);font:800 11.5px inherit;
-  cursor:pointer;text-align:right;max-width:132px;transition:all .15s;
+  cursor:pointer;text-align:right;max-width:136px;transition:all .15s;
 }
 .add-pk small{display:block;font-size:10px;font-weight:600;color:var(--mute)}
 .add-pk.added{background:var(--neon);color:#02140d;border-color:var(--neon)}
 .add-pk.added small{color:#02140d;opacity:.85}
 .add-pk:active{transform:scale(.95)}
 
-/* Damgalar (TUTTU / TUTMADI / BEKLİYOR) */
 .stamp{display:inline-block;font:900 11px inherit;letter-spacing:.8px;padding:4px 8px;border:1.8px solid;border-radius:7px;transform:rotate(-6deg);white-space:nowrap}
 .st-w{color:var(--amb);animation:pulse 1.6s infinite}
 .st-t{color:var(--neon);animation:pop .4s}
 .st-m{color:var(--red);animation:pop .4s}
 
-/* Kupon Bilet Görünümü */
 .ticket{
   position:relative;background:var(--card);border:1px solid var(--line);
   border-radius:20px;padding:16px 14px;margin-bottom:16px;overflow:hidden;
@@ -196,8 +199,8 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
 .pick .m{font-weight:800;font-size:14px;cursor:pointer}
 .pick .p{color:var(--neon);font-weight:800;font-size:13px;margin-top:2px}
 .pick small{color:var(--mute);display:block;font-size:12px;margin-top:2px}
+.weak-tag{display:inline-block;margin-left:6px;padding:1px 6px;border-radius:6px;background:rgba(255,77,99,.16);color:var(--red);font-size:10.5px;font-weight:800}
 
-/* Geçmiş Kupon Akordeon Kartları */
 .hist-card{
   background:var(--card);border:1px solid var(--line);border-radius:16px;
   margin-bottom:10px;overflow:hidden;
@@ -215,7 +218,6 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
 .hist-body{padding:0 14px 12px;border-top:1px dashed var(--line);display:none}
 .hist-card.open .hist-body{display:block}
 
-/* Ana Sayfa Bileşenleri */
 .tick{overflow:hidden;white-space:nowrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 -14px 14px;padding:7px 0;font-size:12px;color:var(--mute)}
 .tick div{display:inline-block;padding-left:100%;animation:mq 42s linear infinite}
 .tick b{color:var(--ink)}.tick em{font-style:normal;color:var(--neon);margin:0 20px 0 6px}
@@ -249,7 +251,6 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
 .sc b,.sc small,.sc .n{position:relative;display:block}
 .sc b{font-size:16px}.sc small{color:var(--mute);font-size:12px}.sc .n{font-size:28px;font-weight:900;color:var(--c);line-height:1.1}
 
-/* Filtreler ve Lig Izgarası */
 .flt{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;margin-bottom:12px;scrollbar-width:none}
 .flt::-webkit-scrollbar{display:none}
 .fl{white-space:nowrap;padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--mute);font-size:12.5px;font-weight:700;cursor:pointer}
@@ -266,7 +267,6 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
 .lg-card.on .lg-c{background:var(--neon);color:#02140d}
 .lg-card:last-child:nth-child(odd){grid-column:1/-1}
 
-/* Detay Sayfası & İstatistik Öğeleri */
 .top{display:flex;justify-content:space-between;font-size:12px;color:var(--mute)}
 .cd{font-weight:800;color:var(--amb)}.cd.live{color:var(--red)}.cd.end{color:var(--mute)}
 .vs{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;margin:12px 0}
@@ -281,7 +281,7 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
 .meter{display:flex;gap:4px;align-items:center;margin-top:10px;font-size:12px;color:var(--mute)}
 .meter i{width:24px;height:6px;border-radius:9px;background:var(--line)}.meter i.on{background:var(--neon)}
 .g2{display:flex;justify-content:space-around;gap:10px;flex-wrap:wrap}
-.gc{text-align:center;max-width:130px}.gc small{display:block;color:var(--mute);font-size:12px;margin-top:6px}
+.gc{text-align:center;max-width:140px}.gc small{display:block;color:var(--mute);font-size:12px;margin-top:6px}
 .ring{width:92px;height:92px;margin:0 auto;border-radius:50%;background:conic-gradient(var(--neon) calc(var(--p)*1%),var(--line) 0);display:grid;place-items:center;position:relative;animation:spin .8s both}
 .ring:before{content:"";position:absolute;inset:9px;border-radius:50%;background:var(--card)}.ring b{position:relative;font-size:19px}
 .sb{margin-bottom:12px}.sb:last-child{margin-bottom:0}
@@ -296,6 +296,15 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
 .fr{display:flex;align-items:center;justify-content:space-between;margin:8px 0;font-size:13px}
 .st{font-style:normal;cursor:pointer;color:var(--amb);margin:0 6px;font-size:18px}
 
+/* Model mi Sen mi? Düello Kartı */
+.duel{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;text-align:center;padding:6px 0}
+.duel-side{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px 8px}
+.duel-side.win{border-color:var(--neon);background:var(--neon-soft)}
+.duel-side b{display:block;font-size:24px;color:var(--neon)}
+.duel-side span{font-size:12px;font-weight:800;display:block;margin-bottom:2px}
+.duel-side small{font-size:11px;color:var(--mute)}
+.duel-vs{font-weight:900;font-size:12px;color:var(--mute)}
+
 /* Araçlar, Formlar ve Tablolar */
 .tl{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin-bottom:14px}
 .tt{border:1px solid var(--line);background:var(--card);border-radius:16px;padding:13px 12px;cursor:pointer;transition:border-color .15s}
@@ -307,10 +316,11 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
 .out{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
 .out div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px}
 .out b{display:block;font-size:19px;color:var(--neon)}.out small{color:var(--mute);font-size:11.5px}
-.bb{display:flex;gap:8px}
-.bb button{flex:1;padding:11px;border-radius:12px;border:0;font:800 13.5px inherit;cursor:pointer;color:#02140d;background:var(--neon)}
+.bb{display:flex;gap:8px;flex-wrap:wrap}
+.bb button{flex:1;min-width:110px;padding:11px;border-radius:12px;border:0;font:800 13px inherit;cursor:pointer;color:#02140d;background:var(--neon)}
 .bb button.k{background:var(--amb)}
 .bb button.ghost{background:var(--card2);color:var(--ink);border:1px solid var(--line)}
+.bb button.danger{background:rgba(255,77,99,.16);color:var(--red);border:1px solid rgba(255,77,99,.4)}
 .be{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:13px}
 .be:last-child{border:0}
 .be u{text-decoration:none;color:var(--red);cursor:pointer;margin-left:8px;font-weight:700}
@@ -345,7 +355,7 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
   </div>
   <div class="sub">
     <span id="subMeta">Veriler yükleniyor…</span>
-    <span>Analiz önerisidir</span>
+    <span>18+ · İstatistiksel Analiz</span>
   </div>
 </header>
 
@@ -364,7 +374,7 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
 (function(){
   'use strict';
 
-  /* --- Tema Yönetimi (Varsayılan: Saf Siyah OLED) --- */
+  /* --- Tema Yönetimi --- */
   var THEME_KEY = 'sa-theme';
   function getPreferredTheme() {
     try {
@@ -397,9 +407,7 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
   }
 
   var FAV = ld('sa-fav', {});
-  var BUD = ld('sa-bud', { lim: 0, log: [] });
   var NOTES = ld('sa-notes', {});
-  /* Kullanıcının aktif kişisel kuponu ve kaydettiği geçmiş kuponlar */
   var USLIP = ld('sa-uslip', []); // [{id, pick, prob}]
   var UHIST = ld('sa-uhist', []); // [{id, date, items:[{id, pick, prob}]}]
 
@@ -407,21 +415,19 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
   var D = {}, SL = [], ST = [], STANDINGS = {}, TEAMS = {}, R = {}, PR = {}, FMT = {}, GFA = {}, PP = {}, NOTE = {};
   var byId = {}, ALL = [], INPK = {};
   var nav = 'home';       // home | matches | coupons | tools
-  var subPage = null;     // null | detail | team | karne | calc | budget | stand | top
+  var subPage = null;     // null | detail | team | karne | method | stand | top
   var detId = null;
   var teamName = '';
-  var prevNav = 'home';
 
-  /* Sekme Filtreleri */
-  var mStatus = 'active'; // active (Bugün/Yaklaşan) | finished (Bitenler)
-  var mSport = 'all';     // all | f | b | t | v | m
-  var mLeague = 'all';    // all | tr | ucl | ...
+  var mStatus = 'active';
+  var mSport = 'all';
+  var mLeague = 'all';
   var mQuery = '';
 
-  var cTab = 'sys';       // sys (Sistem Kuponu) | my (Kuponum) | hist (Geçmiş)
-  var sysSport = 'all';   // all | f | b | m
-  var sysLvl = 'all';     // all | g | d | r
-  var openHist = {};      // açık geçmiş kupon kartları
+  var cTab = 'sys';       // sys | my | hist
+  var sysSport = 'all';
+  var sysLvl = 'all';
+  var openHist = {};
 
   var stLeague = 'tr';
   var dataLoaded = false;
@@ -440,6 +446,15 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
 
   var TEAM_ALIAS = { 'Dortmund': 'Borussia Dortmund', 'Dubai': 'Dubai Basketbol' };
   function resolveTeamName(name) { return TEAM_ALIAS[name] || name; }
+
+  /* --- Yasal Uyarı Metni --- */
+  function legalFooterHtml() {
+    return '<div class="legal-box">' +
+      '<b>18+ · Sorumlu Kullanım & Yasal Bilgilendirme:</b> Bu uygulama yalnızca istatistiksel veri analizi ve olasılık modellemesi sunar. ' +
+      'Gerçek para ile bahis oynatılmaz; hiçbir yasal veya yasa dışı bahis sitesine yönlendirme, bağlantı ya da reklam içermez. ' +
+      'Paylaşılan yüzdeler matematiksel tahminlerdir ve kesin kazanç garantisi vermez.' +
+    '</div>';
+  }
 
   /* --- Otomatik Skor / Sonuç Değerlendirme --- */
   function normTr(s) {
@@ -511,7 +526,7 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
     });
   }
 
-  /* --- Veri Yükleme & Hazırlama --- */
+  /* --- Veri Yükleme --- */
   function hydrateData(data) {
     D = data.D || {};
     SL = data.SL || [];
@@ -602,7 +617,7 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
       });
   }
 
-  /* --- Kişisel Kupon (USLIP) Fonksiyonları --- */
+  /* --- Kişisel Kupon (USLIP) & Zayıf Halka Analizi --- */
   function getDefaultPickForMatch(m) {
     if (INPK[m.id]) {
       return { pick: INPK[m.id].p, prob: PP[m.id] || (m.pr ? Math.max.apply(null, m.pr) : 60) };
@@ -631,13 +646,40 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
       if (!m) return;
       var def = getDefaultPickForMatch(m);
       var item = { id: matchId, pick: customPick || def.pick, prob: customProb || def.prob };
-      if (idx > -1) USLIP[idx] = item;
-      else USLIP.push(item);
-      toast('Kuponuma eklendi (' + USLIP.length + ' maç)');
+      if (idx > -1) {
+        USLIP[idx] = item;
+        toast('Maç tercihi güncellendi (Çakışma önlendi)');
+      } else {
+        USLIP.push(item);
+        toast('Kuponuma eklendi (' + USLIP.length + ' maç)');
+      }
     }
     sv('sa-uslip', USLIP);
     updateSlipBadge();
     render();
+  }
+
+  function analyzeUserSlip() {
+    var valid = USLIP.filter(function(it) { return !!byId[it.id]; });
+    if (!valid.length) return null;
+    var totalProb = 1;
+    var weakest = null;
+    valid.forEach(function(it) {
+      var p = (parseFloat(it.prob) || 55) / 100;
+      totalProb *= p;
+      if (!weakest || p < weakest.p) {
+        weakest = { item: it, m: byId[it.id], p: p, pct: Math.round(p * 100) };
+      }
+    });
+    var withoutWeak = valid.length > 1 ? (totalProb / weakest.p) : null;
+    return {
+      count: valid.length,
+      totalPct: (totalProb * 100).toFixed(1),
+      totalRaw: totalProb,
+      fairOdd: (1 / totalProb).toFixed(2),
+      weakest: weakest,
+      withoutWeakPct: withoutWeak ? (withoutWeak * 100).toFixed(1) : null
+    };
   }
 
   function updateSlipBadge() {
@@ -651,7 +693,134 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
     }
   }
 
-  /* --- SVG & Biçimlendirme Yardımcıları --- */
+  /* --- Instagram Story Görsel Kartı Üretici (1080x1920 PNG) --- */
+  function generateStoryCard(title, subtitle, rows, footerBadge) {
+    var canvas = document.createElement('canvas');
+    canvas.width = 1080;
+    canvas.height = 1920;
+    var ctx = canvas.getContext('2d');
+
+    /* Arka Plan (OLED Siyah + Hafif Neon Işıma) */
+    ctx.fillStyle = '#000000';
+    ctx.fillRect(0, 0, 1080, 1920);
+
+    var grad = ctx.createRadialGradient(180, 180, 40, 180, 180, 750);
+    grad.addColorStop(0, 'rgba(16, 185, 129, 0.22)');
+    grad.addColorStop(1, 'rgba(0, 0, 0, 0)');
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, 0, 1080, 1920);
+
+    /* Üst Marka Rozeti */
+    ctx.fillStyle = '#10b981';
+    ctx.beginPath();
+    ctx.arc(105, 135, 14, 0, Math.PI * 2);
+    ctx.fill();
+
+    ctx.fillStyle = '#f4f7fb';
+    ctx.font = '900 48px system-ui, -apple-system, sans-serif';
+    ctx.fillText('Spor', 138, 152);
+    ctx.fillStyle = '#10b981';
+    ctx.fillText('Analiz', 255, 152);
+
+    ctx.fillStyle = '#828fa6';
+    ctx.font = '700 28px system-ui, -apple-system, sans-serif';
+    ctx.fillText(new Date().toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric' }), 105, 205);
+
+    /* Başlık */
+    ctx.fillStyle = '#ffffff';
+    ctx.font = '900 62px system-ui, -apple-system, sans-serif';
+    ctx.fillText(title, 90, 315);
+
+    ctx.fillStyle = '#10b981';
+    ctx.font = '800 34px system-ui, -apple-system, sans-serif';
+    ctx.fillText(subtitle, 90, 372);
+
+    /* Ana Bilet Kartı */
+    var cardY = 430;
+    var maxRows = rows.slice(0, 7);
+    var cardH = Math.max(420, maxRows.length * 165 + 120);
+
+    ctx.fillStyle = '#11151d';
+    ctx.strokeStyle = '#1f2736';
+    ctx.lineWidth = 3;
+    roundRect(ctx, 75, cardY, 930, cardH, 36, true, true);
+
+    maxRows.forEach(function(r, idx) {
+      var y = cardY + 85 + idx * 160;
+      ctx.fillStyle = '#f4f7fb';
+      ctx.font = '800 34px system-ui, -apple-system, sans-serif';
+      ctx.fillText(trunc(r.match, 34), 120, y);
+
+      ctx.fillStyle = '#10b981';
+      ctx.font = '800 30px system-ui, -apple-system, sans-serif';
+      ctx.fillText(trunc(r.pick, 38), 120, y + 48);
+
+      if (r.status) {
+        ctx.fillStyle = r.status === 'TUTTU' ? '#10b981' : (r.status === 'TUTMADI' ? '#ff4d63' : '#ffb838');
+        ctx.font = '900 26px system-ui, -apple-system, sans-serif';
+        ctx.fillText(r.status, 810, y + 25);
+      }
+
+      if (idx < maxRows.length - 1) {
+        ctx.strokeStyle = '#1f2736';
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.moveTo(120, y + 82);
+        ctx.lineTo(960, y + 82);
+        ctx.stroke();
+      }
+    });
+
+    /* Alt Özet Kutusu */
+    var footY = cardY + cardH + 55;
+    ctx.fillStyle = 'rgba(16, 185, 129, 0.14)';
+    ctx.strokeStyle = '#10b981';
+    ctx.lineWidth = 3;
+    roundRect(ctx, 75, footY, 930, 130, 28, true, true);
+
+    ctx.fillStyle = '#10b981';
+    ctx.font = '900 38px system-ui, -apple-system, sans-serif';
+    ctx.fillText(footerBadge, 120, footY + 78);
+
+    /* Yasal Dipnot */
+    ctx.fillStyle = '#828fa6';
+    ctx.font = '600 24px system-ui, -apple-system, sans-serif';
+    ctx.fillText('18+ · Yalnızca istatistiksel analiz önerisidir · spor-analiz.vercel.app', 125, 1830);
+
+    canvas.toBlob(function(blob) {
+      if (!blob) return;
+      var file = new File([blob], 'spor-analiz-kupon.png', { type: 'image/png' });
+      if (navigator.canShare && navigator.canShare({ files: [file] })) {
+        navigator.share({ files: [file], title: 'Spor Analiz Kuponum' }).catch(function() {});
+      } else {
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement('a');
+        a.href = url;
+        a.download = 'spor-analiz-story.png';
+        a.click();
+        setTimeout(function() { URL.revokeObjectURL(url); }, 2000);
+        toast('Instagram Story görseli indirildi');
+      }
+    }, 'image/png');
+  }
+
+  function roundRect(ctx, x, y, w, h, r, fill, stroke) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.arcTo(x + w, y, x + w, y + h, r);
+    ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r);
+    ctx.arcTo(x, y, x + w, y, r);
+    ctx.closePath();
+    if (fill) ctx.fill();
+    if (stroke) ctx.stroke();
+  }
+  function trunc(s, n) {
+    s = String(s || '');
+    return s.length > n ? s.slice(0, n - 1) + '…' : s;
+  }
+
+  /* --- SVG & Yardımcılar --- */
   var ART = {
     f: '<svg viewBox="0 0 120 80"><rect x="4" y="4" width="112" height="72" rx="3"/><line x1="60" y1="4" x2="60" y2="76"/><circle cx="60" cy="40" r="12"/><rect x="4" y="22" width="18" height="36"/><rect x="98" y="22" width="18" height="36"/></svg>',
     b: '<svg viewBox="0 0 120 80"><rect x="4" y="4" width="112" height="72" rx="3"/><line x1="60" y1="4" x2="60" y2="76"/><circle cx="60" cy="40" r="10"/><rect x="4" y="26" width="26" height="28"/><rect x="90" y="26" width="26" height="28"/></svg>',
@@ -680,7 +849,6 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
 
   function isMatchActive(m) {
     if (m.fin) return false;
-    /* 6 saatten fazla geçmiş ve skoru gelmemiş maçları bitmiş say */
     return (Date.now() - new Date(m.d).getTime()) < 6 * 3600 * 1000;
   }
 
@@ -751,15 +919,12 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
     return a.length ? a.map(function(x) { return '<span class="chip">' + x + '</span>'; }).join('') : '<span class="chip ok">' + who + ': eksik yok</span>';
   }
 
-  /* --- Kupon Tarih Sınıflandırması (Günün Aktif Kuponu vs Geçmiş) --- */
   function isPickActiveToday(p) {
     var m = byId[p.id];
-    if (!m) return false;
-    if (m.fin || R[p.id]) return false;
+    if (!m || m.fin || R[p.id]) return false;
     var a = new Date(m.d), b = new Date();
     var da = new Date(a.getFullYear(), a.getMonth(), a.getDate()).getTime();
     var db = new Date(b.getFullYear(), b.getMonth(), b.getDate()).getTime();
-    /* Bugün ve yarın oynanacak henüz bitmemiş maçlar aktif sistem kuponunda */
     return da >= db && (da - db) <= 86400 * 1000;
   }
 
@@ -785,7 +950,6 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
         '<div class="hm">' + nx.h + ' <span>–</span> ' + nx.a + '</div>' + prbar(nx) + '</div>';
     }
 
-    /* Spor Dalları Kısayolları */
     h += '<div class="sec"><span>Spor Dalları</span><span>Bültene git →</span></div>';
     h += '<div class="sg">' + Object.keys(D).map(function(k) {
       var s = D[k];
@@ -795,7 +959,6 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
         '<small>Aktif maç · Toplam ' + s.ms.length + '</small></div>';
     }).join('') + '</div>';
 
-    /* Günün En Yüksek İhtimalli Bankoları */
     var topPicks = up.filter(function(m) { return m.pr; }).map(function(m) {
       var mx = Math.max.apply(null, m.pr);
       return { m: m, mx: mx };
@@ -806,11 +969,12 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
       h += topPicks.map(function(x, i) { return compactMatchRow(x.m, i); }).join('');
     }
 
+    h += legalFooterHtml();
     document.getElementById('view').innerHTML = h;
     ledTick();
   }
 
-  /* --- 2. MAÇLAR (Kompakt Bülten + Aktif / Bitenler Ayrımı) --- */
+  /* --- 2. MAÇLAR --- */
   function renderMatches() {
     var h = '<div class="seg">' +
       '<button class="' + (mStatus === 'active' ? 'on' : '') + '" data-mstat="active" type="button">Bugün & Yaklaşan</button>' +
@@ -819,13 +983,11 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
 
     h += '<input class="bi" id="mqInput" placeholder="Takım veya lig ara..." value="' + mQuery.replace(/"/g, '&quot;') + '">';
 
-    /* Spor Dalı Hapları */
     var spPills = [['all', 'Tümü']].concat(Object.keys(D).map(function(k) { return [k, D[k].ic + ' ' + D[k].n]; }));
     h += '<div class="flt">' + spPills.map(function(p) {
       return '<div class="fl' + (mSport === p[0] ? ' on' : '') + '" data-msp="' + p[0] + '">' + p[1] + '</div>';
     }).join('') + '</div>';
 
-    /* Futbol seçiliyse Lig Hapları */
     if (mSport === 'f' || mSport === 'all') {
       var lgPills = [['all', 'Tüm Ligler']].concat(LEAGUE_DEFS.map(function(l) { return [l.key, l.ic + ' ' + l.label]; }));
       h += '<div class="flt">' + lgPills.map(function(p) {
@@ -860,7 +1022,7 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
     document.getElementById('view').innerHTML = h;
   }
 
-  /* --- 3. KUPONLAR (Sistem Kuponu + Kuponum + Geçmiş) --- */
+  /* --- 3. KUPONLAR (Sistem + Kuponum [Zayıf Halka + Story] + Geçmiş) --- */
   function renderCoupons() {
     var activeSysPicks = [];
     var pastSysPicks = [];
@@ -880,7 +1042,7 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
       '<button class="' + (cTab === 'hist' ? 'on' : '') + '" data-ctab="hist" type="button">Geçmiş <span class="cnt">' + (pastSysPicks.length + UHIST.length) + '</span></button>' +
     '</div>';
 
-    /* SEKME A: SİSTEM KUPONU (Sadece Günün Aktif Tahminleri) */
+    /* SEKME A: SİSTEM KUPONU */
     if (cTab === 'sys') {
       var LV = { g: 3, d: 2, r: 1 };
       h += '<div class="flt">' +
@@ -917,30 +1079,31 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
             '</button>' +
           '</div>';
         });
-        h += '<div class="bb" style="margin-top:14px"><button data-share-sys="1" type="button">Sistem Kuponunu Paylaş</button></div>';
+        h += '<div class="bb" style="margin-top:14px">' +
+          '<button data-share-sys="1" type="button">Metin Paylaş</button>' +
+          '<button class="ghost" data-story-sys="1" type="button">📸 Story Kartı</button>' +
+        '</div>';
       }
       h += '</div>';
     }
 
-    /* SEKME B: KUPONUM (Kullanıcının Kendi Oluşturduğu Kupon) */
+    /* SEKME B: KUPONUM (Zayıf Halka Analizi + Story Kartı) */
     if (cTab === 'my') {
+      var stat = analyzeUserSlip();
       h += '<div class="ticket"><div class="tk-h"><b>Kişisel Kuponum</b><small>' + USLIP.length + ' maç seçili</small></div>';
-      if (!USLIP.length) {
+      if (!stat) {
         h += '<div class="foot" style="padding:18px 0">Henüz kuponuna maç eklemedin.<br><b>Maçlar</b> sekmesinden istediğin maçın sağındaki tahmin kutusuna dokunarak kendi kuponunu oluşturabilirsin.</div>' +
           '<div class="bb" style="margin-top:10px"><button data-nav="matches" type="button">Maçlara Git ve Seç</button></div>';
       } else {
-        var totalProb = 1;
-        var validCnt = 0;
         USLIP.forEach(function(item) {
           var m = byId[item.id];
           if (!m) return;
           var prob = parseFloat(item.prob) || 55;
-          totalProb *= (prob / 100);
-          validCnt++;
+          var isWeak = stat.count > 1 && stat.weakest && stat.weakest.item.id === item.id;
           var res = m.fin ? evaluatePick(item.pick, m) : null;
           h += '<div class="pick">' +
             '<div>' +
-              '<div class="m" data-m="' + m.id + '">' + m.h + ' – ' + m.a + (m.fin ? ' (' + m.fin + ')' : '') + '</div>' +
+              '<div class="m" data-m="' + m.id + '">' + m.h + ' – ' + m.a + (m.fin ? ' (' + m.fin + ')' : '') + (isWeak ? '<span class="weak-tag">Zayıf Halka</span>' : '') + '</div>' +
               '<div class="p">' + item.pick + ' · %' + prob + '</div>' +
               '<small>' + m.lig + '</small>' +
             '</div>' +
@@ -951,21 +1114,30 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
           '</div>';
         });
 
-        var fairOdd = validCnt ? (1 / totalProb).toFixed(2) : '1.00';
-        var riskTxt = totalProb >= 0.45 ? 'Güvenli' : totalProb >= 0.20 ? 'Dengeli' : 'Riskli';
+        var riskTxt = stat.totalRaw >= 0.45 ? 'Güvenli' : stat.totalRaw >= 0.20 ? 'Dengeli' : 'Riskli';
         h += '<div class="out">' +
-          '<div><b>%' + (totalProb * 100).toFixed(1) + '</b><small>Tutma İhtimali</small></div>' +
-          '<div><b>' + fairOdd + '</b><small>Adil Oran (' + riskTxt + ')</small></div>' +
+          '<div><b>%' + stat.totalPct + '</b><small>Kupon Güç Skoru</small></div>' +
+          '<div><b>' + stat.fairOdd + '</b><small>İstatistiksel Oran (' + riskTxt + ')</small></div>' +
         '</div>';
+
+        if (stat.count > 1 && stat.weakest) {
+          h += '<div class="weak-box">' +
+            '<b>Zayıf Halka Uyarısı:</b> <u>' + stat.weakest.m.h + ' – ' + stat.weakest.m.a + '</u> (%' + stat.weakest.pct + ') kuponunun tutma ihtimalini en çok düşüren maç. ' +
+            'Bu maçı çıkarırsan kupon ihtimalin <b>%' + stat.totalPct + '</b> seviyesinden <b>%' + stat.withoutWeakPct + '</b> seviyesine yükselir.' +
+            '<div class="bb" style="margin-top:8px"><button class="danger" data-rmslip="' + stat.weakest.item.id + '" type="button">Zayıf Halkayı Çıkar (%' + stat.withoutWeakPct + ' Yap)</button></div>' +
+          '</div>';
+        }
+
         h += '<div class="bb" style="margin-top:12px">' +
           '<button data-save-slip="1" type="button">Geçmişe Kaydet</button>' +
+          '<button class="ghost" data-story-my="1" type="button">📸 Story Kartı</button>' +
           '<button class="ghost" data-clear-slip="1" type="button">Temizle</button>' +
         '</div>';
       }
       h += '</div>';
     }
 
-    /* SEKME C: GEÇMİŞ KUPONLAR (Gün Bazlı Gruplanmış & Katlanabilir) */
+    /* SEKME C: GEÇMİŞ KUPONLAR */
     if (cTab === 'hist') {
       if (UHIST.length) {
         h += '<div class="sec"><span>Kaydettiğim Kişisel Kuponlar</span><span>' + UHIST.length + ' kupon</span></div>';
@@ -988,13 +1160,15 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
                 var res = m && m.fin ? evaluatePick(it.pick, m) : null;
                 return '<div class="be"><span>' + (m ? m.h + ' – ' + m.a : it.id) + ' · <b>' + it.pick + '</b>' + (m && m.fin ? ' (' + m.fin + ')' : '') + '</span>' + stampHtml(res, true) + '</div>';
               }).join('') +
-              '<div class="bb" style="margin-top:8px"><button class="ghost" data-del-uhist="' + uh.id + '" type="button">Kaydı Sil</button></div>' +
+              '<div class="bb" style="margin-top:8px">' +
+                '<button class="ghost" data-story-uhist="' + uh.id + '" type="button">📸 Story Görseli</button>' +
+                '<button class="danger" data-del-uhist="' + uh.id + '" type="button">Kaydı Sil</button>' +
+              '</div>' +
             '</div>' +
           '</div>';
         });
       }
 
-      /* Sistemin Geçmiş Gün Kuponları (Tarihe göre gruplu) */
       var byDay = {};
       pastSysPicks.forEach(function(x) {
         var dKey = String(x.m.d).slice(0, 10);
@@ -1031,6 +1205,7 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
       }
     }
 
+    h += legalFooterHtml();
     document.getElementById('view').innerHTML = h;
   }
 
@@ -1039,13 +1214,12 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
     var h = '<div class="hd"><span>📊</span>Analiz Araçları</div>';
     h += '<div class="tl">' +
       [['stand', '🏆 Puan Durumu', 'Süper Lig ve Avrupa ligleri'],
-       ['karne', '🎯 Başarı Karnesi', 'Sistem isabet oranı ve seri'],
-       ['budget', '💰 Bütçe & Limit', 'Haftalık kasa ve mola kontrolü'],
-       ['top', '🔥 En Yüksek İhtimal', 'Günün en güçlü olasılıkları']].map(function(t) {
+       ['karne', '🎯 Karne & Düello', 'Kalibrasyon ve Model mi Sen mi?'],
+       ['top', '🔥 En Yüksek İhtimal', 'Günün en güçlü olasılıkları'],
+       ['method', '📐 Nasıl Hesaplıyoruz?', 'Model ve olasılık şeffaflığı']].map(function(t) {
         return '<div class="tt" data-sub="' + t[0] + '"><b>' + t[1] + '</b><small>' + t[2] + '</small></div>';
       }).join('') + '</div>';
 
-    /* Favori Takımlar Özeti */
     var ts = Object.keys(FAV).filter(function(t) { return FAV[t]; });
     h += '<div class="sec"><span>Favori Takımlarım</span><span>' + ts.length + ' takım</span></div>';
     if (!ts.length) {
@@ -1056,15 +1230,15 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
       }).join('') + '</div></div>';
     }
 
-    /* Yedekleme */
     h += '<div class="dc"><div class="lbl">Veri Yedekleme</div>' +
       '<textarea class="bi" id="bkBox" rows="2" placeholder="Yedeği geri yüklemek için kodu buraya yapıştır"></textarea>' +
       '<div class="bb"><button data-bkc="1" type="button">Yedeği Kopyala</button><button class="ghost" data-bkr="1" type="button">Geri Yükle</button></div></div>';
 
+    h += legalFooterHtml();
     document.getElementById('view').innerHTML = h;
   }
 
-  /* --- ALT SAYFALAR (Puan Durumu, Karne, Bütçe, En Yüksek İhtimal, Maç Detay, Takım) --- */
+  /* --- ALT SAYFALAR --- */
   function renderStandings() {
     var activeDef = LEAGUE_DEFS.filter(function(x) { return x.key === stLeague; })[0] || LEAGUE_DEFS[0];
     var bundle = STANDINGS[stLeague];
@@ -1094,43 +1268,86 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
     document.getElementById('view').innerHTML = h;
   }
 
+  /* Karne + Kalibrasyon Grafiği + Model mi Sen mi? Düellosu */
   function renderKarne() {
     var ps = [];
     Object.keys(D).forEach(function(k) { D[k].pk.forEach(function(p) { ps.push({ k: k, p: p }); }); });
     var rs = ps.filter(function(x) { return R[x.p.id]; });
     var T = function(a) { return a.filter(function(x) { return R[x.p.id] === 't'; }).length; };
-    var h = '<div class="back" data-back="1">← Araçlara Dön</div><div class="hd"><span>🎯</span>Başarı Karnesi</div>';
+    var sysPct = rs.length ? Math.round(T(rs) / rs.length * 100) : 0;
+
+    /* Kullanıcının kaydettiği kuponlardaki sonuçlanmış maçlar */
+    var uSettled = 0, uWon = 0;
+    UHIST.forEach(function(uh) {
+      uh.items.forEach(function(it) {
+        var m = byId[it.id];
+        var res = m && m.fin ? evaluatePick(it.pick, m) : null;
+        if (res) { uSettled++; if (res === 't') uWon++; }
+      });
+    });
+    var userPct = uSettled ? Math.round((uWon / uSettled) * 100) : 0;
+
+    var h = '<div class="back" data-back="1">← Araçlara Dön</div><div class="hd"><span>🎯</span>Başarı Karnesi & Kalibrasyon</div>';
+
+    /* Model mi Sen mi? Düello Kartı */
+    h += '<div class="dc"><div class="lbl">Model mi Sen mi? (İsabet Düellosu)</div>' +
+      '<div class="duel">' +
+        '<div class="duel-side' + (sysPct >= userPct && rs.length ? ' win' : '') + '"><span>🤖 Sistem Modeli</span><b>%' + sysPct + '</b><small>' + T(rs) + ' / ' + rs.length + ' tahmin</small></div>' +
+        '<div class="duel-vs">VS</div>' +
+        '<div class="duel-side' + (userPct > sysPct && uSettled ? ' win' : '') + '"><span>👤 Senin Kuponların</span><b>' + (uSettled ? '%' + userPct : '—') + '</b><small>' + (uSettled ? uWon + ' / ' + uSettled + ' maç' : 'Henüz biten kuponun yok') + '</small></div>' +
+      '</div></div>';
+
     if (!rs.length) {
-      h += '<div class="info">Henüz sonuçlanmış sistem tahmini yok.</div>';
+      h += '<div class="info">Henüz sonuçlanmış sistem tahmini yok. Maçlar tamamlandıkça kalibrasyon tablosu otomatik dolacaktır.</div>';
     } else {
-      h += '<div class="dc g2">' + ring({ p: Math.round(T(rs) / rs.length * 100), l: 'Genel İsabet (' + T(rs) + '/' + rs.length + ')' }) + '</div>';
-      var by = '';
+      h += '<div class="dc g2">' + ring({ p: sysPct, l: 'Sistem Genel İsabet (' + T(rs) + '/' + rs.length + ')' }) + '</div>';
+
+      /* Olasılık Dilimi Kalibrasyon Grafiği ("Dediklerimiz gerçekte kaç kez tuttu?") */
+      var buckets = [
+        { label: '%75+ Yüksek İhtimal', min: 75, max: 100 },
+        { label: '%60 – %74 Orta-Yüksek', min: 60, max: 74 },
+        { label: '%59 ve Altı Dengeli/Riskli', min: 0, max: 59 }
+      ];
+      var calHtml = '<div class="dc"><div class="lbl">Olasılık Kalibrasyonu (Öngörülen vs Gerçekleşen)</div>';
+      buckets.forEach(function(b) {
+        var sub = rs.filter(function(x) {
+          var prob = PP[x.p.id] || 60;
+          return prob >= b.min && prob <= b.max;
+        });
+        if (sub.length) {
+          var realPct = Math.round(T(sub) / sub.length * 100);
+          calHtml += sbar({ l: b.label, v: realPct, m: 100, u: '%', t: 'Gerçekleşen: ' + T(sub) + ' / ' + sub.length + ' örneklem' });
+        }
+      });
+      calHtml += '</div>';
+      h += calHtml;
+
+      var by = '<div class="dc"><div class="lbl">Spor Dalına Göre Dağılım</div>';
       Object.keys(D).forEach(function(k) {
         var a = rs.filter(function(x) { return x.k === k; });
-        if (a.length) by += sbar({ l: D[k].n, v: Math.round(T(a) / a.length * 100), m: 100, u: '%', t: T(a) + ' / ' + a.length });
+        if (a.length) by += sbar({ l: D[k].n, v: Math.round(T(a) / a.length * 100), m: 100, u: '%', t: T(a) + ' / ' + a.length + ' maç' });
       });
-      h += '<div class="dc">' + by + '</div>';
+      h += by + '</div>';
     }
     document.getElementById('view').innerHTML = h;
   }
 
-  function renderBudget() {
-    var d = new Date(), n = d.getDay() || 7;
-    var s = new Date(d.getFullYear(), d.getMonth(), d.getDate() - n + 1).getTime();
-    var sp = 0, wn = 0, lg = [];
-    BUD.log.forEach(function(e, i) {
-      if (e.ts >= s) { lg.push({ e: e, i: i }); if (e.t === 'y') sp += e.a; else wn += e.a; }
-    });
-    var pct = BUD.lim > 0 ? Math.min(100, Math.round(sp / BUD.lim * 100)) : 0;
-    var h = '<div class="back" data-back="1">← Araçlara Dön</div><div class="hd"><span>💰</span>Bütçe & Limit</div>' +
-      '<div class="dc g2">' + ring({ p: pct, l: BUD.lim > 0 ? 'Limit Kullanımı' : 'Limit Yok' }) +
-      '<div class="gc" style="text-align:left"><div class="txt">Yatırılan: <b>' + sp + ' TL</b></div><div class="txt">Kazanılan: <b>' + wn + ' TL</b></div><div class="txt">Net: <b>' + (wn - sp) + ' TL</b></div></div></div>' +
-      '<div class="dc"><input class="bi" id="blim" type="number" placeholder="Haftalık limit (TL)" value="' + (BUD.lim || '') + '"><div class="bb"><button data-bl="1" type="button">Limiti Kaydet</button></div></div>' +
-      '<div class="dc"><input class="bi" id="bamt" type="number" placeholder="Tutar (TL)"><div class="bb"><button data-bad="y" type="button">Yatırdım</button><button class="k" data-bad="k" type="button">Kazandım</button></div></div>' +
-      '<div class="dc"><div class="lbl">Bu Hafta</div>' +
-      (lg.length ? lg.map(function(x) {
-        return '<div class="be"><span>' + (x.e.t === 'y' ? 'Yatırdım' : 'Kazandım') + ' · ' + new Date(x.e.ts).toLocaleDateString('tr-TR') + '</span><span>' + x.e.a + ' TL<u data-bdel="' + x.i + '">sil</u></span></div>';
-      }).join('') : '<div class="foot">Kayıt yok.</div>') + '</div>';
+  /* "Nasıl Hesaplıyoruz?" Şeffaflık Sayfası */
+  function renderMethod() {
+    var h = '<div class="back" data-back="1">← Araçlara Dön</div><div class="hd"><span>📐</span>Nasıl Hesaplıyoruz?</div>' +
+      '<div class="dc"><div class="lbl">1. Çok Kaynaklı Olasılık Birleştirme</div>' +
+        '<div class="txt">Uygulamadaki yüzdeler rastgele tahminler değildir. Uluslararası spor veri sağlayıcısı (<b>SportRadar / ESPN</b>) maç öncesi kazanma olasılıkları ile takımların güncel lig performans verileri birleştirilir.</div>' +
+      '</div>' +
+      '<div class="dc"><div class="lbl">2. Poisson Gol Dağılım Modeli</div>' +
+        '<div class="txt">Futbol maçlarında her takımın maç başına attığı ve yediği gol ortalamaları lig ortalamasına oranlanır; ev sahibi avantajı (<b>%8 katsayı</b>) eklenerek beklenen gol (xG benzeri λ) üretilir. 0-0’dan 7-7’ye kadar 64 olası skorun olasılığı ayrı ayrı toplanarak MS 1-X-2, KG Var/Yok ve 2.5 Alt/Üst yüzdeleri çıkarılır.</div>' +
+      '</div>' +
+      '<div class="dc"><div class="lbl">3. Form, Sakatlık ve Güven Seviyesi</div>' +
+        '<div class="txt">Son 5 maçlık form trendi ve resmi sakat/cezalı oyuncu listeleri analiz özetine eklenir. <b>Güven Seviyesi (1–3 çubuk)</b> model olasılığı ile form tutarlılığının kesişimini gösterir.</div>' +
+      '</div>' +
+      '<div class="dc"><div class="lbl">4. Bağımsız Kupon Bileşik İhtimali</div>' +
+        '<div class="txt">Kuponum sekmesindeki toplam tutma ihtimali, seçilen maçların olasılıklarının birbirinden bağımsız çarpımıyla hesaplanır. Maç sayısı arttıkça bileşik olasılık matematiksel olarak düşer; <b>Zayıf Halka</b> algoritması kuponu en çok zayıflatan seçimi tespit eder.</div>' +
+      '</div>' +
+      legalFooterHtml();
     document.getElementById('view').innerHTML = h;
   }
 
@@ -1141,7 +1358,7 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
       return { m: m, mx: mx };
     }).sort(function(a, b) { return b.mx - a.mx; }).slice(0, 12);
     var h = '<div class="back" data-back="1">← Araçlara Dön</div><div class="hd"><span>🔥</span>En Yüksek İhtimal</div>';
-   h += L.length ? L.map(function(x, i) { return compactMatchRow(x.m, i); }).join('') : '<div class="info">Yaklaşan maç bulunamadı.</div>';
+    h += L.length ? L.map(function(x, i) { return compactMatchRow(x.m, i); }).join('') : '<div class="info">Yaklaşan maç bulunamadı.</div>';
     document.getElementById('view').innerHTML = h;
   }
 
@@ -1253,7 +1470,7 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
     if (subPage === 'team') return renderTeam();
     if (subPage === 'stand') return renderStandings();
     if (subPage === 'karne') return renderKarne();
-    if (subPage === 'budget') return renderBudget();
+    if (subPage === 'method') return renderMethod();
     if (subPage === 'top') return renderTop();
 
     if (nav === 'home') return renderHome();
@@ -1274,7 +1491,7 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
     if (gs) { nav = 'matches'; subPage = null; mStatus = 'active'; mSport = gs.dataset.goSport; mLeague = 'all'; window.scrollTo(0, 0); render(); return; }
 
     var sb = e.target.closest && e.target.closest('[data-sub]');
-    if (sb) { prevNav = nav; subPage = sb.dataset.sub; window.scrollTo(0, 0); render(); return; }
+    if (sb) { subPage = sb.dataset.sub; window.scrollTo(0, 0); render(); return; }
 
     var bk = e.target.closest && e.target.closest('[data-back]');
     if (bk) { subPage = null; window.scrollTo(0, 0); render(); return; }
@@ -1285,7 +1502,6 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
     var tm = e.target.closest && e.target.closest('[data-team]');
     if (tm) { teamName = tm.dataset.team; subPage = 'team'; window.scrollTo(0, 0); render(); return; }
 
-    /* Maçlar Sekmesi Filtreleri */
     var ms = e.target.closest && e.target.closest('[data-mstat]');
     if (ms) { mStatus = ms.dataset.mstat; render(); return; }
     var msp = e.target.closest && e.target.closest('[data-msp]');
@@ -1293,7 +1509,6 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
     var mlg = e.target.closest && e.target.closest('[data-mlg]');
     if (mlg) { mLeague = mlg.dataset.mlg; render(); return; }
 
-    /* Kuponlar Sekmesi Filtreleri & İşlemleri */
     var ct = e.target.closest && e.target.closest('[data-ctab]');
     if (ct) { cTab = ct.dataset.ctab; render(); return; }
     var ssp = e.target.closest && e.target.closest('[data-ssp]');
@@ -1334,6 +1549,52 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
       return;
     }
 
+    /* Story Görseli Oluşturma Butonları */
+    var stMy = e.target.closest && e.target.closest('[data-story-my]');
+    if (stMy) {
+      var stat = analyzeUserSlip();
+      if (!stat) return;
+      var rows = USLIP.map(function(it) {
+        var m = byId[it.id];
+        return { match: m ? m.h + ' – ' + m.a : it.id, pick: it.pick + ' (%' + it.prob + ')', status: '' };
+      });
+      generateStoryCard('Kişisel Analiz Kuponum', USLIP.length + ' Maçlık Seçim', rows, 'Kupon Güç Skoru: %' + stat.totalPct);
+      return;
+    }
+
+    var stSys = e.target.closest && e.target.closest('[data-story-sys]');
+    if (stSys) {
+      var sRows = [];
+      Object.keys(D).forEach(function(sp) {
+        D[sp].pk.forEach(function(p) {
+          if (isPickActiveToday(p) && byId[p.id]) {
+            sRows.push({ match: byId[p.id].h + ' – ' + byId[p.id].a, pick: p.p, status: '' });
+          }
+        });
+      });
+      if (sRows.length) {
+        generateStoryCard('Günün Sistem Kuponu', sRows.length + ' Aktif Analiz', sRows, 'İstatistiksel Model Seçkisi');
+      }
+      return;
+    }
+
+    var stUh = e.target.closest && e.target.closest('[data-story-uhist]');
+    if (stUh) {
+      var uhObj = UHIST.filter(function(x) { return x.id === +stUh.dataset.storyUhist; })[0];
+      if (!uhObj) return;
+      var uRows = uhObj.items.map(function(it) {
+        var m = byId[it.id];
+        var res = m && m.fin ? evaluatePick(it.pick, m) : null;
+        return {
+          match: m ? m.h + ' – ' + m.a : it.id,
+          pick: it.pick,
+          status: res === 't' ? 'TUTTU' : (res === 'm' ? 'TUTMADI' : 'BEKLİYOR')
+        };
+      });
+      generateStoryCard('Kupon Karnem', uhObj.date, uRows, 'SporAnaliz Performans Kartı');
+      return;
+    }
+
     var delUh = e.target.closest && e.target.closest('[data-del-uhist]');
     if (delUh) {
       var targetId = +delUh.dataset.delUhist;
@@ -1359,35 +1620,22 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
           if (isPickActiveToday(p) && byId[p.id]) lines.push('- ' + byId[p.id].h + ' – ' + byId[p.id].a + ': ' + p.p);
         });
       });
+      lines.push('18+ · Yalnızca istatistiksel analiz önerisidir.');
       var txt = lines.join('\n');
       if (navigator.share) navigator.share({ text: txt }).catch(function() {});
       else if (navigator.clipboard) navigator.clipboard.writeText(txt).then(function() { toast('Kupon kopyalandı'); });
       return;
     }
 
-    /* Araçlar & Diğer İşlemler */
     var stlg = e.target.closest && e.target.closest('[data-stlg]');
     if (stlg) { stLeague = stlg.dataset.stlg; render(); return; }
 
     var fv = e.target.closest && e.target.closest('[data-fav]');
     if (fv) { FAV[fv.dataset.fav] = !FAV[fv.dataset.fav]; sv('sa-fav', FAV); render(); return; }
 
-    var bl = e.target.closest && e.target.closest('[data-bl]');
-    if (bl) { BUD.lim = parseFloat(document.getElementById('blim').value) || 0; sv('sa-bud', BUD); toast('Limit kaydedildi'); render(); return; }
-
-    var bd = e.target.closest && e.target.closest('[data-bad]');
-    if (bd) {
-      var am = parseFloat(document.getElementById('bamt').value);
-      if (am > 0) { BUD.log.push({ t: bd.dataset.bad, a: am, ts: Date.now() }); sv('sa-bud', BUD); render(); }
-      return;
-    }
-
-    var bx = e.target.closest && e.target.closest('[data-bdel]');
-    if (bx) { BUD.log.splice(+bx.dataset.bdel, 1); sv('sa-bud', BUD); render(); return; }
-
     var kc = e.target.closest && e.target.closest('[data-bkc]');
     if (kc && navigator.clipboard) {
-      navigator.clipboard.writeText(JSON.stringify({ f: FAV, b: BUD, n: NOTES, us: USLIP, uh: UHIST })).then(function() { toast('Yedek kopyalandı'); });
+      navigator.clipboard.writeText(JSON.stringify({ f: FAV, n: NOTES, us: USLIP, uh: UHIST })).then(function() { toast('Yedek kopyalandı'); });
       return;
     }
 
@@ -1395,8 +1643,8 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
     if (kr) {
       try {
         var o = JSON.parse(document.getElementById('bkBox').value);
-        FAV = o.f || {}; BUD = o.b || { lim: 0, log: [] }; NOTES = o.n || {}; USLIP = o.us || []; UHIST = o.uh || [];
-        sv('sa-fav', FAV); sv('sa-bud', BUD); sv('sa-notes', NOTES); sv('sa-uslip', USLIP); sv('sa-uhist', UHIST);
+        FAV = o.f || {}; NOTES = o.n || {}; USLIP = o.us || []; UHIST = o.uh || [];
+        sv('sa-fav', FAV); sv('sa-notes', NOTES); sv('sa-uslip', USLIP); sv('sa-uhist', UHIST);
         updateSlipBadge();
         toast('Yedek geri yüklendi');
         render();
@@ -1430,7 +1678,6 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
 
   setInterval(ledTick, 1000);
 
-  /* --- PWA Kurulum & Service Worker --- */
   var deferredPrompt = null;
   var installBtn = document.getElementById('installBtn');
   window.addEventListener('beforeinstallprompt', function(e) {
