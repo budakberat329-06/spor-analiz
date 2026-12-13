@@ -182,6 +182,36 @@
           "p": "Juventus MS 1",
           "why": "Juventus evinde gol ortalaması ve formda belirgin önde (%71)",
           "c": 2
+        },
+        {
+          "id": "espn-tr-401888363",
+          "p": "Çifte şans 1-X",
+          "why": "Amed SK iç saha avantajı, yenilmeme ihtimali %79",
+          "c": 2
+        },
+        {
+          "id": "espn-seriea-401874996",
+          "p": "Inter MS 2",
+          "why": "Inter deplasmanda form ve gol istatistiğiyle net favori (%78)",
+          "c": 3
+        },
+        {
+          "id": "espn-seriea-401875016",
+          "p": "Çifte şans X-2",
+          "why": "Lazio puan alma ihtimali %76",
+          "c": 2
+        },
+        {
+          "id": "espn-tr-401888219",
+          "p": "Çifte şans X-2",
+          "why": "Fenerbahçe puan alma ihtimali %75",
+          "c": 2
+        },
+        {
+          "id": "espn-buli-401884700",
+          "p": "Bayern Münih MS 1",
+          "why": "Bayern Münih evinde gol ortalaması ve formda belirgin önde (%74)",
+          "c": 3
         }
       ],
       "ms": [
@@ -1129,7 +1159,8 @@
               "2.5 üst",
               "Orta"
             ]
-          ]
+          ],
+          "fin": "5–0"
         },
         {
           "id": "ars1",
@@ -1778,7 +1809,8 @@
               "2.5 üst",
               "Orta"
             ]
-          ]
+          ],
+          "fin": "2–1"
         },
         {
           "id": "espn-epl-401879205",
@@ -2489,7 +2521,8 @@
               "2.5 üst",
               "Orta"
             ]
-          ]
+          ],
+          "fin": "0–3"
         },
         {
           "id": "espn-uel-401915511",
@@ -4494,7 +4527,8 @@
               "X-2 (Milan kazanır ya da berabere)",
               "Orta"
             ]
-          ]
+          ],
+          "fin": "1–1"
         },
         {
           "id": "espn-seriea-401875032",
@@ -5005,6 +5039,260 @@
           ],
           "fnote": "Lyon 13 maçta 7G 2B 4M (23 puan, 4. sıra). Marseille 13 maçta 8G 0B 5M (24 puan, 2. sıra).",
           "bf": [
+            [
+              "Karşılıklı gol var",
+              "Düşük"
+            ]
+          ],
+          "fin": "1–2"
+        },
+        {
+          "id": "espn-tr-401888363",
+          "lig": "Süper Lig",
+          "d": "2026-12-18T20:00:00+03:00",
+          "h": "Amed SK",
+          "a": "Göztepe",
+          "pr": [
+            61,
+            18,
+            21
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Amed SK (%61).",
+          "c": 2,
+          "bn": [
+            [
+              "30 puan",
+              "Amed SK"
+            ],
+            [
+              "22 puan",
+              "Göztepe"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Amed SK galibiyet",
+              "p": 60
+            },
+            {
+              "l": "Göztepe galibiyet",
+              "p": 40
+            }
+          ],
+          "fm": [
+            "LLWDW",
+            "LWLDW"
+          ],
+          "fnote": "Amed SK 15 maçta 9G 3B 3M (30 puan, 3. sıra). Göztepe 15 maçta 6G 4B 5M (22 puan, 10. sıra).",
+          "bf": [
+            [
+              "Amed SK MS 1",
+              "Orta"
+            ],
+            [
+              "1X (Amed SK kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "Karşılıklı gol var",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-tr-401888219",
+          "lig": "Süper Lig",
+          "d": "2026-12-18T20:00:00+03:00",
+          "h": "Kasımpaşa",
+          "a": "Fenerbahçe",
+          "pr": [
+            25,
+            23,
+            52
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Fenerbahçe (%52).",
+          "c": 2,
+          "bn": [
+            [
+              "27 puan",
+              "Kasımpaşa"
+            ],
+            [
+              "27 puan",
+              "Fenerbahçe"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Kasımpaşa galibiyet",
+              "p": 47
+            },
+            {
+              "l": "Fenerbahçe galibiyet",
+              "p": 53
+            }
+          ],
+          "fm": [
+            "WWLDW",
+            "WWDDD"
+          ],
+          "fnote": "Kasımpaşa 15 maçta 7G 6B 2M (27 puan, 6. sıra). Fenerbahçe 15 maçta 8G 3B 4M (27 puan, 5. sıra).",
+          "bf": [
+            [
+              "X-2 (Fenerbahçe kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "Karşılıklı gol var",
+              "Düşük"
+            ],
+            [
+              "2.5 üst",
+              "Düşük"
+            ]
+          ]
+        },
+        {
+          "id": "espn-buli-401884700",
+          "lig": "Bundesliga",
+          "d": "2026-12-18T22:30:00+03:00",
+          "h": "Bayern Münih",
+          "a": "Werder Bremen",
+          "pr": [
+            74,
+            14,
+            12
+          ],
+          "v": "Bayern Münih evinde favori. Beklenen gol: 3.29 – 1.18.",
+          "c": 3,
+          "bn": [
+            [
+              "26 puan",
+              "Bayern Münih"
+            ],
+            [
+              "19 puan",
+              "Werder Bremen"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Bayern Münih galibiyet",
+              "p": 54
+            },
+            {
+              "l": "Werder Bremen galibiyet",
+              "p": 38
+            }
+          ],
+          "fnote": "Bayern Münih 13 maçta 7G 5B 1M (26 puan, 4. sıra). Werder Bremen 13 maçta 5G 4B 4M (19 puan, 7. sıra).",
+          "bf": [
+            [
+              "Bayern Münih MS 1",
+              "Yüksek"
+            ],
+            [
+              "1X (Bayern Münih kazanır ya da berabere)",
+              "Yüksek"
+            ],
+            [
+              "Karşılıklı gol var",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-seriea-401875016",
+          "lig": "Serie A",
+          "d": "2026-12-18T20:30:00+03:00",
+          "h": "Frosinone",
+          "a": "Lazio",
+          "pr": [
+            24,
+            20,
+            56
+          ],
+          "v": "Dengeli eşleşme, önde görünen taraf: Lazio (%56).",
+          "c": 2,
+          "bn": [
+            [
+              "27 puan",
+              "Frosinone"
+            ],
+            [
+              "39 puan",
+              "Lazio"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Frosinone galibiyet",
+              "p": 53
+            },
+            {
+              "l": "Lazio galibiyet",
+              "p": 80
+            }
+          ],
+          "fnote": "Frosinone 15 maçta 8G 3B 4M (27 puan, 6. sıra). Lazio 15 maçta 12G 3B 0M (39 puan, 1. sıra).",
+          "bf": [
+            [
+              "X-2 (Lazio kazanır ya da berabere)",
+              "Orta"
+            ],
+            [
+              "Karşılıklı gol var",
+              "Orta"
+            ],
+            [
+              "2.5 üst",
+              "Orta"
+            ]
+          ]
+        },
+        {
+          "id": "espn-seriea-401874996",
+          "lig": "Serie A",
+          "d": "2026-12-18T22:45:00+03:00",
+          "h": "Lecce",
+          "a": "Inter",
+          "pr": [
+            9,
+            13,
+            78
+          ],
+          "v": "Inter deplasmanda favori. Beklenen gol: 1.07 – 3.50.",
+          "c": 3,
+          "bn": [
+            [
+              "13 puan",
+              "Lecce"
+            ],
+            [
+              "34 puan",
+              "Inter"
+            ]
+          ],
+          "rg": [
+            {
+              "l": "Lecce galibiyet",
+              "p": 27
+            },
+            {
+              "l": "Inter galibiyet",
+              "p": 67
+            }
+          ],
+          "fnote": "Lecce 15 maçta 4G 1B 10M (13 puan, 15. sıra). Inter 15 maçta 10G 4B 1M (34 puan, 2. sıra).",
+          "bf": [
+            [
+              "Inter MS 2",
+              "Yüksek"
+            ],
+            [
+              "X-2 (Inter kazanır ya da berabere)",
+              "Yüksek"
+            ],
             [
               "Karşılıklı gol var",
               "Düşük"
@@ -5919,9 +6207,9 @@
           "h": "Oklahoma City Thunder",
           "a": "Toronto Raptors",
           "pr": [
-            59,
+            58,
             0,
-            41
+            42
           ],
           "bn": [
             [
@@ -5950,9 +6238,9 @@
           "h": "Indiana Pacers",
           "a": "Detroit Pistons",
           "pr": [
-            42,
+            35,
             0,
-            58
+            65
           ],
           "bn": [
             [
@@ -5981,9 +6269,9 @@
           "h": "Chicago Bulls",
           "a": "Houston Rockets",
           "pr": [
-            17,
+            18,
             0,
-            83
+            82
           ],
           "bn": [
             [
@@ -6012,9 +6300,9 @@
           "h": "San Antonio Spurs",
           "a": "LA Clippers",
           "pr": [
-            85,
+            84,
             0,
-            15
+            16
           ],
           "bn": [
             [
@@ -6790,6 +7078,84 @@
               "Orta"
             ]
           ]
+        },
+        {
+          "id": "espn-nba-401910130",
+          "lig": "NBA",
+          "d": "2026-12-18T03:00:00+03:00",
+          "h": "Indiana Pacers",
+          "a": "Portland Trail Blazers",
+          "pr": [
+            46,
+            0,
+            54
+          ],
+          "bn": [
+            [
+              "%46",
+              "Pacers · ESPN/Model"
+            ],
+            [
+              "%54",
+              "Blazers"
+            ]
+          ],
+          "fnote": "Indiana Pacers (9-15, ort. 113.0 sayı) — Portland Trail Blazers (15-10, ort. 114.0 sayı).",
+          "v": "Çekişmeli NBA eşleşmesi, Portland Trail Blazers hafif önde (%54).",
+          "c": 1,
+          "bf": []
+        },
+        {
+          "id": "espn-nba-401910131",
+          "lig": "NBA",
+          "d": "2026-12-18T03:00:00+03:00",
+          "h": "Philadelphia 76ers",
+          "a": "Dallas Mavericks",
+          "pr": [
+            51,
+            0,
+            49
+          ],
+          "bn": [
+            [
+              "%51",
+              "76ers · ESPN/Model"
+            ],
+            [
+              "%49",
+              "Mavericks"
+            ]
+          ],
+          "fnote": "Philadelphia 76ers (18-8, ort. 111.7 sayı) — Dallas Mavericks (13-10, ort. 112.7 sayı).",
+          "v": "Çekişmeli NBA eşleşmesi, Philadelphia 76ers hafif önde (%51).",
+          "c": 1,
+          "bf": []
+        },
+        {
+          "id": "espn-nba-401910132",
+          "lig": "NBA",
+          "d": "2026-12-18T05:00:00+03:00",
+          "h": "Denver Nuggets",
+          "a": "Atlanta Hawks",
+          "pr": [
+            46,
+            0,
+            54
+          ],
+          "bn": [
+            [
+              "%46",
+              "Nuggets · ESPN/Model"
+            ],
+            [
+              "%54",
+              "Hawks"
+            ]
+          ],
+          "fnote": "Denver Nuggets (13-10, ort. 115.3 sayı) — Atlanta Hawks (15-9, ort. 114.5 sayı).",
+          "v": "Çekişmeli NBA eşleşmesi, Atlanta Hawks hafif önde (%54).",
+          "c": 1,
+          "bf": []
         }
       ]
     },
@@ -7291,6 +7657,36 @@
         77
       ],
       "Beşiktaş 3. sırada ve ilk 14 haftada 34 gol attı. Vlahović’in sakatlığının bu maçı etkileyip etkilemeyeceği belli değil. Gaziantep 17. sırada."
+    ],
+    [
+      "18T20:00",
+      "Amed SK",
+      "Göztepe",
+      30,
+      22,
+      60,
+      40,
+      [
+        61,
+        18,
+        21
+      ],
+      "Dengeli eşleşme, önde görünen taraf: Amed SK (%61)."
+    ],
+    [
+      "18T20:00",
+      "Kasımpaşa",
+      "Fenerbahçe",
+      27,
+      27,
+      47,
+      53,
+      [
+        25,
+        23,
+        52
+      ],
+      "Dengeli eşleşme, önde görünen taraf: Fenerbahçe (%52)."
     ]
   ],
   "ST": [
@@ -8570,7 +8966,8 @@
     "ars1": "t",
     "s7": "t",
     "s6": "m",
-    "s8": "m"
+    "s8": "m",
+    "rm1": "t"
   },
   "PR": {
     "f1": [
@@ -8954,24 +9351,24 @@
       81
     ],
     "espn-nba-401910099": [
-      59,
+      58,
       0,
-      41
+      42
     ],
     "espn-nba-401910100": [
-      42,
+      35,
       0,
-      58
+      65
     ],
     "espn-nba-401910101": [
-      17,
+      18,
       0,
-      83
+      82
     ],
     "espn-nba-401910102": [
-      85,
+      84,
       0,
-      15
+      16
     ],
     "espn-nba-401910103": [
       42,
@@ -9397,6 +9794,46 @@
       40,
       26,
       34
+    ],
+    "espn-tr-401888363": [
+      61,
+      18,
+      21
+    ],
+    "espn-tr-401888219": [
+      25,
+      23,
+      52
+    ],
+    "espn-buli-401884700": [
+      74,
+      14,
+      12
+    ],
+    "espn-seriea-401875016": [
+      24,
+      20,
+      56
+    ],
+    "espn-seriea-401874996": [
+      9,
+      13,
+      78
+    ],
+    "espn-nba-401910130": [
+      46,
+      0,
+      54
+    ],
+    "espn-nba-401910131": [
+      51,
+      0,
+      49
+    ],
+    "espn-nba-401910132": [
+      46,
+      0,
+      54
     ]
   },
   "FMT": {
@@ -9571,7 +10008,12 @@
     "espn-uecl-401915620": 82,
     "espn-uecl-401915623": 81,
     "espn-seriea-401875032": 78,
-    "espn-seriea-401874783": 71
+    "espn-seriea-401874783": 71,
+    "espn-tr-401888363": 79,
+    "espn-seriea-401874996": 78,
+    "espn-seriea-401875016": 76,
+    "espn-tr-401888219": 75,
+    "espn-buli-401884700": 74
   },
   "NOTE": {
     "f1": "Fenerbahçe’yi %65 favori gördüm ama LASK evinde iki gol atıp 2-2 kaldı. Fenerbahçe’nin bir önceki lig maçı da 2-2 bitmişti. Sıralama ve forma baktım, takımın deplasmandaki savunma açıklarını hafife aldım. Aynı maçta 1.5 üst fikri tutardı, sadece sonuç bahsi tutmadı.",
@@ -10764,17 +11206,17 @@
           "Manchester United",
           2,
           5,
-          7,
-          -12,
+          8,
+          -13,
           11
         ],
         [
           "Crystal Palace",
-          2,
+          3,
           2,
           10,
-          -17,
-          8
+          -16,
+          11
         ]
       ]
     },
@@ -10791,11 +11233,11 @@
         ],
         [
           "Real Madrid",
-          12,
+          13,
           1,
           3,
-          25,
-          37
+          30,
+          40
         ],
         [
           "Atlético Madrid",
@@ -10873,8 +11315,8 @@
           "Osasuna",
           5,
           4,
-          6,
-          -8,
+          7,
+          -13,
           19
         ],
         [
@@ -10955,6 +11397,14 @@
           30
         ],
         [
+          "Bayer Leverkusen",
+          9,
+          1,
+          3,
+          13,
+          28
+        ],
+        [
           "SC Freiburg",
           8,
           3,
@@ -10969,14 +11419,6 @@
           1,
           19,
           26
-        ],
-        [
-          "Bayer Leverkusen",
-          8,
-          1,
-          3,
-          10,
-          25
         ],
         [
           "RB Leipzig",
@@ -10998,8 +11440,8 @@
           "Werder Bremen",
           5,
           4,
-          3,
-          5,
+          4,
+          2,
           19
         ],
         [
@@ -11114,10 +11556,10 @@
         [
           "Milan",
           10,
-          3,
+          4,
           1,
           16,
-          33
+          34
         ],
         [
           "Roma",
@@ -11162,10 +11604,10 @@
         [
           "Napoli",
           5,
-          4,
+          5,
           5,
           4,
-          19
+          20
         ],
         [
           "Atalanta",
@@ -11270,11 +11712,11 @@
         ],
         [
           "Marseille",
-          8,
+          9,
           0,
           5,
-          10,
-          24
+          11,
+          27
         ],
         [
           "Paris FC",
@@ -11288,8 +11730,8 @@
           "Lyon",
           7,
           2,
-          4,
-          6,
+          5,
+          5,
           23
         ],
         [
@@ -11527,6 +11969,10 @@
     "s8": {
       "res": "m",
       "at": "2026-12-13T20:16:30.852Z"
+    },
+    "rm1": {
+      "res": "t",
+      "at": "2026-12-13T22:13:34.520Z"
     }
   }
 }
