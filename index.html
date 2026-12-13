@@ -296,6 +296,23 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
 .fr{display:flex;align-items:center;justify-content:space-between;margin:8px 0;font-size:13px}
 .st{font-style:normal;cursor:pointer;color:var(--amb);margin:0 6px;font-size:18px}
 
+/* Son 5 Maç Detaylı Liste & Kafa Kafaya (H2H) */
+.f5-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}
+@media(max-width:460px){.f5-grid{grid-template-columns:1fr}}
+.f5-col{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:9px 10px}
+.f5-hd{font-size:12px;font-weight:800;color:var(--neon);margin-bottom:6px;padding-bottom:5px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.f5-row{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:12px;padding:4px 0;border-bottom:1px dashed var(--line)}
+.f5-row:last-child{border:0}
+.f5-opp{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--ink)}
+.f5-sc{display:inline-flex;align-items:center;gap:5px;flex-shrink:0;font-weight:700;font-size:11.5px}
+.f5-b{display:inline-grid;place-items:center;width:19px;height:19px;border-radius:5px;font:800 10.5px inherit;color:#fff}
+.f5-b.W{background:#16a34a}.f5-b.D{background:#64748b}.f5-b.L{background:#dc2626}
+.h2h-row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:7px 0;border-bottom:1px dashed var(--line);font-size:12.5px}
+.h2h-row:last-child{border:0}
+.h2h-dt{color:var(--mute);font-size:11px;flex-shrink:0}
+.h2h-mt{flex:1;text-align:center;font-weight:700}
+.h2h-sc{font:900 12.5px ui-monospace,Menlo,monospace;color:var(--neon);background:var(--neon-soft);padding:2px 8px;border-radius:7px;flex-shrink:0}
+
 /* Model mi Sen mi? Düello Kartı */
 .duel{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;text-align:center;padding:6px 0}
 .duel-side{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px 8px}
@@ -408,14 +425,14 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
 
   var FAV = ld('sa-fav', {});
   var NOTES = ld('sa-notes', {});
-  var USLIP = ld('sa-uslip', []); // [{id, pick, prob}]
-  var UHIST = ld('sa-uhist', []); // [{id, date, items:[{id, pick, prob}]}]
+  var USLIP = ld('sa-uslip', []);
+  var UHIST = ld('sa-uhist', []);
 
   /* --- Uygulama Durumu --- */
   var D = {}, SL = [], ST = [], STANDINGS = {}, TEAMS = {}, R = {}, PR = {}, FMT = {}, GFA = {}, PP = {}, NOTE = {};
   var byId = {}, ALL = [], INPK = {};
-  var nav = 'home';       // home | matches | coupons | tools
-  var subPage = null;     // null | detail | team | karne | method | stand | top
+  var nav = 'home';
+  var subPage = null;
   var detId = null;
   var teamName = '';
 
@@ -424,7 +441,7 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
   var mLeague = 'all';
   var mQuery = '';
 
-  var cTab = 'sys';       // sys | my | hist
+  var cTab = 'sys';
   var sysSport = 'all';
   var sysLvl = 'all';
   var openHist = {};
@@ -447,7 +464,6 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
   var TEAM_ALIAS = { 'Dortmund': 'Borussia Dortmund', 'Dubai': 'Dubai Basketbol' };
   function resolveTeamName(name) { return TEAM_ALIAS[name] || name; }
 
-  /* --- Yasal Uyarı Metni --- */
   function legalFooterHtml() {
     return '<div class="legal-box">' +
       '<b>18+ · Sorumlu Kullanım & Yasal Bilgilendirme:</b> Bu uygulama yalnızca istatistiksel veri analizi ve olasılık modellemesi sunar. ' +
@@ -648,7 +664,7 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
       var item = { id: matchId, pick: customPick || def.pick, prob: customProb || def.prob };
       if (idx > -1) {
         USLIP[idx] = item;
-        toast('Maç tercihi güncellendi (Çakışma önlendi)');
+        toast('Maç tercihi güncellendi');
       } else {
         USLIP.push(item);
         toast('Kuponuma eklendi (' + USLIP.length + ' maç)');
@@ -693,14 +709,13 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
     }
   }
 
-  /* --- Instagram Story Görsel Kartı Üretici (1080x1920 PNG) --- */
+  /* --- Instagram Story Görsel Kartı Üretici --- */
   function generateStoryCard(title, subtitle, rows, footerBadge) {
     var canvas = document.createElement('canvas');
     canvas.width = 1080;
     canvas.height = 1920;
     var ctx = canvas.getContext('2d');
 
-    /* Arka Plan (OLED Siyah + Hafif Neon Işıma) */
     ctx.fillStyle = '#000000';
     ctx.fillRect(0, 0, 1080, 1920);
 
@@ -710,7 +725,6 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
     ctx.fillStyle = grad;
     ctx.fillRect(0, 0, 1080, 1920);
 
-    /* Üst Marka Rozeti */
     ctx.fillStyle = '#10b981';
     ctx.beginPath();
     ctx.arc(105, 135, 14, 0, Math.PI * 2);
@@ -726,7 +740,6 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
     ctx.font = '700 28px system-ui, -apple-system, sans-serif';
     ctx.fillText(new Date().toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric' }), 105, 205);
 
-    /* Başlık */
     ctx.fillStyle = '#ffffff';
     ctx.font = '900 62px system-ui, -apple-system, sans-serif';
     ctx.fillText(title, 90, 315);
@@ -735,7 +748,6 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
     ctx.font = '800 34px system-ui, -apple-system, sans-serif';
     ctx.fillText(subtitle, 90, 372);
 
-    /* Ana Bilet Kartı */
     var cardY = 430;
     var maxRows = rows.slice(0, 7);
     var cardH = Math.max(420, maxRows.length * 165 + 120);
@@ -771,7 +783,6 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
       }
     });
 
-    /* Alt Özet Kutusu */
     var footY = cardY + cardH + 55;
     ctx.fillStyle = 'rgba(16, 185, 129, 0.14)';
     ctx.strokeStyle = '#10b981';
@@ -782,7 +793,6 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
     ctx.font = '900 38px system-ui, -apple-system, sans-serif';
     ctx.fillText(footerBadge, 120, footY + 78);
 
-    /* Yasal Dipnot */
     ctx.fillStyle = '#828fa6';
     ctx.font = '600 24px system-ui, -apple-system, sans-serif';
     ctx.fillText('18+ · Yalnızca istatistiksel analiz önerisidir · spor-analiz.vercel.app', 125, 1830);
@@ -1022,7 +1032,7 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
     document.getElementById('view').innerHTML = h;
   }
 
-  /* --- 3. KUPONLAR (Sistem + Kuponum [Zayıf Halka + Story] + Geçmiş) --- */
+  /* --- 3. KUPONLAR --- */
   function renderCoupons() {
     var activeSysPicks = [];
     var pastSysPicks = [];
@@ -1042,7 +1052,6 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
       '<button class="' + (cTab === 'hist' ? 'on' : '') + '" data-ctab="hist" type="button">Geçmiş <span class="cnt">' + (pastSysPicks.length + UHIST.length) + '</span></button>' +
     '</div>';
 
-    /* SEKME A: SİSTEM KUPONU */
     if (cTab === 'sys') {
       var LV = { g: 3, d: 2, r: 1 };
       h += '<div class="flt">' +
@@ -1087,7 +1096,6 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
       h += '</div>';
     }
 
-    /* SEKME B: KUPONUM (Zayıf Halka Analizi + Story Kartı) */
     if (cTab === 'my') {
       var stat = analyzeUserSlip();
       h += '<div class="ticket"><div class="tk-h"><b>Kişisel Kuponum</b><small>' + USLIP.length + ' maç seçili</small></div>';
@@ -1137,7 +1145,6 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
       h += '</div>';
     }
 
-    /* SEKME C: GEÇMİŞ KUPONLAR */
     if (cTab === 'hist') {
       if (UHIST.length) {
         h += '<div class="sec"><span>Kaydettiğim Kişisel Kuponlar</span><span>' + UHIST.length + ' kupon</span></div>';
@@ -1268,7 +1275,6 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
     document.getElementById('view').innerHTML = h;
   }
 
-  /* Karne + Kalibrasyon Grafiği + Model mi Sen mi? Düellosu */
   function renderKarne() {
     var ps = [];
     Object.keys(D).forEach(function(k) { D[k].pk.forEach(function(p) { ps.push({ k: k, p: p }); }); });
@@ -1276,7 +1282,6 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
     var T = function(a) { return a.filter(function(x) { return R[x.p.id] === 't'; }).length; };
     var sysPct = rs.length ? Math.round(T(rs) / rs.length * 100) : 0;
 
-    /* Kullanıcının kaydettiği kuponlardaki sonuçlanmış maçlar */
     var uSettled = 0, uWon = 0;
     UHIST.forEach(function(uh) {
       uh.items.forEach(function(it) {
@@ -1289,7 +1294,6 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
 
     var h = '<div class="back" data-back="1">← Araçlara Dön</div><div class="hd"><span>🎯</span>Başarı Karnesi & Kalibrasyon</div>';
 
-    /* Model mi Sen mi? Düello Kartı */
     h += '<div class="dc"><div class="lbl">Model mi Sen mi? (İsabet Düellosu)</div>' +
       '<div class="duel">' +
         '<div class="duel-side' + (sysPct >= userPct && rs.length ? ' win' : '') + '"><span>🤖 Sistem Modeli</span><b>%' + sysPct + '</b><small>' + T(rs) + ' / ' + rs.length + ' tahmin</small></div>' +
@@ -1302,7 +1306,6 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
     } else {
       h += '<div class="dc g2">' + ring({ p: sysPct, l: 'Sistem Genel İsabet (' + T(rs) + '/' + rs.length + ')' }) + '</div>';
 
-      /* Olasılık Dilimi Kalibrasyon Grafiği ("Dediklerimiz gerçekte kaç kez tuttu?") */
       var buckets = [
         { label: '%75+ Yüksek İhtimal', min: 75, max: 100 },
         { label: '%60 – %74 Orta-Yüksek', min: 60, max: 74 },
@@ -1332,7 +1335,6 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
     document.getElementById('view').innerHTML = h;
   }
 
-  /* "Nasıl Hesaplıyoruz?" Şeffaflık Sayfası */
   function renderMethod() {
     var h = '<div class="back" data-back="1">← Araçlara Dön</div><div class="hd"><span>📐</span>Nasıl Hesaplıyoruz?</div>' +
       '<div class="dc"><div class="lbl">1. Çok Kaynaklı Olasılık Birleştirme</div>' +
@@ -1418,10 +1420,45 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
       '</div>';
     }
 
-    if (m.fm && (m.fm[0] || m.fm[1])) {
+    /* Son 5 Maç Formu (Detaylı skor listesi + yoksa harf rozetleri) */
+    var hasLast5 = (m.last5_h && m.last5_h.length) || (m.last5_a && m.last5_a.length);
+    if (hasLast5) {
+      var trMap = { W: 'G', D: 'B', L: 'M' };
+      h += '<div class="dc"><div class="lbl">Son 5 Maç Performansı</div><div class="f5-grid">';
+      [[m.h, m.last5_h], [m.a, m.last5_a]].forEach(function(pair) {
+        var tName = pair[0], list = pair[1] || [];
+        h += '<div class="f5-col"><div class="f5-hd"><span>' + tName + '</span><span>' + list.length + ' maç</span></div>';
+        if (!list.length) {
+          h += '<div class="foot" style="margin:8px 0">Veri yok</div>';
+        } else {
+          list.forEach(function(g) {
+            var resCode = g.r || 'D';
+            h += '<div class="f5-row">' +
+              '<span class="f5-opp" title="' + (g.opp || '') + '">' + (g.opp || '-') + '</span>' +
+              '<span class="f5-sc"><span>' + (g.sc || '') + '</span><u class="f5-b ' + resCode + '">' + (trMap[resCode] || resCode) + '</u></span>' +
+            '</div>';
+          });
+        }
+        h += '</div>';
+      });
+      h += '</div></div>';
+    } else if (m.fm && (m.fm[0] || m.fm[1])) {
       h += '<div class="dc"><div class="lbl">Son 5 Maç Formu</div>';
       [[m.h, m.fm[0]], [m.a, m.fm[1]]].forEach(function(x) {
         if (x[1]) h += '<div class="fr"><span>' + x[0] + '</span><span>' + x[1].split('').map(function(c) { return '<u class="fd ' + c + '">' + ({ W: 'G', D: 'B', L: 'M' })[c] + '</u>'; }).join('') + '</span></div>';
+      });
+      h += '</div>';
+    }
+
+    /* Kafa Kafaya (H2H) Geçmiş Karşılaşmalar */
+    if (m.h2h && m.h2h.length) {
+      h += '<div class="dc"><div class="lbl">Kafa Kafaya (Son Karşılaşmalar)</div>';
+      m.h2h.forEach(function(x) {
+        h += '<div class="h2h-row">' +
+          '<span class="h2h-dt">' + (x.d || '') + '</span>' +
+          '<span class="h2h-mt">' + (x.h || '') + ' – ' + (x.a || '') + '</span>' +
+          '<span class="h2h-sc">' + (x.sc || '-') + '</span>' +
+        '</div>';
       });
       h += '</div>';
     }
@@ -1549,7 +1586,6 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
       return;
     }
 
-    /* Story Görseli Oluşturma Butonları */
     var stMy = e.target.closest && e.target.closest('[data-story-my]');
     if (stMy) {
       var stat = analyzeUserSlip();
