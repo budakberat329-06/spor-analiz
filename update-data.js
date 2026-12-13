@@ -11,9 +11,13 @@ const ESPN_V2_STANDINGS = 'https://site.api.espn.com/apis/v2/sports';
 const FOOTBALL_LEAGUES = [
   { slug: 'tur.1', label: 'Süper Lig', prefix: 'tr' },
   { slug: 'uefa.champions', label: 'Şampiyonlar Ligi', prefix: 'ucl' },
+  { slug: 'uefa.europa', label: 'UEFA Avrupa Ligi', prefix: 'uel' },
+  { slug: 'uefa.europa.conf', label: 'UEFA Konferans Ligi', prefix: 'uecl' },
   { slug: 'eng.1', label: 'Premier Lig', prefix: 'epl' },
   { slug: 'esp.1', label: 'La Liga', prefix: 'laliga' },
-  { slug: 'ger.1', label: 'Bundesliga', prefix: 'buli' }
+  { slug: 'ger.1', label: 'Bundesliga', prefix: 'buli' },
+  { slug: 'ita.1', label: 'Serie A', prefix: 'seriea' },
+  { slug: 'fra.1', label: 'Ligue 1', prefix: 'ligue1' }
 ];
 
 const TEAM_NAME_MAP = {
@@ -37,8 +41,13 @@ const TEAM_NAME_MAP = {
   'Bayer Leverkusen': 'Bayer Leverkusen',
   'Borussia Monchengladbach': 'Borussia Mönchengladbach',
   'Paris Saint-Germain': 'PSG',
+  'Olympique Lyonnais': 'Lyon',
+  'Olympique Marseille': 'Marsilya',
+  'AS Monaco': 'Monaco',
   'Internazionale': 'Inter',
   'AC Milan': 'Milan',
+  'AS Roma': 'Roma',
+  'SSC Napoli': 'Napoli',
   'Sporting CP': 'Sporting',
   'FC Porto': 'Porto',
   'Dortmund': 'Borussia Dortmund'
@@ -527,7 +536,6 @@ function upsertPick(pkList, PP, match, metrics, isLiveUpdateOnly) {
   if (!metrics || !metrics.pick) return;
   const existing = pkList.find((p) => p.id === match.id);
   if (existing) {
-    // Mevcut manuel/geçmiş kupon seçimini koru, sadece PP eksikse doldur
     if (!PP[match.id] && metrics.pickProb) PP[match.id] = Math.round(metrics.pickProb);
     return;
   }
@@ -554,8 +562,10 @@ async function main() {
           v: { n: 'Voleybol', ic: '🏐', c: '#ff5fa2', c2: '#a21a5d', ct: 'Voleybol kuponu', pk: [], ms: [] },
           m: { n: 'MMA', ic: '🥊', c: '#ff4d4d', c2: '#9b1313', ct: 'MMA kuponu', pk: [], ms: [] }
         },
-        SL: [], ST: [], TEAMS: {}, R: {}, PR: {}, FMT: {}, GFA: {}, PP: {}, NOTE: {}
+        SL: [], ST: [], STANDINGS: {}, TEAMS: {}, R: {}, PR: {}, FMT: {}, GFA: {}, PP: {}, NOTE: {}
       };
+
+  if (!data.STANDINGS) data.STANDINGS = {};
 
   const dayRange = [-2, -1, 0, 1, 2, 3, 4];
 
@@ -581,7 +591,16 @@ async function main() {
 
   const nbaStats = nbaStRaw ? parseNbaStandings(nbaStRaw) : {};
 
-  // 2) Süper Lig puan durumu (ST, GFA) ve güncel form (FMT)
+  // 2) Tüm futbol liglerinin puan durumlarını STANDINGS altında ve Süper Lig'i ST/GFA altında güncelle
+  for (const { lg, st } of footballData) {
+    if (st && st.rows.length > 0) {
+      data.STANDINGS[lg.prefix] = {
+        label: lg.label,
+        rows: st.rows.map((r) => [r.team, r.w, r.d, r.l, r.av, r.pts])
+      };
+    }
+  }
+
   const turBundle = footballData.find((x) => x.lg.slug === 'tur.1');
   if (turBundle && turBundle.st.rows.length > 0) {
     data.ST = turBundle.st.rows.map((r) => [r.team, r.w, r.d, r.l, r.av, r.pts]);
@@ -625,7 +644,6 @@ async function main() {
         ? `${homeComp.score}–${awayComp.score}`
         : null;
 
-      // ESPN form stringi yeniden eskiye gelir; FMT eskiden yeniye tutar
       const hForm = homeComp.form ? homeComp.form.split('').reverse().join('').slice(-5) : (data.FMT[home] || '');
       const aForm = awayComp.form ? awayComp.form.split('').reverse().join('').slice(-5) : (data.FMT[away] || '');
       if (lg.slug === 'tur.1') {
@@ -640,7 +658,6 @@ async function main() {
 
       const metrics = computeFootballMetrics({ home, away, hStat, aStat, hRec, aRec, hForm, aForm, comp });
 
-      // TEAMS içine yeni Avrupa takımlarını da ekle
       for (const [tName, tStat] of [[home, hStat], [away, aStat]]) {
         if (!data.TEAMS[tName]) {
           data.TEAMS[tName] = {
@@ -713,7 +730,7 @@ async function main() {
     data.SL = slMatches.map((m) => {
       const hs = turBundle.st.byTeam[m.h];
       const as = turBundle.st.byTeam[m.a];
-      const dtPart = String(m.d).slice(8, 16); // DDTHH:MM
+      const dtPart = String(m.d).slice(8, 16);
       return [
         dtPart,
         m.h,
@@ -791,11 +808,11 @@ async function main() {
     }
   }
 
-  // 5) UFC / MMA maçlarını işle (ana kart son 5 maç)
+  // 5) UFC / MMA maçlarını işle
   const ufcEvents = Array.isArray(ufcSb.events) ? ufcSb.events : [];
   for (const ev of ufcEvents) {
     const comps = Array.isArray(ev.competitions) ? ev.competitions : [];
-    const mainCard = comps.slice(-5); // ESPN'de son maçlar ana karttır
+    const mainCard = comps.slice(-5);
     for (let idx = 0; idx < mainCard.length; idx++) {
       const comp = mainCard[idx];
       if (!Array.isArray(comp.competitors) || comp.competitors.length < 2) continue;
@@ -855,7 +872,7 @@ async function main() {
     }
   }
 
-  // 6) Kupon önerilerini (pk) otomatik üret / tamamla (yüksek güven öncelikli, idempotent)
+  // 6) Kupon önerilerini (pk) otomatik üret
   const addTopPicks = (spKey, candidates, maxPerDay = 4) => {
     const msById = {};
     data.D[spKey].ms.forEach((m) => { msById[m.id] = m; });
@@ -882,11 +899,11 @@ async function main() {
     }
   };
 
-  addTopPicks('f', candidateFootballPicks, 5);
+  addTopPicks('f', candidateFootballPicks, 6);
   addTopPicks('b', candidateNbaPicks, 3);
   addTopPicks('m', candidateMmaPicks, 3);
 
-  // 7) Tüm maçları id ile indeksle ve biten maçların skorlarına göre R[id] sonuçlarını otomatik hesapla
+  // 7) Biten maçların skorlarına göre R[id] sonuçlarını hesapla
   const allMatchesById = {};
   Object.keys(data.D).forEach((sp) => {
     data.D[sp].ms.forEach((m) => { allMatchesById[m.id] = m; });
