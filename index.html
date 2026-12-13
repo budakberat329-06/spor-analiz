@@ -1141,7 +1141,7 @@ main{max-width:620px;margin:0 auto;padding:14px 14px 20px}
       return { m: m, mx: mx };
     }).sort(function(a, b) { return b.mx - a.mx; }).slice(0, 12);
     var h = '<div class="back" data-back="1">← Araçlara Dön</div><div class="hd"><span>🔥</span>En Yüksek İhtimal</div>';
-    h += L.length ? L.map(compactMatchRow).join('') : '<div class="info">Yaklaşan maç bulunamadı.</div>';
+   h += L.length ? L.map(function(x, i) { return compactMatchRow(x.m, i); }).join('') : '<div class="info">Yaklaşan maç bulunamadı.</div>';
     document.getElementById('view').innerHTML = h;
   }
 
