@@ -3350,9 +3350,9 @@
           "h": "Ajax Amsterdam",
           "a": "Getafe",
           "pr": [
-            78,
+            79,
             13,
-            9
+            8
           ],
           "v": "Ajax Amsterdam evinde favori. Beklenen gol: 3.50 – 0.86.",
           "c": 3,
@@ -3448,9 +3448,9 @@
           "h": "Atalanta",
           "a": "Mjällby AIF",
           "pr": [
-            57,
+            58,
             24,
-            19
+            18
           ],
           "v": "Dengeli eşleşme, önde görünen taraf: Atalanta (%49).",
           "c": 2,
@@ -3539,8 +3539,8 @@
           "a": "Egnatia",
           "pr": [
             55,
-            27,
-            18
+            26,
+            19
           ],
           "v": "Dengeli eşleşme, önde görünen taraf: Braga (%46).",
           "c": 2,
@@ -4578,7 +4578,8 @@
               "2.5 üst",
               "Orta"
             ]
-          ]
+          ],
+          "fin": "3–0"
         },
         {
           "id": "espn-seriea-401874783",
@@ -6550,9 +6551,9 @@
           "h": "Houston Rockets",
           "a": "New York Knicks",
           "pr": [
-            68,
+            67,
             0,
-            32
+            33
           ],
           "bn": [
             [
@@ -7869,14 +7870,6 @@
       27
     ],
     [
-      "Fenerbahçe",
-      8,
-      3,
-      4,
-      24,
-      27
-    ],
-    [
       "Kasımpaşa",
       7,
       6,
@@ -8016,7 +8009,7 @@
         ]
       ],
       "n": "Teknik direktör Emre Belözoğlu sarı kart cezasıyla Trabzonspor maçında kulübede olamayacak. Nathan Aké baldır kası sakatlığı yaşıyor, ancak haber 25 gün öncesine ait, güncel durumu doğrulayamadım. | Süper Lig: 15 maçta 8G 3B 4M, averaj +24, 27 puan (5. sıra).",
-      "s": "Sporkolik, Doğayıdınle (14. hafta), Mackolik, beIN SPORTS, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
+      "s": "Sporkolik, Doğayıdınle (14. hafta), Mackolik, beIN SPORTS, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
     },
     "Trabzonspor": {
       "p": [
@@ -8034,7 +8027,7 @@
         ]
       ],
       "n": "Ligin en iyi savunması: 14 maçta 8 gol yedi. Salah’ın gol sayısı kaynaklarda 9 ve 10 diye farklı görünüyor. Sarı kart cezası riski olan oyuncular var, isimlerini doğrulayamadım. | Süper Lig: 15 maçta 11G 1B 3M, averaj +21, 34 puan (2. sıra).",
-      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
+      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
     },
     "Galatasaray": {
       "p": [
@@ -8052,7 +8045,7 @@
         ]
       ],
       "n": "Kart ve sakatlık bilgisi doğrulanamadı. | Süper Lig: 15 maçta 12G 2B 1M, averaj +18, 38 puan (1. sıra).",
-      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
+      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
     },
     "Beşiktaş": {
       "p": [
@@ -8075,8 +8068,8 @@
           "Sakat (bilek/ayağ)"
         ]
       ],
-      "n": "Vlahović’in gol sayısı kaynaklarda 12 ve 13 diye farklı. Avrupa Ligi’nde Rashica da kadroda yok. | Süper Lig: 14 maçta 9G 2B 3M, averaj +17, 29 puan (4. sıra).",
-      "s": "Mackolik, Ajansspor, Sporkolik, Doğayıdınle, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
+      "n": "Vlahović’in gol sayısı kaynaklarda 12 ve 13 diye farklı. Avrupa Ligi’nde Rashica da kadroda yok. | Süper Lig: 15 maçta 10G 2B 3M, averaj +19, 32 puan (3. sıra).",
+      "s": "Mackolik, Ajansspor, Sporkolik, Doğayıdınle, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
     },
     "Manchester City": {
       "p": [
@@ -8236,7 +8229,7 @@
     },
     "Gaziantep FK": {
       "p": [],
-      "n": "Süper Lig güncel durum: 15 maçta 2G 2B 11M, averaj -16, 8 puan (17. sıra). 11 gol attı, 27 gol yedi. Son 5 maç: M-M-M-M-M.",
+      "n": "Süper Lig güncel durum: 15 maçta 2G 2B 11M, averaj -16, 8 puan (17. sıra). 11 gol attı, 27 gol yedi. Son 5 maç: M-M-M-M-B.",
       "s": "ESPN Public JSON (Süper Lig)"
     },
     "Eyüpspor": {
@@ -9118,7 +9111,8 @@
     "espn-nba-401910101": "m",
     "espn-nba-401910098": "t",
     "espn-nba-401910100": "m",
-    "s9": "t"
+    "s9": "t",
+    "espn-seriea-401875032": "t"
   },
   "PR": {
     "f1": [
@@ -9557,9 +9551,9 @@
       36
     ],
     "espn-nba-401910111": [
-      68,
+      67,
       0,
-      32
+      33
     ],
     "espn-nba-401910112": [
       42,
@@ -9762,9 +9756,9 @@
       11
     ],
     "espn-uecl-401915731": [
-      78,
+      79,
       13,
-      9
+      8
     ],
     "espn-uecl-401915627": [
       91,
@@ -9772,9 +9766,9 @@
       3
     ],
     "espn-uecl-401915626": [
-      57,
+      58,
       24,
-      19
+      18
     ],
     "espn-uecl-401915623": [
       53,
@@ -9783,8 +9777,8 @@
     ],
     "espn-uecl-401915614": [
       55,
-      27,
-      18
+      26,
+      19
     ],
     "espn-uecl-401915615": [
       54,
@@ -10200,7 +10194,7 @@
     "k4": "Lakers evinde favoriydi ama 1 sayı farkla kaybetti (119–120). Bir sonraki kuponda NBA bahsi sayısını azaltacağım."
   },
   "meta": {
-    "updatedAt": "2026-12-14T16:09:03.833Z",
+    "updatedAt": "2026-12-14T19:26:58.054Z",
     "source": "ESPN Public JSON"
   },
   "STANDINGS": {
@@ -10238,14 +10232,6 @@
           3,
           16,
           30
-        ],
-        [
-          "Fenerbahçe",
-          8,
-          3,
-          4,
-          24,
-          27
         ],
         [
           "Fenerbahçe",
@@ -11787,6 +11773,14 @@
           22
         ],
         [
+          "Atalanta",
+          6,
+          4,
+          5,
+          1,
+          22
+        ],
+        [
           "Napoli",
           5,
           5,
@@ -11795,19 +11789,11 @@
           20
         ],
         [
-          "Atalanta",
-          5,
-          4,
-          5,
-          -2,
-          19
-        ],
-        [
           "Genoa",
           5,
           2,
-          7,
-          -7,
+          8,
+          -10,
           17
         ],
         [
@@ -12178,6 +12164,10 @@
     "s9": {
       "res": "t",
       "at": "2026-12-14T19:07:04.803Z"
+    },
+    "espn-seriea-401875032": {
+      "res": "t",
+      "at": "2026-12-14T19:26:58.052Z"
     }
   }
 }
