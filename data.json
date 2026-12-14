@@ -899,8 +899,8 @@
           "v": "Beşiktaş 3. sırada ve ilk 14 haftada 34 gol attı. Vlahović’in sakatlığının bu maçı etkileyip etkilemeyeceği belli değil. Gaziantep 17. sırada.",
           "c": 2,
           "fm": [
-            "LLLLL",
-            "WWDWL"
+            "LLLLD",
+            "WDWLD"
           ],
           "fnote": "Gaziantep FK 14 maçta 2G 2B 10M (8 puan, 17. sıra). Beşiktaş 14 maçta 9G 2B 3M (29 puan, 4. sıra).",
           "bf": [
@@ -916,7 +916,8 @@
               "2.5 üst",
               "Düşük"
             ]
-          ]
+          ],
+          "fin": "1–3"
         },
         {
           "id": "h1",
@@ -2098,9 +2099,9 @@
           "h": "Espanyol",
           "a": "Celta Vigo",
           "pr": [
-            43,
+            42,
             33,
-            24
+            25
           ],
           "v": "Dengeli eşleşme, önde görünen taraf: Espanyol (%43).",
           "c": 2,
@@ -4537,9 +4538,9 @@
           "h": "Atalanta",
           "a": "Genoa",
           "pr": [
-            57,
+            58,
             21,
-            22
+            21
           ],
           "v": "Dengeli eşleşme, önde görünen taraf: Atalanta (%57).",
           "c": 2,
@@ -7785,9 +7786,9 @@
       "Gaziantep FK",
       "Beşiktaş",
       8,
-      29,
-      14,
-      64,
+      32,
+      13,
+      67,
       [
         9,
         14,
@@ -7844,6 +7845,14 @@
       34
     ],
     [
+      "Beşiktaş",
+      10,
+      2,
+      3,
+      19,
+      32
+    ],
+    [
       "Amed SK",
       9,
       3,
@@ -7852,12 +7861,12 @@
       30
     ],
     [
-      "Beşiktaş",
-      9,
-      2,
+      "Fenerbahçe",
+      8,
       3,
-      17,
-      29
+      4,
+      24,
+      27
     ],
     [
       "Fenerbahçe",
@@ -7959,8 +7968,8 @@
       "Gaziantep FK",
       2,
       2,
-      10,
-      -14,
+      11,
+      -16,
       8
     ],
     [
@@ -8167,7 +8176,7 @@
     },
     "Amed SK": {
       "p": [],
-      "n": "Süper Lig güncel durum: 15 maçta 9G 3B 3M, averaj +16, 30 puan (3. sıra). 35 gol attı, 19 gol yedi. Son 5 maç: M-M-G-B-G.",
+      "n": "Süper Lig güncel durum: 15 maçta 9G 3B 3M, averaj +16, 30 puan (4. sıra). 35 gol attı, 19 gol yedi. Son 5 maç: M-M-G-B-G.",
       "s": "ESPN Public JSON (Süper Lig)"
     },
     "Başakşehir": {
@@ -8227,7 +8236,7 @@
     },
     "Gaziantep FK": {
       "p": [],
-      "n": "Süper Lig güncel durum: 14 maçta 2G 2B 10M, averaj -14, 8 puan (17. sıra). 10 gol attı, 24 gol yedi. Son 5 maç: M-M-M-M-M.",
+      "n": "Süper Lig güncel durum: 15 maçta 2G 2B 11M, averaj -16, 8 puan (17. sıra). 11 gol attı, 27 gol yedi. Son 5 maç: M-M-M-M-M.",
       "s": "ESPN Public JSON (Süper Lig)"
     },
     "Eyüpspor": {
@@ -9327,9 +9336,9 @@
       5
     ],
     "espn-laliga-401882772": [
-      43,
+      42,
       33,
-      24
+      25
     ],
     "espn-buli-401884704": [
       43,
@@ -9882,9 +9891,9 @@
       46
     ],
     "espn-seriea-401875032": [
-      57,
+      58,
       21,
-      22
+      21
     ],
     "espn-seriea-401874783": [
       71,
@@ -10032,8 +10041,8 @@
       11
     ],
     "Beşiktaş": [
-      34,
-      17
+      37,
+      18
     ],
     "Amed SK": [
       35,
@@ -10088,8 +10097,8 @@
       36
     ],
     "Gaziantep FK": [
-      10,
-      24
+      11,
+      27
     ],
     "Eyüpspor": [
       4,
@@ -10214,6 +10223,14 @@
           34
         ],
         [
+          "Beşiktaş",
+          10,
+          2,
+          3,
+          19,
+          32
+        ],
+        [
           "Amed SK",
           9,
           3,
@@ -10222,12 +10239,12 @@
           30
         ],
         [
-          "Beşiktaş",
-          9,
-          2,
+          "Fenerbahçe",
+          8,
           3,
-          17,
-          29
+          4,
+          24,
+          27
         ],
         [
           "Fenerbahçe",
@@ -10329,8 +10346,8 @@
           "Gaziantep FK",
           2,
           2,
-          10,
-          -14,
+          11,
+          -16,
           8
         ],
         [
