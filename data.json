@@ -3851,8 +3851,8 @@
           "h": "Jablonec",
           "a": "Iberia 1999",
           "pr": [
-            51,
-            32,
+            50,
+            33,
             17
           ],
           "v": "Dengeli eşleşme, önde görünen taraf: Jablonec (%43).",
@@ -3986,9 +3986,9 @@
           "h": "Pafos",
           "a": "Heart of Midlothian",
           "pr": [
-            34,
+            33,
             27,
-            39
+            40
           ],
           "v": "Dengeli eşleşme, önde görünen taraf: Heart of Midlothian (%42).",
           "c": 1,
@@ -5107,9 +5107,9 @@
           "h": "Kasımpaşa",
           "a": "Fenerbahçe",
           "pr": [
-            23,
             22,
-            55
+            22,
+            56
           ],
           "v": "Dengeli eşleşme, önde görünen taraf: Fenerbahçe (%52).",
           "c": 2,
@@ -6364,9 +6364,9 @@
           "h": "Charlotte Hornets",
           "a": "Toronto Raptors",
           "pr": [
-            39,
+            40,
             0,
-            61
+            60
           ],
           "bn": [
             [
@@ -6550,9 +6550,9 @@
           "h": "Houston Rockets",
           "a": "New York Knicks",
           "pr": [
-            69,
+            68,
             0,
-            31
+            32
           ],
           "bn": [
             [
@@ -7820,9 +7820,9 @@
       47,
       53,
       [
-        23,
         22,
-        55
+        22,
+        56
       ],
       "Dengeli eşleşme, önde görünen taraf: Fenerbahçe (%52)."
     ]
@@ -9117,7 +9117,8 @@
     "espn-nba-401910102": "t",
     "espn-nba-401910101": "m",
     "espn-nba-401910098": "t",
-    "espn-nba-401910100": "m"
+    "espn-nba-401910100": "m",
+    "s9": "t"
   },
   "PR": {
     "f1": [
@@ -9526,9 +9527,9 @@
       58
     ],
     "espn-nba-401910104": [
-      39,
+      40,
       0,
-      61
+      60
     ],
     "espn-nba-401910105": [
       79,
@@ -9556,9 +9557,9 @@
       36
     ],
     "espn-nba-401910111": [
-      69,
+      68,
       0,
-      31
+      32
     ],
     "espn-nba-401910112": [
       42,
@@ -9816,8 +9817,8 @@
       69
     ],
     "espn-uecl-401915621": [
-      51,
-      32,
+      50,
+      33,
       17
     ],
     "espn-uecl-401915618": [
@@ -9831,9 +9832,9 @@
       79
     ],
     "espn-uecl-401915617": [
-      34,
+      33,
       27,
-      39
+      40
     ],
     "espn-uecl-401915616": [
       21,
@@ -9951,9 +9952,9 @@
       21
     ],
     "espn-tr-401888219": [
-      23,
       22,
-      55
+      22,
+      56
     ],
     "espn-buli-401884700": [
       75,
@@ -10028,8 +10029,8 @@
     "Konyaspor": "LLWWL",
     "Fenerbahçe": "WWDDD",
     "Trabzonspor": "WWWWL",
-    "Gaziantep FK": "LLLLL",
-    "Beşiktaş": "WWDWL"
+    "Gaziantep FK": "LLLLD",
+    "Beşiktaş": "WDWLD"
   },
   "GFA": {
     "Galatasaray": [
@@ -12173,6 +12174,10 @@
     "espn-nba-401910100": {
       "res": "m",
       "at": "2026-12-14T07:07:46.800Z"
+    },
+    "s9": {
+      "res": "t",
+      "at": "2026-12-14T19:07:04.803Z"
     }
   }
 }
