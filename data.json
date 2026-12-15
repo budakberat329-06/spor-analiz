@@ -7362,9 +7362,9 @@
           "h": "Charlotte Hornets",
           "a": "Toronto Raptors",
           "pr": [
-            40,
+            34,
             0,
-            60
+            66
           ],
           "bn": [
             [
@@ -7393,9 +7393,9 @@
           "h": "Detroit Pistons",
           "a": "Brooklyn Nets",
           "pr": [
-            80,
+            82,
             0,
-            20
+            18
           ],
           "bn": [
             [
@@ -7517,9 +7517,9 @@
           "h": "Memphis Grizzlies",
           "a": "Golden State Warriors",
           "pr": [
-            65,
+            64,
             0,
-            35
+            36
           ],
           "bn": [
             [
@@ -7548,9 +7548,9 @@
           "h": "Houston Rockets",
           "a": "New York Knicks",
           "pr": [
-            67,
+            65,
             0,
-            33
+            35
           ],
           "bn": [
             [
@@ -7610,9 +7610,9 @@
           "h": "Utah Jazz",
           "a": "Minnesota Timberwolves",
           "pr": [
-            25,
+            24,
             0,
-            75
+            76
           ],
           "bn": [
             [
@@ -9382,7 +9382,7 @@
         ]
       ],
       "n": "Teknik direktör Emre Belözoğlu sarı kart cezasıyla Trabzonspor maçında kulübede olamayacak. Nathan Aké baldır kası sakatlığı yaşıyor, ancak haber 25 gün öncesine ait, güncel durumu doğrulayamadım. | Süper Lig: 15 maçta 8G 3B 4M, averaj +24, 27 puan (5. sıra).",
-      "s": "Sporkolik, Doğayıdınle (14. hafta), Mackolik, beIN SPORTS, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
+      "s": "Sporkolik, Doğayıdınle (14. hafta), Mackolik, beIN SPORTS, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
     },
     "Trabzonspor": {
       "p": [
@@ -9400,7 +9400,7 @@
         ]
       ],
       "n": "Ligin en iyi savunması: 14 maçta 8 gol yedi. Salah’ın gol sayısı kaynaklarda 9 ve 10 diye farklı görünüyor. Sarı kart cezası riski olan oyuncular var, isimlerini doğrulayamadım. | Süper Lig: 15 maçta 11G 1B 3M, averaj +21, 34 puan (2. sıra).",
-      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
+      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
     },
     "Galatasaray": {
       "p": [
@@ -9418,7 +9418,7 @@
         ]
       ],
       "n": "Kart ve sakatlık bilgisi doğrulanamadı. | Süper Lig: 15 maçta 12G 2B 1M, averaj +18, 38 puan (1. sıra).",
-      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
+      "s": "Sporkolik, Doğayıdınle (14. hafta), ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
     },
     "Beşiktaş": {
       "p": [
@@ -9442,7 +9442,7 @@
         ]
       ],
       "n": "Vlahović’in gol sayısı kaynaklarda 12 ve 13 diye farklı. Avrupa Ligi’nde Rashica da kadroda yok. | Süper Lig: 15 maçta 10G 2B 3M, averaj +19, 32 puan (3. sıra).",
-      "s": "Mackolik, Ajansspor, Sporkolik, Doğayıdınle, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
+      "s": "Mackolik, Ajansspor, Sporkolik, Doğayıdınle, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN, ESPN"
     },
     "Manchester City": {
       "p": [
@@ -10897,14 +10897,14 @@
       58
     ],
     "espn-nba-401910104": [
-      40,
+      34,
       0,
-      60
+      66
     ],
     "espn-nba-401910105": [
-      80,
+      82,
       0,
-      20
+      18
     ],
     "espn-nba-401910107": [
       91,
@@ -10922,14 +10922,14 @@
       19
     ],
     "espn-nba-401910110": [
+      64,
+      0,
+      36
+    ],
+    "espn-nba-401910111": [
       65,
       0,
       35
-    ],
-    "espn-nba-401910111": [
-      67,
-      0,
-      33
     ],
     "espn-nba-401910112": [
       42,
@@ -10937,9 +10937,9 @@
       58
     ],
     "espn-nba-401910113": [
-      25,
+      24,
       0,
-      75
+      76
     ],
     "espn-nba-401910114": [
       78,
@@ -11734,7 +11734,7 @@
     "k4": "Lakers evinde favoriydi ama 1 sayı farkla kaybetti (119–120). Bir sonraki kuponda NBA bahsi sayısını azaltacağım."
   },
   "meta": {
-    "updatedAt": "2026-12-14T22:56:56.608Z",
+    "updatedAt": "2026-12-15T01:02:09.094Z",
     "source": "ESPN Public JSON"
   },
   "STANDINGS": {
