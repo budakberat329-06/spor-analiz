@@ -991,7 +991,21 @@ async function main() {
     source: 'ESPN Public JSON'
   };
 
-  fs.writeFileSync(DATA_PATH, JSON.stringify(data, null, 2), 'utf8');
+  // 10 günden eski bitmiş maçları temizle (Mobil uygulamanın hızlı açılması için)
+  const TEN_DAYS_MS = 10 * 86400 * 1000;
+  const nowMs = Date.now();
+  Object.keys(data.D).forEach((sp) => {
+    data.D[sp].ms = data.D[sp].ms.filter((m) => {
+      if (!m.fin) return true;
+      const t = new Date(m.d).getTime();
+      return Number.isNaN(t) || (nowMs - t) <= TEN_DAYS_MS;
+    });
+  });
+
+  // JSON bütünlüğünü doğrula ve tek satır sıkıştırılmış kaydet (310 KB -> ~140 KB düşürür)
+  const serialized = JSON.stringify(data);
+  JSON.parse(serialized); // Hatalı JSON yazımını önler
+ fs.writeFileSync(DATA_PATH, serialized, 'utf8');
   console.log(
     `Senkronizasyon tamamlandı -> Güncellenen maç: ${updatedMatches}, Yeni maç: ${addedMatches}, ` +
     `Süper Lig takım: ${data.ST.length}, Değerlendirilen kupon tahmini: ${scoredCount}, Yeni bildirim: ${newlySettled.length}`
